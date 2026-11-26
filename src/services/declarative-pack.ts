@@ -2,7 +2,7 @@ import {withContentWriteLock} from './content-write-lock';
 import {ZipReader,BlobReader,BlobWriter,TextWriter,configure,type Entry} from '@zip.js/zip.js';
 import {db,type EngiDB,type PackRow} from '../db/engi-db';
 import {getBundle,putBundle,contentTables} from '../db/repositories';
-import {parseV3,type PackageV3} from '../lib/engi/import/schema-v3';
+import {parseV3,packageMediaPaths,type PackageV3} from '../lib/engi/import/schema-v3';
 import {buildImportPlan,type ImportDecisions} from '../lib/engi/import/semantic-merge';
 import {mediaStore} from '../media/media-store';
 import {safePath,sha256,checkImage,MAX_PACK_BYTES,MAX_MEDIA_BYTES,manifestV3Schema} from './pack-format';
@@ -16,7 +16,7 @@ export async function prepareDeclarativePack(file:Blob,d:EngiDB=db,onProgress:(s
   if(entries.length>50010)throw Error('Слишком много файлов');for(const e of entries){const path=e.directory?e.filename.replace(/\/$/,''):e.filename;if(!safePath(path)||map.has(e.filename)||e.encrypted)throw Error('Недопустимый путь ZIP');if(!e.directory){total+=e.uncompressedSize;if(total>MAX_PACK_BYTES||e.uncompressedSize>MAX_MEDIA_BYTES||e.uncompressedSize/Math.max(1,e.compressedSize)>100)throw Error('Превышен размер ZIP')}map.set(e.filename,e);}
   const json=async(path:string)=>{const e=map.get(path);if(!e||e.directory)throw Error(`Нет ${path}`);return JSON.parse(await e.getData!(new TextWriter(),{checkSignature:true}))};
   const raw=await json('bundle.json');if(raw.schemaVersion!==3)return undefined;const pkg=parseV3(raw),manifest=map.has('manifest.json')?manifestV3Schema.parse(await json('manifest.json')):undefined;
-  const paths=[...new Set(pkg.entities.flatMap(e=>e.images.map(m=>m.file)))];const files:PreparedImport['files']=[],blobs=new Map<string,Blob>(),mediaUrls:Record<string,string>={};
+  const paths=packageMediaPaths(pkg);const files:PreparedImport['files']=[],blobs=new Map<string,Blob>(),mediaUrls:Record<string,string>={};
   if(manifest&&new Set(manifest.files.map(f=>f.path)).size!==manifest.files.length)throw Error('Повтор файла в manifest');
   const declared=new Set(manifest?.files.map(f=>f.path)??paths);for(const e of entries)if(!e.directory&&!['bundle.json','manifest.json'].includes(e.filename)&&!declared.has(e.filename))throw Error('Незаявленный файл в ZIP');
   for(const [n,path]of [...declared].entries()){checkAbort(signal);const entry=map.get(path),meta=manifest?.files.find(f=>f.path===path),mime=meta?.mime??(/\.png$/i.test(path)?'image/png':/\.jpe?g$/i.test(path)?'image/jpeg':/\.webp$/i.test(path)?'image/webp':undefined);if(!entry||entry.directory||!safePath(path)||!path.startsWith('media/')||!mime)throw Error(`Недопустимый файл ${path}`);onProgress(`Проверяем изображения ${n+1} / ${declared.size}`);const blob=await entry.getData!(new BlobWriter(mime),{checkSignature:true}),hash=await sha256(blob);if(meta&&(meta.bytes!==blob.size||meta.sha256!==hash))throw Error('Изображение не соответствует manifest');await checkImage(blob,mime);files.push({path,bytes:blob.size,sha256:hash,mime});blobs.set(hash,blob);mediaUrls[path]='engi-media://'+hash;}
@@ -37,5 +37,5 @@ async function commitDeclarativeImportUnlocked(p:PreparedImport,decisions:Import
    await putBundle(d,plan.bundle); // All identity decisions and graph writes are one transaction.
    const row:PackRow={...{format:'engi-pack',schemaVersion:2},packId:p.packId,packVersion:1,name:p.pkg.name,createdAt:p.createdAt,files:p.files,entityIds:plan.entityIds,factIds:plan.factIds,mediaIds:plan.mediaIds,tagIds:[...new Set(plan.entityTags.map(l=>l.tagId))],entityTags:plan.entityTags,propertyIds:plan.propertyIds,entityTypeIds:plan.entityTypeIds,deckMembers:plan.deckId?plan.memberEntityIds.map(entityId=>({deckId:plan.deckId!,entityId})):[],deckIds:plan.deckId?[plan.deckId]:[],installedAt:new Date().toISOString()};await d.installedPacks.put(row);await d.activeSessions.where('status').equals('active').modify({status:'completed'});
   });return {...plan.stats,entities:plan.stats.newEntities,facts:plan.stats.newFacts,name:p.pkg.name};
- }catch(error){for(const hash of added){const referenced=await d.media.where('hash').equals(hash).count();const packs=await d.installedPacks.toArray();if(!referenced&&!packs.some(x=>x.files.some(f=>f.sha256===hash)))await mediaStore.remove(hash)}throw error}
+ }catch(error){for(const hash of added){const referenced=await d.media.where('hash').equals(hash).count()||await d.decks.filter(deck=>deck.cover?.url==='engi-media://'+hash).count();const packs=await d.installedPacks.toArray();if(!referenced&&!packs.some(x=>x.files.some(f=>f.sha256===hash)))await mediaStore.remove(hash)}throw error}
 }

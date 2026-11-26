@@ -22,7 +22,7 @@ export async function finishPackMediaCleanup(d:EngiDB=db){return withContentWrit
 async function finishMediaCleanup(d:EngiDB){
  const pending=(await d.appMeta.get(PENDING_MEDIA))?.value as string[]|undefined;if(!pending?.length)return;
  for(const hash of pending){
-  const referenced=await d.media.where('hash').equals(hash).count(),packs=await d.installedPacks.toArray();
+  const referenced=await d.media.where('hash').equals(hash).count()||await d.decks.filter(deck=>deck.cover?.url==='engi-media://'+hash).count(),packs=await d.installedPacks.toArray();
   if(!referenced&&!packs.some(p=>p.files.some(f=>f.sha256===hash)))await mediaStore.remove(hash);
   await d.transaction('rw',d.appMeta,async()=>{const row=await d.appMeta.get(PENDING_MEDIA);if(!row)return;const next=(row.value as string[]).filter(h=>h!==hash);if(next.length)await d.appMeta.put({key:PENDING_MEDIA,value:next});else await d.appMeta.delete(PENDING_MEDIA);});
  }

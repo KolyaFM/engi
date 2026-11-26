@@ -77,6 +77,9 @@ export function buildImportPlan(pkg:PackageV3,current:Bundle,decisions:ImportDec
  const propertyIds=spec.learning.properties?.map(k=>property(k).id);
  if(!deck){deck={id:id('deck'),name:spec.name,description:spec.description,learning:{propertyIds,imageRecognition:spec.learning.imageRecognition},origin:'pack'};b.decks!.push(deck)} // Existing settings are user choices; imports only add members.
  if(candidates.some(d=>d.id===deck!.id)&&!deck.userModified&&deck.learning.propertyIds){const newlyAdded=propertyIds?.filter(id=>!current.properties?.some(p=>p.id===id))??[];deck.learning.propertyIds=[...new Set([...deck.learning.propertyIds,...newlyAdded])];}
+ if(spec.cover!==undefined&&!deck.userModified&&deck.origin!=='user'){
+  deck.cover=spec.cover?{url:mediaUrls[spec.cover.file]??spec.cover.file,license:spec.cover.license,sourceUrl:spec.cover.sourceUrl}:undefined;
+ }
  deckId=deck.id;for(const [n,ref]of spec.members.entries()){const e=resolveRef(ref,`member.${n}`);memberEntityIds.add(e.id);const old=b.deckMembers!.find(m=>m.deckId===deck!.id&&m.entityId===e.id);if(!old)b.deckMembers!.push({deckId:deck.id,entityId:e.id,origin:'pack'});else if(!old.userModified)old.archived=false;}
  }
  for(let n=0;n<pendingReferences.length;n++){const {entity,ref}=pendingReferences[n];for(const [key,value]of Object.entries(ref.qualifiers??{})){const f=makeFact(entity.id,key,value,`reference.${n}.${Object.keys(ref.qualifiers??{}).indexOf(key)}`);const existing=b.facts.find(x=>!x.archived&&x.entityId===entity.id&&x.key===f.key&&valueKey(x)===valueKey(f));if(existing){touchedFacts.add(existing.id);existingFacts++;}else{b.facts.push(f);touchedFacts.add(f.id);newFacts++;}}}

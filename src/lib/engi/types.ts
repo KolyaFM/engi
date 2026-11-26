@@ -1,6 +1,7 @@
 export type Origin={origin?:'pack'|'user';originPackId?:string;originPackVersion?:number;userModified?:boolean;archived?:boolean;upstreamConflict?:boolean;upstreamValue?:unknown;upstreamAcknowledged?:string};
 export type Source={kind?:'url'|'pack'|'manual';url?:string;name:string;locator?:string;family?:string};
-export type Deck=Origin&{id:string;name:string;description?:string;parentId?:string;learning:{propertyIds?:string[];imageRecognition:boolean;excludedFactIds?:string[]}};
+export type DeckCover={url:string;sourceUrl?:string;license:string};
+export type Deck=Origin&{id:string;name:string;description?:string;cover?:DeckCover;parentId?:string;learning:{propertyIds?:string[];imageRecognition:boolean;excludedFactIds?:string[]}};
 export type DeckMember=Origin&{deckId:string;entityId:string};
 export type ValueKind='entity'|'text'|'number'|'date'|'boolean'|'image';
 export type Entity=Origin&{mergedInto?:string;id:string;type:string;name:string;aliases:string[];externalIds:Record<string,string>;summary?:string};
