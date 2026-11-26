@@ -59,7 +59,12 @@ export function buildDeckContentReview(bundle:Bundle,deck:Deck,fieldChoices?:Rea
   for(const row of object.facts){
    const p=definitions.get(row.fact.key);if(!p)continue;
    const active=p.learnable&&row.fact.learnable!==false&&!deck.learning.excludedFactIds?.includes(row.fact.id);
-   const addField=(kind:string,template:string,prompt:string,custom:boolean,enabled:boolean,cue=name,answer=row.value,cueImage?:Media,answerImage?:Media)=>add(object,p.id,p.name,kind,template,prompt,custom,active&&enabled,cue,answer,cueImage,answerImage);
+   const addField=(kind:string,template:string,prompt:string,custom:boolean,formatAllowed:boolean,cue=name,answer=row.value,cueImage?:Media,answerImage?:Media)=>{
+    // Pack-disabled formats are not questions offered by this field. Personal
+    // property exclusions still keep the actual wording available for inspection.
+    if(!formatAllowed)return;
+    add(object,p.id,p.name,kind,template,prompt,custom,active,cue,answer,cueImage,answerImage);
+   };
    const raw=(key:keyof NonNullable<PropertyDefinition['promptTemplates']>)=>p.promptTemplates?.[key]?.trim()||QUESTION_TEMPLATES[p.id]?.[key]||'';
    const forward=questionPrompt(p,name,'choice');
    if(p.valueKind==='image'){
@@ -74,16 +79,16 @@ export function buildDeckContentReview(bundle:Bundle,deck:Deck,fieldChoices?:Rea
    if(p.valueKind==='date'||p.valueKind==='number'){
     const range=yearInterval(row.fact);
     if(!range)for(const format of ['sort','timeline','missing'] as const){
-     if(p.valueKind==='number'&&format!=='sort')continue;
+     if(p.valueKind==='number'&&format!=='sort'||format!=='sort'&&p.learning?.forward===false)continue;
      const prompt=questionPrompt(p,name,format),key=format==='missing'?undefined:format;
      addField(format==='sort'?'Хронология':format==='timeline'?'Год на шкале':'Пропуск в последовательности',key?raw(key)||prompt:prompt,prompt,!!(key&&p.promptTemplates?.[key]),p.learning?.[format]!=='off');
     }
     if(range){
      for(const edge of ['start','end'] as const){
       const key=edge==='start'?'rangeStart':'rangeEnd',template=p.promptTemplates?.[key]??(edge==='start'?'Когда начался этот период?':'Когда закончился этот период?');
-      addField(edge==='start'?'Граница периода — начало':'Граница периода — конец',template,template.replace(/\{subject\}/g,()=>name),!!p.promptTemplates?.[key],p.learning?.rangeBoundary!=='off'&&p.learning?.choice!=='off',name,formatHistoricalYear(range[edge]));
+      addField(edge==='start'?'Граница периода — начало':'Граница периода — конец',template,template.replace(/\{subject\}/g,()=>name),!!p.promptTemplates?.[key],p.learning?.forward!==false&&p.learning?.rangeBoundary!=='off'&&p.learning?.choice!=='off',name,formatHistoricalYear(range[edge]));
      }
-     addField('Полосы периодов','Какой это период?','Какой это период?',false,p.learning?.rangeBands!=='off'&&p.learning?.match!=='off',row.value,name);
+     addField('Полосы периодов','Какой это период?','Какой это период?',false,p.learning?.forward!==false&&p.learning?.choice!=='off'&&p.learning?.rangeBands!=='off'&&p.learning?.match!=='off',row.value,name);
      const start=periodStart(bundle,row.fact);
      if(start){
       const template=start.question??p.promptTemplates?.rangeStart??`В каком году: ${start.name}?`;

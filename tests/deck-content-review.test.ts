@@ -28,7 +28,7 @@ test('deck review includes members and linked references without unrelated objec
  assert.equal(review.objects[1].member,false);
  assert.equal(review.objects[0].facts.length,2);
  assert(review.questions.some(q=>q.prompt==='Когда правил a?'));
- assert(review.questions.some(q=>q.prompt==='Кто правил в эти годы?'&&!q.enabled));
+ assert(!review.questions.some(q=>q.prompt==='Кто правил в эти годы?'));
  assert(review.questions.some(q=>q.prompt==='Когда начал править a?'&&q.answer==='1100'));
  assert.equal(JSON.stringify(bundle),before);
  const disabled=buildDeckContentReview(bundle,deck,new Map([[JSON.stringify(['person','period']),false]]));
@@ -44,6 +44,17 @@ test('deck review includes members and linked references without unrelated objec
  deck.learning.excludedFactIds=['f'];
  const grouped=buildDeckContentReview(bundle,deck);
  assert(grouped.questions.some(q=>q.kind==='Объект → свойство'&&q.enabled&&q.object.entity.id==='a2'));
+});
+
+test('ordering-only properties do not invent disabled direct, reverse, timeline or missing questions',()=>{
+ const deck:Deck={id:'d',name:'Президенты',learning:{imageRecognition:true}};
+ const bundle:Bundle={entities:[{id:'lincoln',name:'Авраам Линкольн',type:'person',aliases:[],externalIds:{}}],facts:[{id:'f',entityId:'lincoln',key:'firstYear',valueKind:'date',dateStart:'1861-01-01',dateEnd:'1861-12-31',datePrecision:'year',source:{name:'test'},verification:'verified'}],properties:[{id:'firstYear',name:'Год первого вступления в должность президента США — хронология',valueKind:'date',cardinality:'one',learnable:true,promptTemplates:{sort:'По первому вступлению в должность',forward:'Первое вступление?',reverse:'Какой президент?'},learning:{forward:false,reverse:false,choice:'off',recallReveal:'off',match:'off',categorize:'off',timeline:'off',sort:'on',missing:'off'}}],media:[],tags:[],entityTags:[],missing:[],unresolved:[],deckMembers:[{deckId:'d',entityId:'lincoln'}]};
+ const review=buildDeckContentReview(bundle,deck);
+ assert.deepEqual(review.questions.map(q=>q.kind),['Хронология']);
+ assert.equal(review.questions[0].prompt,'По первому вступлению в должность');
+ const disabled=buildDeckContentReview(bundle,deck,new Map([[JSON.stringify(['person','firstYear']),false]]));
+ assert.equal(disabled.questions.length,1);
+ assert.equal(disabled.questions[0].enabled,false);
 });
 
 test('review formats BCE and image answers and provides stable question references',()=>{
