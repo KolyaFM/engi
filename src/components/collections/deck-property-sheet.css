@@ -9,3 +9,5 @@ body .deck-property-sheet{font-family:system-ui,-apple-system,BlinkMacSystemFont
 .property-option-label{display:flex;align-items:center;gap:12px}.property-option-label svg{flex-shrink:0;color:#827a73}.property-option-label>span{overflow-wrap:anywhere;min-width:0}
 body .sheet-close,body .property-switch>span{corner-shape:round}
 .property-type-group{margin:0 0 22px}.property-type-group:last-of-type{margin-bottom:0}.property-type-group h4{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:16px;font-weight:650;margin:0 2px 10px}.property-type-group h4 span{font-size:13px;font-weight:400;color:#827a73;white-space:nowrap}
+
+.review-entry{width:100%;padding:16px;margin:0 0 22px;text-align:left;background:#eee7f5;border:0;border-radius:18px;color:#654b80;font:inherit;font-weight:600}
