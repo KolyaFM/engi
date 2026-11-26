@@ -20,6 +20,15 @@ try{
  await page.locator('input[type=file]').setInputFiles(process.env.ENGI_REVIEW_PACK??'artifacts/century12-world-history-v20-webp.engi');
  await page.getByRole('button',{name:'Импортировать',exact:true}).click();
  await page.getByRole('button',{name:'Колоды',exact:true}).click();
+ // A second pack contributes facts to an entity shared with this deck.
+ await page.evaluate(async()=>{
+  const {db}=await import('/engi/src/db/engi-db.ts');
+  const pack=(await db.installedPacks.toArray())[0],member=(await db.deckMembers.toArray()).find(m=>pack.deckIds.includes(m.deckId)),entity=await db.entities.get(member.entityId);
+  await db.entities.put({id:'foreign-country',name:'Чужая страна',type:'country',aliases:[],externalIds:{}});
+  await db.propertyDefinitions.put({id:'foreign-property',name:'Чужое государство правления',valueKind:'entity',cardinality:'one',learnable:true,subjectTypes:[entity.type]});
+  await db.facts.put({id:'foreign-fact',entityId:entity.id,key:'foreign-property',valueKind:'entity',valueEntityId:'foreign-country',verification:'verified',source:{name:'Other pack'}});
+ });
+ await page.reload();await page.locator('.deck-properties-button').first().waitFor();
  await page.locator('.deck-properties-button').first().click();
  const choices=await page.getByRole('switch').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('aria-checked')));
  await page.getByRole('button',{name:'Содержимое и вопросы →',exact:true}).click();
@@ -27,6 +36,7 @@ try{
  assert(await page.locator('.review-object').count()>0);
  const expected=await page.evaluate(async()=>{const {db}=await import('/engi/src/db/engi-db.ts');return (await db.installedPacks.toArray())[0].entityIds.length;});
  assert.equal(await page.locator('.review-object').count(),expected);
+ assert.equal(await page.locator('.review-object').filter({hasText:'Чужая страна'}).count(),0);
  const persisted=await page.evaluate(async()=>{const {db}=await import('/engi/src/db/engi-db.ts');return JSON.stringify([await db.entities.toArray(),await db.facts.toArray(),await db.learningState.toArray()]);});
  await page.getByRole('button',{name:'Раскрыть все',exact:true}).click();
  await page.waitForFunction(()=>[...document.querySelectorAll('.review-object')].every(e=>e.open));
@@ -47,6 +57,7 @@ try{
  await page.getByRole('searchbox').fill('');
  await page.getByRole('button',{name:/^Вопросы /}).click();
  assert(await page.locator('.review-question').count()>0);
+ assert.equal(await page.locator('.review-question').filter({hasText:'Чужое государство правления'}).count(),0);
  await page.getByRole('button',{name:/^Скопировать вопрос /}).first().click();
  assert((await page.evaluate(()=>window.copied.at(-1))).includes('Свойство ID:'));
  const questionType=(await page.locator('.review-question header small').first().textContent()).split(' · ')[0];

@@ -8,16 +8,18 @@ import {formatHistoricalYear} from '../lib/engi/historical-date';
 export type ReviewFact={fact:Fact;label:string;value:string;image?:Media};
 export type ReviewObject={entity:Entity;member:boolean;typeLabel:string;facts:ReviewFact[];images:Media[];number:number};
 export type ReviewQuestion={id:string;number:number;propertyId:string;label:string;kind:string;prompt:string;template:string;custom:boolean;enabled:boolean;object:ReviewObject;cue:string;answer:string;cueImage?:Media;answerImage?:Media};
+export type ReviewSourceScope={factIds:readonly string[];mediaIds:readonly string[]};
 
 /** Read-only inspection, independent of scheduling and random question composition. */
-export function buildDeckContentReview(bundle:Bundle,deck:Deck,fieldChoices?:ReadonlyMap<string,boolean>,sourceEntityIds:readonly string[]=[]){
+export function buildDeckContentReview(bundle:Bundle,deck:Deck,fieldChoices?:ReadonlyMap<string,boolean>,sourceEntityIds:readonly string[]=[],sourceScope?:ReviewSourceScope){
  const entities=new Map(bundle.entities.filter(e=>!e.archived&&!e.mergedInto).map(e=>[e.id,e]));
  const definitions=new Map(properties(bundle).map(p=>[p.id,p]));
  const types=new Map(entityTypes(bundle).map(t=>[t.id,t.name]));
  const members=new Set(bundle.deckMembers?.filter(m=>m.deckId===deck.id&&!m.archived).map(m=>m.entityId));
  const factsByEntity=new Map<string,Fact[]>(),imagesByEntity=new Map<string,Media[]>();
- const media=new Map(bundle.media.filter(m=>!m.archived).map(m=>[m.id,m]));
- for(const fact of bundle.facts.filter(f=>!f.archived)){
+ const sourceFacts=sourceScope?new Set(sourceScope.factIds):undefined,sourceMedia=sourceScope?new Set(sourceScope.mediaIds):undefined;
+ const media=new Map(bundle.media.filter(m=>!m.archived&&(!sourceMedia||sourceMedia.has(m.id))).map(m=>[m.id,m]));
+ for(const fact of bundle.facts.filter(f=>!f.archived&&(!sourceFacts||sourceFacts.has(f.id)))){
   const rows=factsByEntity.get(fact.entityId)??[];rows.push(fact);factsByEntity.set(fact.entityId,rows);
  }
  for(const image of media.values()){

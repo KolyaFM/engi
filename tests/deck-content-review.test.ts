@@ -3,6 +3,19 @@ import assert from 'node:assert/strict';
 import type {Bundle,Deck} from '../src/lib/engi/types';
 import {buildDeckContentReview} from '../src/services/deck-content-review';
 
+test('shared entities do not leak facts, questions, images or linked objects from another pack',()=>{
+ const deck:Deck={id:'presidents',name:'Президенты',learning:{imageRecognition:true}};
+ const bundle:Bundle={entities:[{id:'lincoln',name:'Авраам Линкольн',type:'person',aliases:[],externalIds:{}},{id:'usa',name:'США',type:'country',aliases:[],externalIds:{}}],facts:[
+  {id:'own',entityId:'lincoln',key:'presidency',valueKind:'date',dateStart:'1861-01-01',dateEnd:'1865-12-31',datePrecision:'range',source:{name:'test'},verification:'verified'},
+  {id:'foreign',entityId:'lincoln',key:'rulingCountry',valueKind:'entity',valueEntityId:'usa',source:{name:'test'},verification:'verified'},
+ ],properties:[{id:'presidency',name:'Президентство',valueKind:'date',cardinality:'one',learnable:true,promptTemplates:{forward:'Годы президентства?'}},{id:'rulingCountry',name:'Государство правления',valueKind:'entity',cardinality:'one',learnable:true}],media:[{id:'foreignImage',entityId:'lincoln',role:'portrait',url:'foreign.jpg',license:'CC0'}],tags:[],entityTags:[],missing:[],unresolved:[],deckMembers:[{deckId:deck.id,entityId:'lincoln'}]};
+ const review=buildDeckContentReview(bundle,deck,undefined,['lincoln'],{factIds:['own'],mediaIds:[]});
+ assert.deepEqual(review.objects.map(o=>o.entity.id),['lincoln']);
+ assert.deepEqual(review.objects[0].facts.map(f=>f.fact.id),['own']);
+ assert.equal(review.objects[0].images.length,0);
+ assert(review.questions.every(q=>q.propertyId==='presidency'));
+});
+
 test('deck review includes members and linked references without unrelated objects or archived facts',()=>{
  const deck:Deck={id:'d',name:'История',learning:{imageRecognition:true}};
  const bundle:Bundle={entities:['a','b','other'].map(id=>({id,type:'person',name:id,aliases:[],externalIds:{}})),facts:[

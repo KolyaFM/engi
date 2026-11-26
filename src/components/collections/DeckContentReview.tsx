@@ -1,6 +1,6 @@
 import {useEffect,useMemo,useState} from 'react';
 import type {Bundle,Deck} from '../../lib/engi/types';
-import {buildDeckContentReview,type ReviewObject,type ReviewQuestion} from '../../services/deck-content-review';
+import {buildDeckContentReview,type ReviewObject,type ReviewQuestion,type ReviewSourceScope} from '../../services/deck-content-review';
 import {KnowledgeImage} from '../knowledge/KnowledgeImage';
 import './deck-content-review.css';
 import {db} from '../../db/engi-db';
@@ -8,9 +8,12 @@ import {db} from '../../db/engi-db';
 const normalize=(value:string)=>value.toLocaleLowerCase('ru').replace(/ё/g,'е');
 
 export function DeckContentReview({bundle,deck,fieldChoices,onBack}:{bundle:Bundle;deck:Deck;fieldChoices:ReadonlyMap<string,boolean>;onBack:()=>void}){
- const [sourceEntities,setSourceEntities]=useState<string[]>(),[sourceError,setSourceError]=useState('');
- useEffect(()=>{let alive=true;void db.installedPacks.toArray().then(packs=>{if(alive)setSourceEntities([...new Set(packs.filter(p=>p.deckIds?.includes(deck.id)).flatMap(p=>p.entityIds))]);}).catch(()=>{if(alive){setSourceEntities([]);setSourceError('Не удалось прочитать состав исходного пакета. Показаны объекты колоды и их связи.');}});return()=>{alive=false;};},[deck.id]);
- const review=useMemo(()=>buildDeckContentReview(bundle,deck,fieldChoices,sourceEntities),[bundle,deck,fieldChoices,sourceEntities]);
+ const [source,setSource]=useState<{entityIds:string[];scope?:ReviewSourceScope}>(),[sourceError,setSourceError]=useState('');
+ useEffect(()=>{let alive=true;void db.installedPacks.toArray().then(packs=>{
+  const matching=packs.filter(p=>p.deckIds?.includes(deck.id));
+  if(alive)setSource({entityIds:[...new Set(matching.flatMap(p=>p.entityIds))],scope:matching.length?{factIds:[...new Set(matching.flatMap(p=>p.factIds))],mediaIds:[...new Set(matching.flatMap(p=>p.mediaIds??[]))]}:undefined});
+ }).catch(()=>{if(alive)setSourceError('Не удалось прочитать состав пакета. Закройте просмотр и откройте его снова.');});return()=>{alive=false;};},[deck.id]);
+ const review=useMemo(()=>source?buildDeckContentReview(bundle,deck,fieldChoices,source.entityIds,source.scope):{objects:[],questions:[]},[bundle,deck,fieldChoices,source]);
  const [tab,setTab]=useState<'objects'|'questions'>('objects'),[query,setQuery]=useState(''),[type,setType]=useState(''),[open,setOpen]=useState<Set<string>>(new Set()),[status,setStatus]=useState('');
  const types=useMemo(()=>[...new Map(review.objects.map(o=>[o.entity.type,o.typeLabel])).entries()].sort((a,b)=>a[1].localeCompare(b[1],'ru')),[review]);
  const search=normalize(query.trim());
@@ -30,7 +33,7 @@ export function DeckContentReview({bundle,deck,fieldChoices,onBack}:{bundle:Bund
    <button type="button" aria-pressed={tab==='questions'} onClick={()=>setTab('questions')}>Вопросы <span>{review.questions.length}</span></button>
   </div>
   <div className="review-filters"><input type="search" aria-label="Поиск в содержимом колоды" placeholder="Поиск" value={query} onChange={e=>setQuery(e.target.value)}/><select aria-label="Тип объекта" value={type} onChange={e=>setType(e.target.value)}><option value="">Все типы</option>{types.map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></div>
-  {sourceEntities===undefined?<p role="status">Открываем содержимое…</p>:tab==='objects'?<>
+  {source===undefined?<p role="status">{sourceError?'Состав пакета недоступен':'Открываем содержимое…'}</p>:tab==='objects'?<>
    <div className="review-list-tools"><span>Показано {objects.length}</span><button type="button" onClick={()=>setOpen(new Set(objects.map(o=>o.entity.id)))}>Раскрыть все</button><button type="button" onClick={()=>setOpen(new Set())}>Свернуть</button></div>
    <div className="review-list">{objects.map(o=><details className="review-object" key={o.entity.id} open={open.has(o.entity.id)} onToggle={e=>{const expanded=e.currentTarget.open;setOpen(old=>{if(old.has(o.entity.id)===expanded)return old;const next=new Set(old);if(expanded)next.add(o.entity.id);else next.delete(o.entity.id);return next;});}}>
     <summary><span className="review-number">О{o.number}</span><span><strong>{o.entity.name}</strong><small>{o.typeLabel}{!o.member?' · Вне состава колоды':''} · {o.facts.length} фактов</small></span></summary>
