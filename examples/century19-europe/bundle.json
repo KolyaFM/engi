@@ -1,0 +1,6046 @@
+{
+  "schemaVersion": 3,
+  "name": "XIX век — Европа",
+  "description": "Наполеоновская эпоха, революции и реформы, Россия, объединение Италии и Германии, индустриальная Европа, наука, романтизм и импрессионизм. Короткие вопросы, описания под ⓘ, полные периоды и скрытые начала для хронологии.",
+  "entityTypes": [
+    {
+      "name": "Скульптура",
+      "aliases": [
+        "Sculpture"
+      ]
+    },
+    {
+      "name": "Музыкальное произведение",
+      "aliases": [
+        "Musical composition"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "Год события",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "В каком году?",
+        "sort": "По порядку: от ранних к поздним."
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "on",
+        "timeline": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период события",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "Годы события?",
+        "rangeStart": "Когда началось?",
+        "rangeEnd": "Когда закончилось?"
+      },
+      "shortName": "Период события",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало события",
+          "question": "В каком году началось это событие?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Период правления",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления?",
+        "rangeStart": "Начало правления?",
+        "rangeEnd": "Конец правления?"
+      },
+      "shortName": "Правление",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления",
+          "question": "В каком году началось правление?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Историческая роль",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Чем известен?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Авторы произведения",
+      "valueType": "entity",
+      "multiple": true,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга",
+        "Картина"
+      ],
+      "promptTemplates": {
+        "forward": "Кто автор?",
+        "reverse": "Какое произведение?"
+      },
+      "targetTypes": [
+        "Человек"
+      ],
+      "shortName": "Автор",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    },
+    {
+      "name": "Тема произведения",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "promptTemplates": {
+        "forward": "О чём?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off"
+      }
+    },
+    {
+      "name": "Город памятника",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "promptTemplates": {
+        "forward": "В каком городе?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Архитектурная традиция",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "promptTemplates": {
+        "forward": "Какой стиль?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off",
+        "categorize": "off"
+      }
+    },
+    {
+      "name": "Краткое определение",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Понятие"
+      ],
+      "promptTemplates": {
+        "forward": "Что это?",
+        "reverse": "Какое понятие?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": true,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Автор скульптуры",
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Скульптура"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто скульптор?",
+        "reverse": "Какая скульптура?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    },
+    {
+      "name": "Правление во Франции",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления во Франции?",
+        "rangeStart": "Начало правления во Франции?",
+        "rangeEnd": "Конец правления во Франции?"
+      },
+      "shortName": "Правление во Франции",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления во Франции",
+          "question": "Начало правления во Франции?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Композитор",
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Музыкальное произведение"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто композитор?",
+        "reverse": "Какое произведение?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    },
+    {
+      "name": "Королевская власть в Пруссии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы королевской власти?",
+        "rangeStart": "Начало королевской власти?",
+        "rangeEnd": "Конец королевской власти?"
+      },
+      "shortName": "Королевская власть в Пруссии",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало королевской власти",
+          "question": "Начало королевской власти?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Российской империи",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления?",
+        "rangeStart": "Начало правления?",
+        "rangeEnd": "Конец правления?"
+      },
+      "shortName": "Правление в Российской империи",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления",
+          "question": "Начало правления?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Автор проекта монумента",
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Скульптура"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто автор проекта?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      },
+      "shortName": "Автор проекта монумента"
+    },
+    {
+      "name": "Первое императорское правление во Франции",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Первое императорское правление?",
+        "rangeStart": "Начало первого императорского правления?",
+        "rangeEnd": "Конец первого императорского правления?"
+      },
+      "shortName": "Первое императорское правление во Франции",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало первого императорского правления",
+          "question": "Начало первого императорского правления?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Соединённом королевстве",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления?",
+        "rangeStart": "Начало правления?",
+        "rangeEnd": "Конец правления?"
+      },
+      "shortName": "Правление в Соединённом королевстве",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления",
+          "question": "Начало правления?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Императорская власть в Германской империи",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы императорской власти?",
+        "rangeStart": "Начало германской императорской власти?",
+        "rangeEnd": "Конец германской императорской власти?"
+      },
+      "shortName": "Императорская власть в Германской империи",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало германской императорской власти",
+          "question": "Начало германской императорской власти?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Императорская власть в Австрии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы императорской власти в Австрии?",
+        "rangeStart": "Начало императорской власти в Австрии?",
+        "rangeEnd": "Конец императорской власти в Австрии?"
+      },
+      "shortName": "Императорская власть в Австрии",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало императорской власти в Австрии",
+          "question": "Начало императорской власти в Австрии?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Императорская власть во Франции",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы императорской власти?",
+        "rangeStart": "Начало императорской власти во Франции?",
+        "rangeEnd": "Конец императорской власти во Франции?"
+      },
+      "shortName": "Императорская власть во Франции",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало императорской власти во Франции",
+          "question": "Начало императорской власти во Франции?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Италии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Италии?",
+        "rangeStart": "Начало правления в Италии?",
+        "rangeEnd": "Конец правления в Италии?"
+      },
+      "shortName": "Правление в Италии",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Италии",
+          "question": "Начало правления в Италии?",
+          "sort": "on"
+        }
+      }
+    }
+  ],
+  "entities": [
+    {
+      "name": "Наполеон Бонапарт",
+      "type": "Человек",
+      "aliases": [
+        "Napoleon"
+      ],
+      "description": "В конце XVIII века возвысился как генерал и первый консул. Императорский титул относится уже к 1804 году и не переносится на более ранние кампании. Изображение справочное; достоверность внешности не проверяется. Первый императорский период заканчивается отречением 1814 года; возвращение на Сто дней в 1815 году — отдельный эпизод. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Франция",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Французский полководец и политик, ставший первым консулом и императором",
+          "source": {
+            "kind": "url",
+            "name": "Napoleon",
+            "url": "https://en.wikipedia.org/wiki/Napoleon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Первое императорское правление во Франции",
+          "value": {
+            "start": 1804,
+            "end": 1814
+          },
+          "source": {
+            "kind": "url",
+            "name": "Napoleon",
+            "url": "https://en.wikipedia.org/wiki/Napoleon"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-38.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+          "license": "Public domain; Jacques-Louis David; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Георг III",
+      "type": "Человек",
+      "aliases": [
+        "George III"
+      ],
+      "description": "До 1801 года король Великобритании, затем Соединённого королевства. Регентство его сына с 1811 года не прекращало формального царствования.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Британские острова",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1760,
+            "end": 1820
+          },
+          "source": {
+            "kind": "url",
+            "name": "George III",
+            "url": "https://en.wikipedia.org/wiki/George_III"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Павел I",
+      "type": "Человек",
+      "aliases": [
+        "Paul I of Russia"
+      ],
+      "description": "Сын Екатерины II изменил порядок престолонаследия и многие практики управления. Полный срок царствования продолжается в XIX веке.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Россия",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Российской империи",
+          "value": {
+            "start": 1796,
+            "end": 1801
+          },
+          "source": {
+            "kind": "url",
+            "name": "Paul I of Russia",
+            "url": "https://en.wikipedia.org/wiki/Paul_I_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Война Второй коалиции",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Новая коалиция противостояла Франции в конце революционного десятилетия. Полный период продолжается в XIX веке и не обрезается 1800 годом.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Европа",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1798,
+            "end": 1802
+          },
+          "source": {
+            "kind": "url",
+            "name": "War of the Second Coalition",
+            "url": "https://en.wikipedia.org/wiki/War_of_the_Second_Coalition"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Консульство во Франции",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Формально республиканский режим постепенно сосредоточил власть у первого консула Бонапарта. Период заканчивается учреждением империи уже в XIX веке.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Франция",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1799,
+            "end": 1804
+          },
+          "source": {
+            "kind": "url",
+            "name": "French Consulate",
+            "url": "https://en.wikipedia.org/wiki/French_Consulate"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Промышленный переворот",
+      "type": "Понятие",
+      "aliases": [
+        "Industrial Revolution"
+      ],
+      "description": "Начался в Великобритании и распространялся неравномерно. Спорные условные даты не превращаются в точный период для заучивания.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Общество и культура",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Переход к машинному производству и фабричной организации хозяйства",
+          "source": {
+            "kind": "url",
+            "name": "Industrial Revolution",
+            "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Иоганн Вольфганг Гёте",
+      "type": "Человек",
+      "aliases": [
+        "Johann Wolfgang von Goethe"
+      ],
+      "description": "Связан с «Бурей и натиском» и веймарским классицизмом. Его долгая жизнь и разные этапы работы не ограничены одним столетием.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Литература",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий писатель, автор «Страданий юного Вертера» и «Фауста»",
+          "source": {
+            "kind": "url",
+            "name": "Johann Wolfgang von Goethe",
+            "url": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фридрих Шиллер",
+      "type": "Человек",
+      "aliases": [
+        "Friedrich Schiller"
+      ],
+      "description": "Работал над историческими драмами и теорией искусства. Некоторые известные пьесы, включая «Вильгельма Телля», относятся уже к XIX веку.",
+      "tags": [
+        "XVIII век",
+        "История Европы",
+        "Литература",
+        "XIX век"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий драматург и поэт, автор «Разбойников»",
+          "source": {
+            "kind": "url",
+            "name": "Friedrich Schiller",
+            "url": "https://en.wikipedia.org/wiki/Friedrich_Schiller"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Наполеоновские войны",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Здесь используется распространённая рамка от возобновления англо-французской войны в 1803 году до окончательного поражения Наполеона. Более широкие периодизации могут включать предшествующие революционные войны.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1803,
+            "end": 1815
+          },
+          "source": {
+            "kind": "url",
+            "name": "Napoleonic Wars",
+            "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Коронация Наполеона",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Коронация в парижском Нотр-Даме оформила императорский статус. Она отличается от провозглашения империи и не обозначает начало политической карьеры Бонапарта.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1804,
+          "source": {
+            "kind": "url",
+            "name": "Coronation of Napoleon",
+            "url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Аустерлицкое сражение",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Наполеон разгромил союзную русско-австрийскую армию. Название «битва трёх императоров» относится к этому сражению, а не ко всем войнам коалиций.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1805,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Austerlitz",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Берлинский декрет о континентальной блокаде",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Декрет положил начало системе экономической блокады Великобритании. Это решение Наполеона, а не успешное прекращение всей британской торговли.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1806,
+          "source": {
+            "kind": "url",
+            "name": "Berlin Decree",
+            "url": "https://en.wikipedia.org/wiki/Berlin_Decree"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ликвидация Священной Римской империи",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Франц II отказался от императорской короны и освободил имперские учреждения от обязанностей. Австрийскую императорскую корону он сохранил.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1806,
+          "source": {
+            "kind": "url",
+            "name": "Dissolution of the Holy Roman Empire",
+            "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Тильзитский мир",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Соглашения Наполеона с Россией и Пруссией изменили расстановку сил в Европе. Союз России и Франции оказался временным.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия и Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1807,
+          "source": {
+            "kind": "url",
+            "name": "Treaties of Tilsit",
+            "url": "https://en.wikipedia.org/wiki/Treaties_of_Tilsit"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Война Испании против Наполеона",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Здесь выделен испанский этап сопротивления, начавшийся после вмешательства Наполеона в династический кризис. Более широкая Пиренейская война включает вторжение в Португалию 1807 года.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Испания"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1808,
+            "end": 1814
+          },
+          "source": {
+            "kind": "url",
+            "name": "Peninsular War",
+            "url": "https://en.wikipedia.org/wiki/Peninsular_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Поход Наполеона в Россию",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Вторжение Великой армии завершилось тяжёлым отступлением. Война России с Наполеоном продолжилась заграничными походами в последующие годы.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1812,
+          "source": {
+            "kind": "url",
+            "name": "French invasion of Russia",
+            "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Бородинское сражение",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Крупнейшее сражение русской кампании произошло на подступах к Москве. Тактические оценки спорны; карточка проверяет год, а не однозначную формулу победителя.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1812,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Borodino",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва народов под Лейпцигом",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Коалиционные армии нанесли Наполеону тяжёлое поражение. Сражение предшествовало вторжению союзников во Францию.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Германия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1813,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Leipzig",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Первое отречение Наполеона",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Наполеон отказался от власти и отправился на Эльбу. Это первое отречение; второе произошло после возвращения в следующем году.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1814,
+          "source": {
+            "kind": "url",
+            "name": "Treaty of Fontainebleau (1814)",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Fontainebleau_(1814)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Венский конгресс",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Державы согласовывали послевоенное устройство Европы. Переговоры начались до возвращения Наполеона, а заключительный акт подписан ещё до Ватерлоо.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1814,
+            "end": 1815
+          },
+          "source": {
+            "kind": "url",
+            "name": "Congress of Vienna",
+            "url": "https://en.wikipedia.org/wiki/Congress_of_Vienna"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Возвращение Наполеона на Сто дней",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Наполеон вернулся с Эльбы и вновь занял власть до второго отречения. Название условно; точный период не смешивается с первым императорским царствованием.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1815,
+          "source": {
+            "kind": "url",
+            "name": "Hundred Days",
+            "url": "https://en.wikipedia.org/wiki/Hundred_Days"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Ватерлоо",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Союзные силы Веллингтона и Блюхера разгромили Наполеона. После поражения он вторично отрёкся и был отправлен на Святую Елену.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1815,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Waterloo",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Создание Священного союза",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Монархи России, Австрии и Пруссии заключили соглашение, основанное на религиозно-монархической риторике. Оно не тождественно всем другим союзным договорам Венской системы.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1815,
+          "source": {
+            "kind": "url",
+            "name": "Holy Alliance",
+            "url": "https://en.wikipedia.org/wiki/Holy_Alliance"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Греческая война за независимость",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Используется обычная рамка основных военных действий против османской власти. Международное признание независимости и окончательное оформление королевства относятся к последующим соглашениям.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1821,
+            "end": 1829
+          },
+          "source": {
+            "kind": "url",
+            "name": "Greek War of Independence",
+            "url": "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Признание независимости Греции",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Лондонский протокол признал Грецию независимым государством. Последующее установление монархии и границ не сводится к одной этой дате.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1830,
+          "source": {
+            "kind": "url",
+            "name": "London Protocol (1830)",
+            "url": "https://en.wikipedia.org/wiki/London_Protocol_(1830)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Июльская революция",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Три дня восстания привели к падению Карла X и приходу Луи-Филиппа. Республика тогда не была провозглашена.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1830,
+          "source": {
+            "kind": "url",
+            "name": "July Revolution",
+            "url": "https://en.wikipedia.org/wiki/July_Revolution"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Июльская монархия",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Режим Луи-Филиппа сочетал конституционную монархию с ограниченным избирательным правом. Завершился Февральской революцией.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1830,
+            "end": 1848
+          },
+          "source": {
+            "kind": "url",
+            "name": "July Monarchy",
+            "url": "https://en.wikipedia.org/wiki/July_Monarchy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Февральская революция во Франции",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Восстание свергло Луи-Филиппа и привело ко Второй республике. Это французская революция XIX века, а не российская Февральская революция 1917 года.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1848,
+          "source": {
+            "kind": "url",
+            "name": "French Revolution of 1848",
+            "url": "https://en.wikipedia.org/wiki/French_Revolution_of_1848"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Весна народов",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Волна революций охватила Францию, германские и итальянские государства, владения Габсбургов. Рамка включает последующее подавление ряда движений в 1849 году.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1848,
+            "end": 1849
+          },
+          "source": {
+            "kind": "url",
+            "name": "Revolutions of 1848",
+            "url": "https://en.wikipedia.org/wiki/Revolutions_of_1848"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Провозглашение Третьей французской республики",
+      "type": "Событие",
+      "aliases": [],
+      "description": "После поражения при Седане и падения Наполеона III в Париже провозгласили республику. Утверждение её конституционного устройства происходило позднее.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1870,
+          "source": {
+            "kind": "url",
+            "name": "French Third Republic",
+            "url": "https://en.wikipedia.org/wiki/French_Third_Republic"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Парижская коммуна",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Революционная власть существовала в Париже весной после франко-прусской войны. Краткое существование не превращается в условный многолетний период.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1871,
+          "source": {
+            "kind": "url",
+            "name": "Paris Commune",
+            "url": "https://en.wikipedia.org/wiki/Paris_Commune"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Начало дела Дрейфуса",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Арест и осуждение офицера Альфреда Дрейфуса положили начало крупному политическому делу. Его реабилитация относится уже к XX веку.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1894,
+          "source": {
+            "kind": "url",
+            "name": "Dreyfus affair",
+            "url": "https://en.wikipedia.org/wiki/Dreyfus_affair"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Провозглашение Королевства Италия",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Королевство объединило значительную часть итальянских земель под властью Виктора Эммануила II. Венеция и Рим вошли позже.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1861,
+          "source": {
+            "kind": "url",
+            "name": "Kingdom of Italy",
+            "url": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Рима итальянскими войсками",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Войска Италии заняли Рим и прекратили светскую власть папы над городом. Столицей королевства он стал в следующем году.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1870,
+          "source": {
+            "kind": "url",
+            "name": "Capture of Rome",
+            "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Австро-прусская война",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Пруссия одержала победу и вытеснила Австрию из процесса германского объединения. Главная кампания уложилась в один год.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1866,
+          "source": {
+            "kind": "url",
+            "name": "Austro-Prussian War",
+            "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Франко-прусская война",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Франция воевала с Пруссией и союзными германскими государствами. Падение Второй империи произошло ещё до окончания войны.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Западная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1870,
+            "end": 1871
+          },
+          "source": {
+            "kind": "url",
+            "name": "Franco-Prussian War",
+            "url": "https://en.wikipedia.org/wiki/Franco-Prussian_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Провозглашение Германской империи",
+      "type": "Событие",
+      "aliases": [],
+      "description": "В Версале Вильгельма I провозгласили германским императором. Объединение происходило под прусским руководством без включения Австрии.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Германия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1871,
+          "source": {
+            "kind": "url",
+            "name": "Unification of Germany",
+            "url": "https://en.wikipedia.org/wiki/Unification_of_Germany"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Австро-венгерское соглашение",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Соглашение создало дуалистическое устройство Австро-Венгрии. Общий монарх и некоторые министерства сочетались с отдельными политическими институтами двух частей.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Габсбурги"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1867,
+          "source": {
+            "kind": "url",
+            "name": "Austro-Hungarian Compromise of 1867",
+            "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Крымская война",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Россия воевала с Османской империей и её союзниками. Боевые действия шли не только в Крыму; мир подписали в Париже.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия и Европа"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1853,
+            "end": 1856
+          },
+          "source": {
+            "kind": "url",
+            "name": "Crimean War",
+            "url": "https://en.wikipedia.org/wiki/Crimean_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Восстание декабристов",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Выступление на Сенатской площади произошло во время династического кризиса после смерти Александра I. Движение и следствие не ограничивались одним петербургским эпизодом.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1825,
+          "source": {
+            "kind": "url",
+            "name": "Decembrist revolt",
+            "url": "https://en.wikipedia.org/wiki/Decembrist_revolt"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Отмена крепостного права в России",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Манифест Александра II начал освобождение помещичьих крестьян. Земельные отношения, выкуп и временнообязанное состояние сохраняли сложные переходные условия.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1861,
+          "source": {
+            "kind": "url",
+            "name": "Emancipation reform of 1861",
+            "url": "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Земская реформа",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Учреждены выборные органы местного самоуправления в ряде губерний. Сословное представительство и ограниченный охват отличали их от всеобщей демократии.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1864,
+          "source": {
+            "kind": "url",
+            "name": "Zemstvo",
+            "url": "https://en.wikipedia.org/wiki/Zemstvo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Судебная реформа Александра II",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Судебные уставы вводили новые принципы суда, адвокатуру и суд присяжных. Исключения и последующие ограничения не позволяют считать все суды полностью одинаковыми.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1864,
+          "source": {
+            "kind": "url",
+            "name": "Judicial reform of Alexander II",
+            "url": "https://en.wikipedia.org/wiki/Judicial_reform_of_Alexander_II"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Убийство Александра II",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Император погиб в результате покушения народовольцев в Петербурге. Это не начало или завершение всех реформ его эпохи.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1881,
+          "source": {
+            "kind": "url",
+            "name": "Assassination of Alexander II of Russia",
+            "url": "https://en.wikipedia.org/wiki/Assassination_of_Alexander_II_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Русско-турецкая война за освобождение Балкан",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Россия и её союзники воевали с Османской империей. Сан-Стефанские условия были существенно пересмотрены на Берлинском конгрессе.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия и Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1877,
+            "end": 1878
+          },
+          "source": {
+            "kind": "url",
+            "name": "Russo-Turkish War (1877–1878)",
+            "url": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1877%E2%80%931878)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Берлинский конгресс",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Конгресс пересмотрел итоги русско-турецкой войны и изменил устройство Балкан. Он отличается от более поздней Берлинской конференции по Африке.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа и Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1878,
+          "source": {
+            "kind": "url",
+            "name": "Congress of Berlin",
+            "url": "https://en.wikipedia.org/wiki/Congress_of_Berlin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Великая парламентская реформа",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Реформа изменила представительство и расширила электорат. Она не ввела всеобщее избирательное право и не предоставила его женщинам.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Великобритания"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1832,
+          "source": {
+            "kind": "url",
+            "name": "Reform Act 1832",
+            "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseofcommons/reformacts/overview/reformact1832/"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Принятие британского акта об отмене рабства",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Акт принят в 1833 году, основные положения вступили в силу в 1834-м. Были исключения и переходная система принудительного ученичества; закон не отменил рабство во всём мире.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Британская империя"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1833,
+          "source": {
+            "kind": "url",
+            "name": "Slavery Abolition Act 1833",
+            "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Начало Великого голода в Ирландии",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Неурожаи картофеля на фоне социальных и политических условий вызвали массовый голод и эмиграцию. Проверяется начало, поскольку границы всего кризиса в источниках различаются.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Ирландия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1845,
+          "source": {
+            "kind": "url",
+            "name": "Great Famine (Ireland)",
+            "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Открытие дороги Стоктон — Дарлингтон",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Открытие стало важным этапом применения паровозов на публичной железной дороге. Поезда, перевозки грузов, конная тяга и пассажирское сообщение развивались не одномоментно.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Великобритания"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1825,
+          "source": {
+            "kind": "url",
+            "name": "Stockton and Darlington Railway",
+            "url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Открытие Суэцкого канала",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Канал связал Средиземное и Красное моря и изменил международную торговлю. История строительства включает труд египетских работников, европейский капитал и политическое давление.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа и Средиземноморье"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1869,
+          "source": {
+            "kind": "url",
+            "name": "Suez Canal",
+            "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Первое издание «Происхождения видов»",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Книга Дарвина изложила теорию эволюции посредством естественного отбора. Альфред Рассел Уоллес независимо развивал близкую идею; теория не возникла из одной книги в один момент.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1859,
+          "source": {
+            "kind": "url",
+            "name": "On the Origin of Species",
+            "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Публикация периодического закона",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Менделеев представил систему элементов и сформулировал периодическую закономерность. Работы других исследователей и позднейшее уточнение по атомному номеру не исключаются.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1869,
+          "source": {
+            "kind": "url",
+            "name": "Dmitri Mendeleev",
+            "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Открытие рентгеновских лучей",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Рентген обнаружил новый вид излучения и исследовал его свойства. Позднейшие медицинские применения не тождественны первому наблюдению.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1895,
+          "source": {
+            "kind": "url",
+            "name": "Wilhelm Röntgen",
+            "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Открытие радиоактивности Беккерелем",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Беккерель обнаружил самопроизвольное излучение соединений урана. Последующие исследования Кюри расширили понимание явления, но относятся к другим опытам.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1896,
+          "source": {
+            "kind": "url",
+            "name": "Henri Becquerel",
+            "url": "https://en.wikipedia.org/wiki/Henri_Becquerel"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Открытие полония и радия",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Мария и Пьер Кюри объявили об открытии полония, затем радия; в работе над радием участвовал также Гюстав Бемон. Это не дата выделения чистого металлического радия.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1898,
+          "source": {
+            "kind": "url",
+            "name": "Marie Curie",
+            "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Вакцинация Пастера против бешенства",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Группа Пастера применила разработанную профилактику к укушенному ребёнку Жозефу Мейстеру. Постконтактная вакцинация не является первой прививкой вообще.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1885,
+          "source": {
+            "kind": "url",
+            "name": "Rabies vaccine",
+            "url": "https://en.wikipedia.org/wiki/Rabies_vaccine"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Основание Первого интернационала",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Международное товарищество рабочих создано в Лондоне. Оно объединяло разные течения и не тождественно позднейшим интернационалам.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1864,
+          "source": {
+            "kind": "url",
+            "name": "International Workingmen's Association",
+            "url": "https://en.wikipedia.org/wiki/International_Workingmen%27s_Association"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Гражданская война в США",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Война Союза и Конфедерации была тесно связана с рабством и его распространением. Европейские державы следили за конфликтом, но признание независимости Конфедерации не состоялось.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Атлантический мир"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1861,
+            "end": 1865
+          },
+          "source": {
+            "kind": "url",
+            "name": "American Civil War",
+            "url": "https://en.wikipedia.org/wiki/American_Civil_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Тринадцатая поправка к Конституции США",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Поправка запретила рабство и подневольное состояние с оговоркой о наказании за преступление. Она отличается от более ранней Прокламации об освобождении.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Атлантический мир"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1865,
+          "source": {
+            "kind": "url",
+            "name": "Thirteenth Amendment to the United States Constitution",
+            "url": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Берлинская конференция по Африке",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Европейские державы и другие участники согласовывали правила колониального соперничества. Африканские общества не получили равного представительства; не все границы были начерчены сразу на этой конференции.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европейские империи"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1884,
+            "end": 1885
+          },
+          "source": {
+            "kind": "url",
+            "name": "Berlin Conference",
+            "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Открытие Эйфелевой башни",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Выставка связана со столетием Французской революции и открытием Эйфелевой башни. Это конкретная выставка, а не все парижские экспозиции XIX века.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1889,
+          "source": {
+            "kind": "url",
+            "name": "Eiffel Tower",
+            "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Первая Гаагская мирная конференция",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Созвана по инициативе российского императора Николая II и посвящена ограничениям войны и мирному разрешению споров. Конвенции 1907 года относятся ко второй конференции.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1899,
+          "source": {
+            "kind": "url",
+            "name": "Hague Conventions of 1899 and 1907",
+            "url": "https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Александр I",
+      "type": "Человек",
+      "aliases": [
+        "Alexander I of Russia"
+      ],
+      "description": "Российский император времени наполеоновских войн и Венской системы. Начало царствования связано с гибелью Павла I, а конец — с династическим кризисом перед выступлением декабристов.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Российской империи",
+          "value": {
+            "start": 1801,
+            "end": 1825
+          },
+          "source": {
+            "kind": "url",
+            "name": "Alexander I of Russia",
+            "url": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Николай I",
+      "type": "Человек",
+      "aliases": [
+        "Nicholas I of Russia"
+      ],
+      "description": "Вступил на престол во время кризиса 1825 года. Умер до окончания Крымской войны; мир заключил уже Александр II.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Российской империи",
+          "value": {
+            "start": 1825,
+            "end": 1855
+          },
+          "source": {
+            "kind": "url",
+            "name": "Nicholas I of Russia",
+            "url": "https://en.wikipedia.org/wiki/Nicholas_I_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Александр II",
+      "type": "Человек",
+      "aliases": [
+        "Alexander II of Russia"
+      ],
+      "description": "Император эпохи Великих реформ и отмены крепостного права. Погиб при покушении народовольцев, а не отрёкся от престола.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Российской империи",
+          "value": {
+            "start": 1855,
+            "end": 1881
+          },
+          "source": {
+            "kind": "url",
+            "name": "Alexander II of Russia",
+            "url": "https://en.wikipedia.org/wiki/Alexander_II_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Александр III",
+      "type": "Человек",
+      "aliases": [
+        "Alexander III of Russia"
+      ],
+      "description": "Российский император после убийства Александра II. Его царствование связано с усилением охранительной политики и развитием промышленности.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Российской империи",
+          "value": {
+            "start": 1881,
+            "end": 1894
+          },
+          "source": {
+            "kind": "url",
+            "name": "Alexander III of Russia",
+            "url": "https://en.wikipedia.org/wiki/Alexander_III_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Николай II",
+      "type": "Человек",
+      "aliases": [
+        "Nicholas II of Russia"
+      ],
+      "description": "Последний российский император. Его полный срок власти продолжается в XX веке и заканчивается отречением, а не казнью в 1918 году.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Россия"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Российской империи",
+          "value": {
+            "start": 1894,
+            "end": 1917
+          },
+          "source": {
+            "kind": "url",
+            "name": "Nicholas II of Russia",
+            "url": "https://en.wikipedia.org/wiki/Nicholas_II_of_Russia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Георг IV",
+      "type": "Человек",
+      "aliases": [
+        "George IV"
+      ],
+      "description": "Королём стал после смерти Георга III. Более раннее регентство с 1811 года не подменяет начало королевского царствования.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Великобритания"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Соединённом королевстве",
+          "value": {
+            "start": 1820,
+            "end": 1830
+          },
+          "source": {
+            "kind": "url",
+            "name": "George IV",
+            "url": "https://en.wikipedia.org/wiki/George_IV"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Вильгельм IV",
+      "type": "Человек",
+      "aliases": [
+        "William IV"
+      ],
+      "description": "Британский король, при котором принята парламентская реформа 1832 года. Регентство и более ранняя морская служба не включены в срок королевской власти.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Великобритания"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Соединённом королевстве",
+          "value": {
+            "start": 1830,
+            "end": 1837
+          },
+          "source": {
+            "kind": "url",
+            "name": "William IV",
+            "url": "https://en.wikipedia.org/wiki/William_IV"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Виктория",
+      "type": "Человек",
+      "aliases": [
+        "Queen Victoria"
+      ],
+      "description": "Британская королева, чьё царствование дало название Викторианской эпохе. Императрицей Индии стала позже; её смерть приходится на начало XX века. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Великобритания"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Соединённом королевстве",
+          "value": {
+            "start": 1837,
+            "end": 1901
+          },
+          "source": {
+            "kind": "url",
+            "name": "Queen Victoria",
+            "url": "https://www.royal.uk/queen-victoria"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-32.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg",
+          "license": "Public domain; Alexander Bassano; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фридрих Вильгельм III",
+      "type": "Человек",
+      "aliases": [
+        "Frederick William III of Prussia"
+      ],
+      "description": "Прусский король эпохи поражения от Наполеона, реформ и последующей реставрации. Полный период начинается в XVIII веке.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Пруссия"
+      ],
+      "facts": [
+        {
+          "property": "Королевская власть в Пруссии",
+          "value": {
+            "start": 1797,
+            "end": 1840
+          },
+          "source": {
+            "kind": "url",
+            "name": "Frederick William III of Prussia",
+            "url": "https://en.wikipedia.org/wiki/Frederick_William_III_of_Prussia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фридрих Вильгельм IV",
+      "type": "Человек",
+      "aliases": [
+        "Frederick William IV of Prussia"
+      ],
+      "description": "Прусский король отверг императорскую корону, предложенную Франкфуртским парламентом. Регентство его брата с 1858 года не завершало формальное царствование.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Пруссия"
+      ],
+      "facts": [
+        {
+          "property": "Королевская власть в Пруссии",
+          "value": {
+            "start": 1840,
+            "end": 1861
+          },
+          "source": {
+            "kind": "url",
+            "name": "Frederick William IV of Prussia",
+            "url": "https://en.wikipedia.org/wiki/Frederick_William_IV_of_Prussia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Вильгельм I",
+      "type": "Человек",
+      "aliases": [
+        "William I, German Emperor"
+      ],
+      "description": "Германским императором стал при объединении Германии. Прусским королём был с 1861 года; два разных титула имеют разные начала.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Германия"
+      ],
+      "facts": [
+        {
+          "property": "Императорская власть в Германской империи",
+          "value": {
+            "start": 1871,
+            "end": 1888
+          },
+          "source": {
+            "kind": "url",
+            "name": "William I, German Emperor",
+            "url": "https://en.wikipedia.org/wiki/William_I,_German_Emperor"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Вильгельм II",
+      "type": "Человек",
+      "aliases": [
+        "Wilhelm II"
+      ],
+      "description": "Последний германский император и прусский король. Его полный срок власти продолжается до конца Первой мировой войны и отречения в XX веке.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Германия"
+      ],
+      "facts": [
+        {
+          "property": "Императорская власть в Германской империи",
+          "value": {
+            "start": 1888,
+            "end": 1918
+          },
+          "source": {
+            "kind": "url",
+            "name": "Wilhelm II",
+            "url": "https://en.wikipedia.org/wiki/Wilhelm_II"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Франц II/I Габсбург",
+      "type": "Человек",
+      "aliases": [
+        "Francis II, Holy Roman Emperor"
+      ],
+      "description": "Один человек: Франц II — император Священной Римской империи в 1792–1806 годах, Франц I — император Австрии в 1804–1835 годах. Здесь проверяется австрийский титул.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Габсбурги"
+      ],
+      "facts": [
+        {
+          "property": "Императорская власть в Австрии",
+          "value": {
+            "start": 1804,
+            "end": 1835
+          },
+          "source": {
+            "kind": "url",
+            "name": "Francis II, Holy Roman Emperor",
+            "url": "https://www.habsburger.net/en/persons/habsburg-emperor/franz-ii-i"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Франц Иосиф I",
+      "type": "Человек",
+      "aliases": [
+        "Franz Joseph I of Austria"
+      ],
+      "description": "Император Австрии пережил преобразование владений в Австро-Венгрию в 1867 году. Австрийский титул и непрерывное царствование при этом сохранились.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Габсбурги"
+      ],
+      "facts": [
+        {
+          "property": "Императорская власть в Австрии",
+          "value": {
+            "start": 1848,
+            "end": 1916
+          },
+          "source": {
+            "kind": "url",
+            "name": "Franz Joseph I of Austria",
+            "url": "https://en.wikipedia.org/wiki/Franz_Joseph_I_of_Austria"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Карл X Французский",
+      "type": "Человек",
+      "aliases": [
+        "Charles X of France"
+      ],
+      "description": "Король из старшей линии Бурбонов потерял власть после Июльской революции. Позднейшие династические притязания не продлевают фактическое царствование.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Правление во Франции",
+          "value": {
+            "start": 1824,
+            "end": 1830
+          },
+          "source": {
+            "kind": "url",
+            "name": "Charles X of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_X_of_France"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Луи-Филипп I",
+      "type": "Человек",
+      "aliases": [
+        "Louis Philippe I"
+      ],
+      "description": "Король французов из Орлеанского дома правил во время Июльской монархии. Отрёкся в ходе Февральской революции.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Правление во Франции",
+          "value": {
+            "start": 1830,
+            "end": 1848
+          },
+          "source": {
+            "kind": "url",
+            "name": "Louis Philippe I",
+            "url": "https://en.wikipedia.org/wiki/Louis_Philippe_I"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Наполеон III",
+      "type": "Человек",
+      "aliases": [
+        "Napoleon III"
+      ],
+      "description": "До империи был президентом Второй республики. Императорский период начинается в 1852 году и заканчивается падением режима после Седана, а не его смертью.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Императорская власть во Франции",
+          "value": {
+            "start": 1852,
+            "end": 1870
+          },
+          "source": {
+            "kind": "url",
+            "name": "Napoleon III",
+            "url": "https://en.wikipedia.org/wiki/Napoleon_III"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Виктор Эммануил II",
+      "type": "Человек",
+      "aliases": [
+        "Victor Emmanuel II"
+      ],
+      "description": "Первый король объединённой Италии. Сардинской короной обладал с 1849 года, но она не подменяет начало итальянского королевского титула.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Правление в Италии",
+          "value": {
+            "start": 1861,
+            "end": 1878
+          },
+          "source": {
+            "kind": "url",
+            "name": "Victor Emmanuel II",
+            "url": "https://en.wikipedia.org/wiki/Victor_Emmanuel_II"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Людовик XVIII",
+      "type": "Человек",
+      "aliases": [
+        "Louis XVIII"
+      ],
+      "description": "Правил в 1814–1815 и снова в 1815–1824 годах с перерывом на Сто дней. Непрерывный период 1814–1824 не задаётся как проверяемый факт.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Французский король из Бурбонов, восстановленный после падения Наполеона",
+          "source": {
+            "kind": "url",
+            "name": "Louis XVIII",
+            "url": "https://en.wikipedia.org/wiki/Louis_XVIII"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Отто фон Бисмарк",
+      "type": "Человек",
+      "aliases": [
+        "Otto von Bismarck"
+      ],
+      "description": "Был прусским министром-президентом и первым рейхсканцлером Германской империи. Разные должности и их сроки не сведены к одному общему периоду. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Германия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Прусский и германский государственный деятель, руководивший объединением Германии",
+          "source": {
+            "kind": "url",
+            "name": "Otto von Bismarck",
+            "url": "https://en.wikipedia.org/wiki/Otto_von_Bismarck"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-33.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg",
+          "license": "Public domain; Unknown author Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Джузеппе Гарибальди",
+      "type": "Человек",
+      "aliases": [
+        "Giuseppe Garibaldi"
+      ],
+      "description": "Участвовал в движении за объединение Италии и передал завоёванные южные территории монархии Виктора Эммануила II. Его республиканские взгляды не тождественны политике Кавура.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Итальянский революционер и военачальник, возглавивший поход Тысячи",
+          "source": {
+            "kind": "url",
+            "name": "Giuseppe Garibaldi",
+            "url": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Камилло Кавур",
+      "type": "Человек",
+      "aliases": [
+        "Camillo Benso, Count of Cavour"
+      ],
+      "description": "Глава правительства Сардинского королевства стал первым главой правительства Италии. Дипломатическая и экономическая деятельность дополняла военные кампании объединения.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Сардинский государственный деятель, сыгравший ключевую дипломатическую роль в объединении Италии",
+          "source": {
+            "kind": "url",
+            "name": "Camillo Benso, Count of Cavour",
+            "url": "https://en.wikipedia.org/wiki/Camillo_Benso,_Count_of_Cavour"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Клеменс фон Меттерних",
+      "type": "Человек",
+      "aliases": [
+        "Klemens von Metternich"
+      ],
+      "description": "Выступал за монархический порядок и против революционных движений. Священный союз и вся система европейских соглашений не были единоличным творением одного дипломата.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Габсбурги"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Австрийский дипломат, один из главных организаторов Венской системы",
+          "source": {
+            "kind": "url",
+            "name": "Klemens von Metternich",
+            "url": "https://en.wikipedia.org/wiki/Klemens_von_Metternich"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Авраам Линкольн",
+      "type": "Человек",
+      "aliases": [
+        "Abraham Lincoln"
+      ],
+      "description": "Возглавлял Союз в войне с Конфедерацией. Прокламация об освобождении и Тринадцатая поправка имели разный правовой охват и не являются одним документом.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Атлантический мир"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Президент США во время Гражданской войны и борьбы за отмену рабства",
+          "source": {
+            "kind": "url",
+            "name": "Abraham Lincoln",
+            "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Флоренс Найтингейл",
+      "type": "Человек",
+      "aliases": [
+        "Florence Nightingale"
+      ],
+      "description": "Использовала статистику и организационные меры для улучшения ухода и санитарных условий. Развитие профессии не сводится к единственному человеку или одному военному госпиталю.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Медицина"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Британская реформатор сестринского дела, известная работой во время Крымской войны",
+          "source": {
+            "kind": "url",
+            "name": "Florence Nightingale",
+            "url": "https://en.wikipedia.org/wiki/Florence_Nightingale"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Виктор Гюго",
+      "type": "Человек",
+      "aliases": [
+        "Victor Hugo"
+      ],
+      "description": "Поэт, драматург и романист участвовал в политической жизни Франции. После переворота Луи-Наполеона в 1851 году жил в изгнании, где продолжал литературную и общественную работу.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Французский писатель романтизма, автор «Отверженных»",
+          "source": {
+            "kind": "url",
+            "name": "Victor Hugo",
+            "url": "https://en.wikipedia.org/wiki/Victor_Hugo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Лев Толстой",
+      "type": "Человек",
+      "aliases": [
+        "Leo Tolstoy"
+      ],
+      "description": "Создавал художественные и религиозно-философские произведения. События наполеоновской эпохи в романе написаны спустя десятилетия после самих войн. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Русский писатель, автор «Войны и мира» и «Анны Карениной»",
+          "source": {
+            "kind": "url",
+            "name": "Leo Tolstoy",
+            "url": "https://en.wikipedia.org/wiki/Leo_Tolstoy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-36.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+          "license": "Public domain; Sergei Prokudin-Gorskii; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фёдор Достоевский",
+      "type": "Человек",
+      "aliases": [
+        "Fyodor Dostoevsky"
+      ],
+      "description": "Его романы исследуют нравственный выбор, веру и общественные конфликты. Арест по делу петрашевцев, каторга и последующее возвращение к литературе стали важными рубежами его жизни.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Русский писатель, автор «Преступления и наказания» и «Братьев Карамазовых»",
+          "source": {
+            "kind": "url",
+            "name": "Fyodor Dostoevsky",
+            "url": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Александр Пушкин",
+      "type": "Человек",
+      "aliases": [
+        "Alexander Pushkin"
+      ],
+      "description": "Работал в поэзии, прозе и драматургии. Позднейшие оперы по его сюжетам имеют собственных композиторов.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Русский поэт и писатель, автор романа в стихах «Евгений Онегин»",
+          "source": {
+            "kind": "url",
+            "name": "Alexander Pushkin",
+            "url": "https://en.wikipedia.org/wiki/Alexander_Pushkin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Джейн Остин",
+      "type": "Человек",
+      "aliases": [
+        "Jane Austen"
+      ],
+      "description": "Её романы исследуют нравы, отношения и положение женщин в обществе. Позднейшие экранизации не заменяют оригинальные произведения.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Английская писательница, автор «Гордости и предубеждения»",
+          "source": {
+            "kind": "url",
+            "name": "Jane Austen",
+            "url": "https://en.wikipedia.org/wiki/Jane_Austen"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Чарльз Диккенс",
+      "type": "Человек",
+      "aliases": [
+        "Charles Dickens"
+      ],
+      "description": "Изображал социальные противоречия и повседневную жизнь викторианского общества. Многие романы первоначально выходили частями.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Английский романист, автор «Оливера Твиста»",
+          "source": {
+            "kind": "url",
+            "name": "Charles Dickens",
+            "url": "https://en.wikipedia.org/wiki/Charles_Dickens"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Карл Маркс",
+      "type": "Человек",
+      "aliases": [
+        "Karl Marx"
+      ],
+      "description": "Разрабатывал критику политической экономии и теорию исторического развития. Второй и третий тома «Капитала» изданы Энгельсом после его смерти.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Мысль"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий мыслитель, автор «Капитала» и соавтор коммунистического манифеста",
+          "source": {
+            "kind": "url",
+            "name": "Karl Marx",
+            "url": "https://en.wikipedia.org/wiki/Karl_Marx"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фридрих Энгельс",
+      "type": "Человек",
+      "aliases": [
+        "Friedrich Engels"
+      ],
+      "description": "Совместно с Марксом написал «Манифест Коммунистической партии». Редакторство поздних томов и авторство первого тома «Капитала» — разные роли.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Мысль"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий мыслитель, соавтор Маркса и редактор посмертных томов «Капитала»",
+          "source": {
+            "kind": "url",
+            "name": "Friedrich Engels",
+            "url": "https://en.wikipedia.org/wiki/Friedrich_Engels"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Чарлз Дарвин",
+      "type": "Человек",
+      "aliases": [
+        "Charles Darwin"
+      ],
+      "description": "Опирался на многолетние исследования. Альфред Рассел Уоллес независимо пришёл к близкой идее естественного отбора, что отражено в истории совместного представления 1858 года. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Британский натуралист, разработавший теорию эволюции путём естественного отбора",
+          "source": {
+            "kind": "url",
+            "name": "Charles Darwin",
+            "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-34.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
+          "license": "Public domain; Charles_Darwin_seated.jpg : Henry Maull (1829–1914) and John Fox (1832–1907) (Maull & Fox) [ 3 ; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Дмитрий Менделеев",
+      "type": "Человек",
+      "aliases": [
+        "Dmitri Mendeleev"
+      ],
+      "description": "Предсказывал свойства ещё не открытых элементов. Современная таблица по атомным номерам отличается от первоначального расположения по атомным массам.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Русский химик, сформулировавший периодический закон химических элементов",
+          "source": {
+            "kind": "url",
+            "name": "Dmitri Mendeleev",
+            "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Луи Пастер",
+      "type": "Человек",
+      "aliases": [
+        "Louis Pasteur"
+      ],
+      "description": "Связан с микробиологией, изучением брожения и профилактикой инфекций. Его исследования были коллективной работой и имели важные предшествующие результаты.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Французский исследователь микроорганизмов, пастеризации и вакцин",
+          "source": {
+            "kind": "url",
+            "name": "Louis Pasteur",
+            "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Мария Склодовская-Кюри",
+      "type": "Человек",
+      "aliases": [
+        "Marie Curie"
+      ],
+      "description": "Работала вместе с Пьером Кюри и другими исследователями. Нобелевские премии и выделение металлического радия относятся уже к XX веку. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Учёная польского происхождения, исследовавшая радиоактивность во Франции",
+          "source": {
+            "kind": "url",
+            "name": "Marie Curie",
+            "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-35.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+          "license": "Public domain; Henri Manuel; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Вильгельм Рентген",
+      "type": "Человек",
+      "aliases": [
+        "Wilhelm Röntgen"
+      ],
+      "description": "Обнаружил новый вид лучей в конце XIX века. Его Нобелевская премия была вручена позже, в 1901 году.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий физик, открывший рентгеновское излучение",
+          "source": {
+            "kind": "url",
+            "name": "Wilhelm Röntgen",
+            "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Майкл Фарадей",
+      "type": "Человек",
+      "aliases": [
+        "Michael Faraday"
+      ],
+      "description": "Экспериментальные работы заложили основы важных электротехнических применений. Первые опыты и массовая электрификация не совпадают по времени.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Британский исследователь электромагнитной индукции и электрохимии",
+          "source": {
+            "kind": "url",
+            "name": "Michael Faraday",
+            "url": "https://en.wikipedia.org/wiki/Michael_Faraday"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Джеймс Клерк Максвелл",
+      "type": "Человек",
+      "aliases": [
+        "James Clerk Maxwell"
+      ],
+      "description": "Объединил электрические, магнитные и оптические явления в общей теории. Современная компактная запись уравнений сформировалась при участии последующих исследователей.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Наука"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Шотландский физик, создавший классическую теорию электромагнитного поля",
+          "source": {
+            "kind": "url",
+            "name": "James Clerk Maxwell",
+            "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Людвиг ван Бетховен",
+      "type": "Человек",
+      "aliases": [
+        "Ludwig van Beethoven"
+      ],
+      "description": "Работал главным образом в Вене. Его Девятая симфония включает хор на слова Шиллера, но поэт не является композитором симфонии.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий композитор, связавший венский классицизм с музыкальным романтизмом",
+          "source": {
+            "kind": "url",
+            "name": "Ludwig van Beethoven",
+            "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фридерик Шопен",
+      "type": "Человек",
+      "aliases": [
+        "Frédéric Chopin"
+      ],
+      "description": "Большую часть зрелой жизни провёл во Франции. Ноктюрны, мазурки и полонезы составляют разные группы его произведений.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Польский композитор и пианист, мастер фортепианных жанров романтизма",
+          "source": {
+            "kind": "url",
+            "name": "Frédéric Chopin",
+            "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Пётр Чайковский",
+      "type": "Человек",
+      "aliases": [
+        "Pyotr Ilyich Tchaikovsky"
+      ],
+      "description": "Создавал оперы, балеты, симфонии и камерные произведения. Сценические редакции балетов после его смерти не являются новыми авторскими сочинениями.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Русский композитор, автор «Лебединого озера» и «Пиковой дамы»",
+          "source": {
+            "kind": "url",
+            "name": "Pyotr Ilyich Tchaikovsky",
+            "url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Рихард Вагнер",
+      "type": "Человек",
+      "aliases": [
+        "Richard Wagner"
+      ],
+      "description": "Работал над музыкальной и драматической целостностью оперы. Его творчество и общественные взгляды рассматриваются как разные аспекты биографии.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий композитор музыкальных драм и цикла «Кольцо нибелунга»",
+          "source": {
+            "kind": "url",
+            "name": "Richard Wagner",
+            "url": "https://en.wikipedia.org/wiki/Richard_Wagner"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Джузеппе Верди",
+      "type": "Человек",
+      "aliases": [
+        "Giuseppe Verdi"
+      ],
+      "description": "Оперные либретто создавали другие авторы в сотрудничестве с композитором. Политические ассоциации его музыки не заменяют историю конкретных произведений.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Итальянский оперный композитор, автор «Травиаты»",
+          "source": {
+            "kind": "url",
+            "name": "Giuseppe Verdi",
+            "url": "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Клод Моне",
+      "type": "Человек",
+      "aliases": [
+        "Claude Monet"
+      ],
+      "description": "Его пейзажи и серии исследуют свет и изменчивость восприятия. Часть знаменитых поздних серий создавалась уже в XX веке. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Французский живописец, один из ведущих мастеров импрессионизма",
+          "source": {
+            "kind": "url",
+            "name": "Claude Monet",
+            "url": "https://en.wikipedia.org/wiki/Claude_Monet"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/portrait-37.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+          "license": "Public domain; Nadar; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Винсент ван Гог",
+      "type": "Человек",
+      "aliases": [
+        "Vincent van Gogh"
+      ],
+      "description": "Работал также во Франции и Бельгии. Позднейшая известность произведений не означает их коммерческого успеха при жизни художника.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Нидерландский художник постимпрессионизма, автор «Звёздной ночи»",
+          "source": {
+            "kind": "url",
+            "name": "Vincent van Gogh",
+            "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Эжен Делакруа",
+      "type": "Человек",
+      "aliases": [
+        "Eugène Delacroix"
+      ],
+      "description": "Картина со Свободой связана с Июльской революцией 1830 года. Она не изображает буквально штурм Бастилии 1789 года.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Французский художник романтизма, автор «Свободы, ведущей народ»",
+          "source": {
+            "kind": "url",
+            "name": "Eugène Delacroix",
+            "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Илья Репин",
+      "type": "Человек",
+      "aliases": [
+        "Ilya Repin"
+      ],
+      "description": "Его творчество охватывает разные общественные и исторические сюжеты. Время написания исторической картины не тождественно времени её сюжета.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Художник, автор «Бурлаков на Волге» и участник передвижнического движения",
+          "source": {
+            "kind": "url",
+            "name": "Ilya Repin",
+            "url": "https://en.wikipedia.org/wiki/Ilya_Repin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Гюстав Флобер",
+      "type": "Человек",
+      "aliases": [
+        "Gustave Flaubert"
+      ],
+      "description": "Французский романист, автор «Госпожи Бовари». Известен тщательной работой над стилем и дистанцией между автором и повествователем.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Стендаль",
+      "type": "Человек",
+      "aliases": [
+        "Stendhal"
+      ],
+      "description": "Литературный псевдоним французского писателя Анри Бейля. Автор «Красного и чёрного» исследовал честолюбие и общественные противоречия.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Каспар Давид Фридрих",
+      "type": "Человек",
+      "aliases": [
+        "Caspar David Friedrich"
+      ],
+      "description": "Немецкий живописец романтизма известен пейзажами с символическим содержанием. Его фигуры со спины не обязательно являются документальными портретами.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Уильям Тёрнер",
+      "type": "Человек",
+      "aliases": [
+        "J. M. W. Turner"
+      ],
+      "description": "Британский художник исследовал свет, атмосферу и морские сюжеты. Полное имя Джозеф Мэллорд Уильям Тёрнер не обозначает нескольких авторов.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Эдуард Мане",
+      "type": "Человек",
+      "aliases": [
+        "Édouard Manet"
+      ],
+      "description": "Французский художник, один из ключевых предшественников и современников импрессионистов. Его имя отличается от фамилии Клода Моне.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Пьер Огюст Ренуар",
+      "type": "Человек",
+      "aliases": [
+        "Pierre-Auguste Renoir"
+      ],
+      "description": "Французский художник импрессионизма писал портреты и сцены современной жизни. Знаменитый бал в Мулен де ла Галетт относится к парижским сюжетам.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Алексей Саврасов",
+      "type": "Человек",
+      "aliases": [
+        "Alexei Savrasov"
+      ],
+      "description": "Русский пейзажист, автор «Грачей прилетели». Лирическое настроение картины связано с наблюдением повседневной природы.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Иван Шишкин",
+      "type": "Человек",
+      "aliases": [
+        "Ivan Shishkin"
+      ],
+      "description": "Русский живописец-пейзажист, известный изображениями леса и сельской природы. Картина «Рожь» имеет единоличное авторство Шишкина.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Огюст Роден",
+      "type": "Человек",
+      "aliases": [
+        "Auguste Rodin"
+      ],
+      "description": "Французский скульптор, создавший «Мыслителя» и «Врата ада». Известные произведения существуют в разных масштабах и позднейших отливках.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Эдгар Дега",
+      "type": "Человек",
+      "aliases": [
+        "Edgar Degas"
+      ],
+      "description": "Французский художник и скульптор известен изображениями танцовщиц. Восковой оригинал «Маленькой танцовщицы» отличается материалом от позднейших бронз.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Фредерик Огюст Бартольди",
+      "type": "Человек",
+      "aliases": [
+        "Frédéric Auguste Bartholdi"
+      ],
+      "description": "Французский скульптор, создавший художественный проект статуи Свободы. Внутреннюю инженерную конструкцию разрабатывали другие специалисты, включая Эйфеля.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Культура"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "«Фауст»",
+      "type": "Книга",
+      "aliases": [
+        "Faust (Goethe)"
+      ],
+      "description": "Две части трагедии опубликованы в разные годы, в 1808 и посмертно в 1832 году. Единственный год создания всего произведения не проверяется. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Иоганн Вольфганг Гёте",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Faust (Goethe)",
+            "url": "https://en.wikipedia.org/wiki/Faust_(Goethe)"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Трагедия о поисках смысла, познании и договоре с Мефистофелем",
+          "source": {
+            "kind": "url",
+            "name": "Faust (Goethe)",
+            "url": "https://en.wikipedia.org/wiki/Faust_(Goethe)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-1.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goethe_Faust_I_1808.jpg",
+          "license": "CC BY-SA 3.0; © Foto H.-P.Haack; https://creativecommons.org/licenses/by-sa/3.0",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Евгений Онегин»",
+      "type": "Книга",
+      "aliases": [
+        "Eugene Onegin"
+      ],
+      "description": "Произведение выходило отдельными главами, затем целиком. Опера Чайковского по его мотивам — самостоятельное музыкальное произведение. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Александр Пушкин",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Eugene Onegin",
+            "url": "https://en.wikipedia.org/wiki/Eugene_Onegin"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман в стихах о судьбах Онегина, Татьяны и их круга",
+          "source": {
+            "kind": "url",
+            "name": "Eugene Onegin",
+            "url": "https://en.wikipedia.org/wiki/Eugene_Onegin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-2.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eugene_Onegin_book_edition.jpg",
+          "license": "CC0; JohnnysNewCar; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Война и мир»",
+      "type": "Книга",
+      "aliases": [
+        "War and Peace"
+      ],
+      "description": "Художественные персонажи действуют рядом с историческими лицами. Роман написан в XIX веке спустя десятилетия после изображённых событий. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Лев Толстой",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "War and Peace",
+            "url": "https://en.wikipedia.org/wiki/War_and_Peace"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман о русском обществе и наполеоновских войнах",
+          "source": {
+            "kind": "url",
+            "name": "War and Peace",
+            "url": "https://en.wikipedia.org/wiki/War_and_Peace"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-3.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tolstoy_-_War_and_Peace_-_first_edition,_1869.jpg",
+          "license": "Public domain; Leo Tolstoy; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Преступление и наказание»",
+      "type": "Книга",
+      "aliases": [
+        "Crime and Punishment"
+      ],
+      "description": "Раскольников пытается оправдать преступление идеей об особых людях, имеющих право переступить закон. Петербургский сюжет связывает бедность, нравственный выбор и отношения с окружающими. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Фёдор Достоевский",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Crime and Punishment",
+            "url": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман о преступлении Раскольникова и нравственной ответственности",
+          "source": {
+            "kind": "url",
+            "name": "Crime and Punishment",
+            "url": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-4.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cover_of_the_first_edition_of_Crime_and_Punishment.jpg",
+          "license": "Public domain; Издатели А. Базунов, Э. Прац и Я. Вейденштраух, 1867, С-Петербург; автор романа Ф. М. Достоевск; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Отверженные»",
+      "type": "Книга",
+      "aliases": [
+        "Les Misérables"
+      ],
+      "description": "Действие связано с Францией первой половины XIX века. Парижские баррикады в романе относятся к восстанию 1832 года, а не к революции 1789 года. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Виктор Гюго",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Les Misérables",
+            "url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман о судьбе Жана Вальжана, законе и социальной несправедливости",
+          "source": {
+            "kind": "url",
+            "name": "Les Misérables",
+            "url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-5.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monsieur_Madeleine_par_Gustave_Brion.jpg",
+          "license": "Public domain; Gustave Brion; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Гордость и предубеждение»",
+      "type": "Книга",
+      "aliases": [
+        "Pride and Prejudice"
+      ],
+      "description": "История брака и отношений связана с экономическим и социальным положением героев. Позднейшие экранизации не являются исходным текстом. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Джейн Остин",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Pride and Prejudice",
+            "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман об Элизабет Беннет, Дарси и общественных предубеждениях",
+          "source": {
+            "kind": "url",
+            "name": "Pride and Prejudice",
+            "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-6.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PrideAndPrejudiceTitlePage.jpg",
+          "license": "Public domain; Jane Austen (1775-1817); ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Оливер Твист»",
+      "type": "Книга",
+      "aliases": [
+        "Oliver Twist"
+      ],
+      "description": "История сочетает приключения с критикой работных домов и преступной среды. Первоначальная журнальная публикация выходила частями. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Чарльз Диккенс",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Oliver Twist",
+            "url": "https://en.wikipedia.org/wiki/Oliver_Twist"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман о сироте и социальных условиях английского города",
+          "source": {
+            "kind": "url",
+            "name": "Oliver Twist",
+            "url": "https://en.wikipedia.org/wiki/Oliver_Twist"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-7.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olivertwist_front.jpg",
+          "license": "Public domain; Richard Bentley; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Госпожа Бовари»",
+      "type": "Книга",
+      "aliases": [
+        "Madame Bovary"
+      ],
+      "description": "Эмма Бовари ищет в любви и роскоши жизнь, похожую на прочитанные романы, и всё глубже погружается в долги. После публикации произведение стало предметом судебного процесса о нравственности. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Гюстав Флобер",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Madame Bovary",
+            "url": "https://en.wikipedia.org/wiki/Madame_Bovary"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман о провинциальной жизни и разрыве между мечтами и действительностью",
+          "source": {
+            "kind": "url",
+            "name": "Madame Bovary",
+            "url": "https://en.wikipedia.org/wiki/Madame_Bovary"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-8.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madame_Bovary_1857_(hi-res).jpg",
+          "license": "Public domain; Gustave Flaubert; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Красное и чёрное»",
+      "type": "Книга",
+      "aliases": [
+        "The Red and the Black"
+      ],
+      "description": "Подзаголовки и трактовки двух цветов различаются между изданиями и исследователями. Единственная бесспорная расшифровка названия не проверяется. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Стендаль",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Red and the Black",
+            "url": "https://en.wikipedia.org/wiki/The_Red_and_the_Black"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Роман о честолюбии Жюльена Сореля во Франции Реставрации",
+          "source": {
+            "kind": "url",
+            "name": "The Red and the Black",
+            "url": "https://en.wikipedia.org/wiki/The_Red_and_the_Black"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-9.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:StendhalRedandBlack04.jpg",
+          "license": "Public domain; Henri-Joseph Dubouchet; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Манифест Коммунистической партии»",
+      "type": "Книга",
+      "aliases": [
+        "The Communist Manifesto"
+      ],
+      "description": "Текст 1848 года написан Марксом и Энгельсом для Союза коммунистов. Оба автора включены в полный набор; текст не тождествен позднейшим государственным программам. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Карл Маркс",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Communist Manifesto",
+            "url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Фридрих Энгельс",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Communist Manifesto",
+            "url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Политическая программа коммунистического движения и классовой борьбы",
+          "source": {
+            "kind": "url",
+            "name": "The Communist Manifesto",
+            "url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-10.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Communist-manifesto.png",
+          "license": "Public domain; Friedrich Engels , Karl Marx; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Происхождение видов»",
+      "type": "Книга",
+      "aliases": [
+        "On the Origin of Species"
+      ],
+      "description": "Первое издание вышло в 1859 году, затем книга перерабатывалась. Независимые идеи Уоллеса отмечены в описаниях, но он не объявляется соавтором этого текста. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Чарлз Дарвин",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "On the Origin of Species",
+            "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Объяснение изменения видов посредством естественного отбора",
+          "source": {
+            "kind": "url",
+            "name": "On the Origin of Species",
+            "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-11.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Origin_of_Species_title_page.jpg",
+          "license": "Public domain; John Murray, Publisher; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Капитал»: первый том",
+      "type": "Книга",
+      "aliases": [
+        "Das Kapital, Volume I"
+      ],
+      "description": "Первый том издан Марксом в 1867 году. Второй и третий тома подготовил к печати Энгельс после смерти Маркса; здесь проверяется именно первый том. Иллюстрация справочная и не проверяется на узнавание.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Литература и мысль"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Карл Маркс",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Das Kapital, Volume I",
+            "url": "https://en.wikipedia.org/wiki/Das_Kapital,_Volume_I"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Критика капиталистического производства, стоимости и прибавочной стоимости",
+          "source": {
+            "kind": "url",
+            "name": "Das Kapital, Volume I",
+            "url": "https://en.wikipedia.org/wiki/Das_Kapital,_Volume_I"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-12.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg",
+          "license": "Public domain; Zentralbibliothek Zürich; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "Девятая симфония («Ода к радости»)",
+      "type": "Музыкальное произведение",
+      "aliases": [
+        "Symphony No. 9 (Beethoven)"
+      ],
+      "description": "Симфония Бетховена включает финал с солистами и хором на текст «Оды к радости» Шиллера. Поэт является автором слов, а композитор — автором музыки. Здесь имеется в виду конкретная симфония 1824 года.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Композитор",
+          "value": {
+            "name": "Людвиг ван Бетховен",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Symphony No. 9 (Beethoven)",
+            "url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ноктюрны, op. 9",
+      "type": "Музыкальное произведение",
+      "aliases": [
+        "Nocturnes, Op. 9 (Chopin)"
+      ],
+      "description": "Здесь изучается конкретная группа из трёх фортепианных ноктюрнов. Она не обозначает все ноктюрны Шопена или все сочинения этого жанра.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Композитор",
+          "value": {
+            "name": "Фридерик Шопен",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Nocturnes, Op. 9 (Chopin)",
+            "url": "https://en.wikipedia.org/wiki/Nocturnes,_Op._9_(Chopin)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "«Лебединое озеро»",
+      "type": "Музыкальное произведение",
+      "aliases": [
+        "Swan Lake"
+      ],
+      "description": "Балет впервые поставлен в 1877 году. Знаменитая петербургская редакция 1895 года появилась после смерти композитора при участии других музыкантов и постановщиков.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Композитор",
+          "value": {
+            "name": "Пётр Чайковский",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Swan Lake",
+            "url": "https://en.wikipedia.org/wiki/Swan_Lake"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "«Кольцо нибелунга»",
+      "type": "Музыкальное произведение",
+      "aliases": [
+        "Der Ring des Nibelungen"
+      ],
+      "description": "Цикл объединяет четыре музыкальные драмы и впервые исполнен полностью в Байройте в 1876 году. Даты отдельных частей и всего цикла не смешиваются.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Композитор",
+          "value": {
+            "name": "Рихард Вагнер",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Der Ring des Nibelungen",
+            "url": "https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "«Травиата»",
+      "type": "Музыкальное произведение",
+      "aliases": [
+        "La traviata"
+      ],
+      "description": "Опера на либретто Франческо Марии Пьяве основана на сюжете Дюма-сына. Автор первоисточника, либреттист и композитор выполняли разные роли.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Музыка"
+      ],
+      "facts": [
+        {
+          "property": "Композитор",
+          "value": {
+            "name": "Джузеппе Верди",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "La traviata",
+            "url": "https://en.wikipedia.org/wiki/La_traviata"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Эйфелева башня",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Eiffel Tower"
+      ],
+      "description": "Башня открыта к Всемирной выставке 1889 года. Проект создавался в команде фирмы Эйфеля; современное освещение и другие изменения относятся к более позднему времени.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Париж",
+          "source": {
+            "kind": "url",
+            "name": "Eiffel Tower",
+            "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Инженерная архитектура из металла",
+          "source": {
+            "kind": "url",
+            "name": "Eiffel Tower",
+            "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-13.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+          "license": "Public domain; Benh LIEU SONG; ",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Вестминстерский дворец",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Palace of Westminster"
+      ],
+      "description": "Нынешний парламентский комплекс в основном перестроен после пожара 1834 года по проектам Барри и Пьюджина. Средневековый Вестминстер-холл и позднейшие изменения не датируются целиком этой перестройкой.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Лондон",
+          "source": {
+            "kind": "url",
+            "name": "Palace of Westminster",
+            "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Неоготика",
+          "source": {
+            "kind": "url",
+            "name": "Palace of Westminster",
+            "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-14.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+          "license": "CC0; ThatsTheBoss; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Нойшванштайн",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Neuschwanstein Castle"
+      ],
+      "description": "Замок Людвига II находится в общине Швангау близ Фюссена. Строительство началось в XIX веке; современный туристический облик включает завершение отдельных частей после смерти короля.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Швангау",
+          "source": {
+            "kind": "url",
+            "name": "Neuschwanstein Castle",
+            "url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Историзм с неороманскими мотивами",
+          "source": {
+            "kind": "url",
+            "name": "Neuschwanstein Castle",
+            "url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-15.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+          "license": "CC BY 4.0; AuHaidhausen; https://creativecommons.org/licenses/by/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Саграда Фамилия",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Sagrada Família"
+      ],
+      "description": "Строительство началось в 1882 году, Гауди включился в проект позже. Современная фотография показывает результат работы нескольких поколений, а не завершённое здание XIX века.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Барселона",
+          "source": {
+            "kind": "url",
+            "name": "Sagrada Família",
+            "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Каталонский модернизм",
+          "source": {
+            "kind": "url",
+            "name": "Sagrada Família",
+            "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-16.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg",
+          "license": "CC BY-SA 4.0; Canaan; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Опера Гарнье",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Palais Garnier"
+      ],
+      "description": "Парижский оперный театр Шарля Гарнье открыт в 1875 году. Роспись потолка Шагала появилась гораздо позже и не относится к первоначальному оформлению.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Париж",
+          "source": {
+            "kind": "url",
+            "name": "Palais Garnier",
+            "url": "https://en.wikipedia.org/wiki/Palais_Garnier"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Эклектика Второй империи",
+          "source": {
+            "kind": "url",
+            "name": "Palais Garnier",
+            "url": "https://en.wikipedia.org/wiki/Palais_Garnier"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-17.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture,_May_2009.jpg",
+          "license": "CC BY 2.0; Peter Rivera; https://creativecommons.org/licenses/by/2.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Королевский павильон в Брайтоне",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Royal Pavilion"
+      ],
+      "description": "Резиденция особенно преобразилась при регенте, будущем Георге IV, по проекту Джона Нэша. Это британская фантазия на восточные темы, а не перенесённый в Англию индийский дворец.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Брайтон",
+          "source": {
+            "kind": "url",
+            "name": "Royal Pavilion",
+            "url": "https://en.wikipedia.org/wiki/Royal_Pavilion"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Индо-сарацинский облик с китайскими мотивами интерьеров",
+          "source": {
+            "kind": "url",
+            "name": "Royal Pavilion",
+            "url": "https://en.wikipedia.org/wiki/Royal_Pavilion"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-18.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brighton_royal_pavilion_Qmin.jpg",
+          "license": "CC BY-SA 3.0; Qmin; https://creativecommons.org/licenses/by-sa/3.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "«Свобода, ведущая народ»",
+      "type": "Картина",
+      "aliases": [
+        "Liberty Leading the People"
+      ],
+      "description": "Аллегорический образ Июльской революции 1830 года. Картина не изображает штурм Бастилии и не является фотографической записью всех участников баррикады.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Эжен Делакруа",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Liberty Leading the People",
+            "url": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-19.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+          "license": "Public domain; Eugène Delacroix; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Странник над морем тумана»",
+      "type": "Картина",
+      "aliases": [
+        "Wanderer above the Sea of Fog"
+      ],
+      "description": "Романтический пейзаж с фигурой со спины. Личность изображённого человека и символическое значение композиции не превращаются в единственный точный ответ.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Каспар Давид Фридрих",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Wanderer above the Sea of Fog",
+            "url": "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-20.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+          "license": "Public domain; Caspar David Friedrich; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Последний рейс корабля „Отважный“»",
+      "type": "Картина",
+      "aliases": [
+        "The Fighting Temeraire"
+      ],
+      "description": "Парусный военный корабль буксируют к месту разборки. Картина символически сопоставляет старую парусную эпоху и новую паровую технику.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Уильям Тёрнер",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Fighting Temeraire",
+            "url": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-21.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg",
+          "license": "Public domain; J. M. W. Turner; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Впечатление. Восход солнца»",
+      "type": "Картина",
+      "aliases": [
+        "Impression, Sunrise"
+      ],
+      "description": "Вид гавани Гавра стал связан с названием импрессионизма после выставки 1874 года. Дата картины и дата появления критического прозвища движения не смешиваются.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Клод Моне",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Impression, Sunrise",
+            "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-22.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+          "license": "Public domain; Claude Monet; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Завтрак на траве» — Мане",
+      "type": "Картина",
+      "aliases": [
+        "Le Déjeuner sur l'herbe"
+      ],
+      "description": "Картина Мане из музея Орсе отличается от произведений других авторов с таким названием. Имя в заголовке исключает неоднозначность, поэтому авторская связь здесь справочная.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Эдуард Мане",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Le Déjeuner sur l'herbe",
+            "url": "https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-23.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+          "license": "Public domain; Édouard Manet; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": []
+    },
+    {
+      "name": "«Бал в Мулен де ла Галетт»",
+      "type": "Картина",
+      "aliases": [
+        "Bal du moulin de la Galette"
+      ],
+      "description": "Парижская сцена досуга изображает танцы на Монмартре. Под этим названием существуют авторские варианты; используется большая версия музея Орсе.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Пьер Огюст Ренуар",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Bal du moulin de la Galette",
+            "url": "https://www.musee-orsay.fr/fr/oeuvres/bal-du-moulin-de-la-galette-497"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-24.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg",
+          "license": "Public domain; Pierre-Auguste Renoir; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Звёздная ночь» — нью-йоркская версия",
+      "type": "Картина",
+      "aliases": [
+        "The Starry Night"
+      ],
+      "description": "Знаменитый пейзаж 1889 года из МоМА отличается от «Звёздной ночи над Роной». Присутствующие в композиции элементы не делают её простой копией вида из окна.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Винсент ван Гог",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Starry Night",
+            "url": "https://www.moma.org/collection/works/79802"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-25.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+          "license": "Public domain; Vincent van Gogh; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Бурлаки на Волге»",
+      "type": "Картина",
+      "aliases": [
+        "Barge Haulers on the Volga"
+      ],
+      "description": "Групповой образ работников на речном берегу создан после наблюдений и этюдов. Это живописная композиция, а не случайный документальный снимок.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Илья Репин",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Barge Haulers on the Volga",
+            "url": "https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-26.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg",
+          "license": "Public domain; Ilya Repin; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Грачи прилетели»",
+      "type": "Картина",
+      "aliases": [
+        "The Rooks Have Returned"
+      ],
+      "description": "Весенний пейзаж с церковью и птицами стал известным произведением русского искусства. Его лирический смысл не сводится к точному перечню всех изображённых деталей.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Алексей Саврасов",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Rooks Have Returned",
+            "url": "https://my.tretyakov.ru/app/masterpiece/8449"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-27.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RooksBackOfSavrasov.jpg",
+          "license": "Public domain; Alexei Savrasov; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Рожь»",
+      "type": "Картина",
+      "aliases": [
+        "Rye (painting)"
+      ],
+      "description": "Пейзаж с полем ржи, дорогой и высокими соснами написан в 1878 году. Широкое пространство поля и мощные деревья создают монументальный образ русской природы.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Иван Шишкин",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Rye (painting)",
+            "url": "https://museum.tretyakov.ru/publications/10-kartin-ivana-shishkina-kotorye-nuzhno-znat/"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-28.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ivan_Shishkin_-_%D0%A0%D0%BE%D0%B6%D1%8C_-_Google_Art_Project.jpg",
+          "license": "Public domain; Ivan Shishkin; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Мыслитель»",
+      "type": "Скульптура",
+      "aliases": [
+        "The Thinker"
+      ],
+      "description": "Модель возникла в связи с «Вратами ада» около 1880 года. Позднее выполнены увеличения и бронзовые отливки; фотография может показывать такую позднейшую версию.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Автор скульптуры",
+          "value": {
+            "name": "Огюст Роден",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Thinker",
+            "url": "https://en.wikipedia.org/wiki/The_Thinker"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-29.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_(Kunsthalle_Bielefeld)_2014-04-10.JPG",
+          "license": "Public domain; Kaisching; ",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "«Маленькая четырнадцатилетняя танцовщица» — восковой оригинал",
+      "type": "Скульптура",
+      "aliases": [
+        "Little Dancer of Fourteen Years"
+      ],
+      "description": "Восковая скульптура с настоящими тканями выставлялась в 1881 году; оригинал хранится в Национальной галерее искусства в Вашингтоне. Посмертные бронзы отличаются материалом.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Автор скульптуры",
+          "value": {
+            "name": "Эдгар Дега",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Little Dancer of Fourteen Years",
+            "url": "https://www.nga.gov/artworks/110292-little-dancer-aged-fourteen"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-30.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edgar_Degas,_Little_Dancer_Aged_Fourteen,_1878-1881,_NGA_110292.jpg",
+          "license": "CC0; Edgar Degas; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Статуя Свободы",
+      "type": "Скульптура",
+      "aliases": [
+        "Statue of Liberty"
+      ],
+      "description": "Французский художественный проект Бартольди подарен США и открыт в Нью-Йорке в 1886 году. Внутренний каркас связан с работой Эйфеля и его команды; скульптор не объявляется единственным инженером.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Автор проекта монумента",
+          "value": {
+            "name": "Фредерик Огюст Бартольди",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Statue of Liberty",
+            "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-31.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg",
+          "license": "CC0; AskALotl; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Национализм",
+      "type": "Понятие",
+      "aliases": [
+        "Nationalism"
+      ],
+      "description": "Исторические формы существенно различаются: объединение, независимость, исключение меньшинств и имперская политика не являются одним одинаковым процессом.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Политические идеи и движения, связывающие общность нации с правом на собственную государственность",
+          "source": {
+            "kind": "url",
+            "name": "Nationalism",
+            "url": "https://en.wikipedia.org/wiki/Nationalism"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Либерализм",
+      "type": "Понятие",
+      "aliases": [
+        "Liberalism"
+      ],
+      "description": "Разные течения по-разному понимают роль государства, собственности и социальных гарантий. Либерализм XIX века не всегда предполагал всеобщее избирательное право.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Политическая традиция, подчёркивающая права личности и ограничения произвольной власти",
+          "source": {
+            "kind": "url",
+            "name": "Liberalism",
+            "url": "https://en.wikipedia.org/wiki/Liberalism"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Социализм",
+      "type": "Понятие",
+      "aliases": [
+        "Socialism"
+      ],
+      "description": "Существовали разные проекты собственности, реформ и революции. Это не единственная неизменная доктрина всех движений XIX и XX веков.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Совокупность идей общественного преобразования, критикующих экономическое неравенство и частный контроль над производством",
+          "source": {
+            "kind": "url",
+            "name": "Socialism",
+            "url": "https://en.wikipedia.org/wiki/Socialism"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Импрессионизм",
+      "type": "Понятие",
+      "aliases": [
+        "Impressionism"
+      ],
+      "description": "Название закрепилось после критического отклика на выставку 1874 года. Разные художники не использовали один абсолютно одинаковый набор приёмов.",
+      "tags": [
+        "XIX век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Художественное направление, уделяющее внимание впечатлению, свету и изменчивости видимого",
+          "source": {
+            "kind": "url",
+            "name": "Impressionism",
+            "url": "https://en.wikipedia.org/wiki/Impressionism"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "deck": {
+    "name": "XIX век — Европа",
+    "description": "От Наполеона и Венского конгресса до Дарвина, Менделеева, Толстого, Моне и Ван Гога.",
+    "members": [
+      {
+        "name": "Наполеон Бонапарт",
+        "type": "Человек"
+      },
+      {
+        "name": "Георг III",
+        "type": "Человек"
+      },
+      {
+        "name": "Павел I",
+        "type": "Человек"
+      },
+      {
+        "name": "Война Второй коалиции",
+        "type": "Событие"
+      },
+      {
+        "name": "Консульство во Франции",
+        "type": "Событие"
+      },
+      {
+        "name": "Промышленный переворот",
+        "type": "Понятие"
+      },
+      {
+        "name": "Иоганн Вольфганг Гёте",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих Шиллер",
+        "type": "Человек"
+      },
+      {
+        "name": "Наполеоновские войны",
+        "type": "Событие"
+      },
+      {
+        "name": "Коронация Наполеона",
+        "type": "Событие"
+      },
+      {
+        "name": "Аустерлицкое сражение",
+        "type": "Событие"
+      },
+      {
+        "name": "Берлинский декрет о континентальной блокаде",
+        "type": "Событие"
+      },
+      {
+        "name": "Ликвидация Священной Римской империи",
+        "type": "Событие"
+      },
+      {
+        "name": "Тильзитский мир",
+        "type": "Событие"
+      },
+      {
+        "name": "Война Испании против Наполеона",
+        "type": "Событие"
+      },
+      {
+        "name": "Поход Наполеона в Россию",
+        "type": "Событие"
+      },
+      {
+        "name": "Бородинское сражение",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва народов под Лейпцигом",
+        "type": "Событие"
+      },
+      {
+        "name": "Первое отречение Наполеона",
+        "type": "Событие"
+      },
+      {
+        "name": "Венский конгресс",
+        "type": "Событие"
+      },
+      {
+        "name": "Возвращение Наполеона на Сто дней",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Ватерлоо",
+        "type": "Событие"
+      },
+      {
+        "name": "Создание Священного союза",
+        "type": "Событие"
+      },
+      {
+        "name": "Греческая война за независимость",
+        "type": "Событие"
+      },
+      {
+        "name": "Признание независимости Греции",
+        "type": "Событие"
+      },
+      {
+        "name": "Июльская революция",
+        "type": "Событие"
+      },
+      {
+        "name": "Июльская монархия",
+        "type": "Событие"
+      },
+      {
+        "name": "Февральская революция во Франции",
+        "type": "Событие"
+      },
+      {
+        "name": "Весна народов",
+        "type": "Событие"
+      },
+      {
+        "name": "Провозглашение Третьей французской республики",
+        "type": "Событие"
+      },
+      {
+        "name": "Парижская коммуна",
+        "type": "Событие"
+      },
+      {
+        "name": "Начало дела Дрейфуса",
+        "type": "Событие"
+      },
+      {
+        "name": "Провозглашение Королевства Италия",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Рима итальянскими войсками",
+        "type": "Событие"
+      },
+      {
+        "name": "Австро-прусская война",
+        "type": "Событие"
+      },
+      {
+        "name": "Франко-прусская война",
+        "type": "Событие"
+      },
+      {
+        "name": "Провозглашение Германской империи",
+        "type": "Событие"
+      },
+      {
+        "name": "Австро-венгерское соглашение",
+        "type": "Событие"
+      },
+      {
+        "name": "Крымская война",
+        "type": "Событие"
+      },
+      {
+        "name": "Восстание декабристов",
+        "type": "Событие"
+      },
+      {
+        "name": "Отмена крепостного права в России",
+        "type": "Событие"
+      },
+      {
+        "name": "Земская реформа",
+        "type": "Событие"
+      },
+      {
+        "name": "Судебная реформа Александра II",
+        "type": "Событие"
+      },
+      {
+        "name": "Убийство Александра II",
+        "type": "Событие"
+      },
+      {
+        "name": "Русско-турецкая война за освобождение Балкан",
+        "type": "Событие"
+      },
+      {
+        "name": "Берлинский конгресс",
+        "type": "Событие"
+      },
+      {
+        "name": "Великая парламентская реформа",
+        "type": "Событие"
+      },
+      {
+        "name": "Принятие британского акта об отмене рабства",
+        "type": "Событие"
+      },
+      {
+        "name": "Начало Великого голода в Ирландии",
+        "type": "Событие"
+      },
+      {
+        "name": "Открытие дороги Стоктон — Дарлингтон",
+        "type": "Событие"
+      },
+      {
+        "name": "Открытие Суэцкого канала",
+        "type": "Событие"
+      },
+      {
+        "name": "Первое издание «Происхождения видов»",
+        "type": "Событие"
+      },
+      {
+        "name": "Публикация периодического закона",
+        "type": "Событие"
+      },
+      {
+        "name": "Открытие рентгеновских лучей",
+        "type": "Событие"
+      },
+      {
+        "name": "Открытие радиоактивности Беккерелем",
+        "type": "Событие"
+      },
+      {
+        "name": "Открытие полония и радия",
+        "type": "Событие"
+      },
+      {
+        "name": "Вакцинация Пастера против бешенства",
+        "type": "Событие"
+      },
+      {
+        "name": "Основание Первого интернационала",
+        "type": "Событие"
+      },
+      {
+        "name": "Гражданская война в США",
+        "type": "Событие"
+      },
+      {
+        "name": "Тринадцатая поправка к Конституции США",
+        "type": "Событие"
+      },
+      {
+        "name": "Берлинская конференция по Африке",
+        "type": "Событие"
+      },
+      {
+        "name": "Открытие Эйфелевой башни",
+        "type": "Событие"
+      },
+      {
+        "name": "Первая Гаагская мирная конференция",
+        "type": "Событие"
+      },
+      {
+        "name": "Александр I",
+        "type": "Человек"
+      },
+      {
+        "name": "Николай I",
+        "type": "Человек"
+      },
+      {
+        "name": "Александр II",
+        "type": "Человек"
+      },
+      {
+        "name": "Александр III",
+        "type": "Человек"
+      },
+      {
+        "name": "Николай II",
+        "type": "Человек"
+      },
+      {
+        "name": "Георг IV",
+        "type": "Человек"
+      },
+      {
+        "name": "Вильгельм IV",
+        "type": "Человек"
+      },
+      {
+        "name": "Виктория",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих Вильгельм III",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих Вильгельм IV",
+        "type": "Человек"
+      },
+      {
+        "name": "Вильгельм I",
+        "type": "Человек"
+      },
+      {
+        "name": "Вильгельм II",
+        "type": "Человек"
+      },
+      {
+        "name": "Франц II/I Габсбург",
+        "type": "Человек"
+      },
+      {
+        "name": "Франц Иосиф I",
+        "type": "Человек"
+      },
+      {
+        "name": "Карл X Французский",
+        "type": "Человек"
+      },
+      {
+        "name": "Луи-Филипп I",
+        "type": "Человек"
+      },
+      {
+        "name": "Наполеон III",
+        "type": "Человек"
+      },
+      {
+        "name": "Виктор Эммануил II",
+        "type": "Человек"
+      },
+      {
+        "name": "Людовик XVIII",
+        "type": "Человек"
+      },
+      {
+        "name": "Отто фон Бисмарк",
+        "type": "Человек"
+      },
+      {
+        "name": "Джузеппе Гарибальди",
+        "type": "Человек"
+      },
+      {
+        "name": "Камилло Кавур",
+        "type": "Человек"
+      },
+      {
+        "name": "Клеменс фон Меттерних",
+        "type": "Человек"
+      },
+      {
+        "name": "Авраам Линкольн",
+        "type": "Человек"
+      },
+      {
+        "name": "Флоренс Найтингейл",
+        "type": "Человек"
+      },
+      {
+        "name": "Виктор Гюго",
+        "type": "Человек"
+      },
+      {
+        "name": "Лев Толстой",
+        "type": "Человек"
+      },
+      {
+        "name": "Фёдор Достоевский",
+        "type": "Человек"
+      },
+      {
+        "name": "Александр Пушкин",
+        "type": "Человек"
+      },
+      {
+        "name": "Джейн Остин",
+        "type": "Человек"
+      },
+      {
+        "name": "Чарльз Диккенс",
+        "type": "Человек"
+      },
+      {
+        "name": "Карл Маркс",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих Энгельс",
+        "type": "Человек"
+      },
+      {
+        "name": "Чарлз Дарвин",
+        "type": "Человек"
+      },
+      {
+        "name": "Дмитрий Менделеев",
+        "type": "Человек"
+      },
+      {
+        "name": "Луи Пастер",
+        "type": "Человек"
+      },
+      {
+        "name": "Мария Склодовская-Кюри",
+        "type": "Человек"
+      },
+      {
+        "name": "Вильгельм Рентген",
+        "type": "Человек"
+      },
+      {
+        "name": "Майкл Фарадей",
+        "type": "Человек"
+      },
+      {
+        "name": "Джеймс Клерк Максвелл",
+        "type": "Человек"
+      },
+      {
+        "name": "Людвиг ван Бетховен",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридерик Шопен",
+        "type": "Человек"
+      },
+      {
+        "name": "Пётр Чайковский",
+        "type": "Человек"
+      },
+      {
+        "name": "Рихард Вагнер",
+        "type": "Человек"
+      },
+      {
+        "name": "Джузеппе Верди",
+        "type": "Человек"
+      },
+      {
+        "name": "Клод Моне",
+        "type": "Человек"
+      },
+      {
+        "name": "Винсент ван Гог",
+        "type": "Человек"
+      },
+      {
+        "name": "Эжен Делакруа",
+        "type": "Человек"
+      },
+      {
+        "name": "Илья Репин",
+        "type": "Человек"
+      },
+      {
+        "name": "«Фауст»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Евгений Онегин»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Война и мир»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Преступление и наказание»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Отверженные»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Гордость и предубеждение»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Оливер Твист»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Госпожа Бовари»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Красное и чёрное»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Манифест Коммунистической партии»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Происхождение видов»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Капитал»: первый том",
+        "type": "Книга"
+      },
+      {
+        "name": "Девятая симфония («Ода к радости»)",
+        "type": "Музыкальное произведение"
+      },
+      {
+        "name": "Ноктюрны, op. 9",
+        "type": "Музыкальное произведение"
+      },
+      {
+        "name": "«Лебединое озеро»",
+        "type": "Музыкальное произведение"
+      },
+      {
+        "name": "«Кольцо нибелунга»",
+        "type": "Музыкальное произведение"
+      },
+      {
+        "name": "«Травиата»",
+        "type": "Музыкальное произведение"
+      },
+      {
+        "name": "Эйфелева башня",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Вестминстерский дворец",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Нойшванштайн",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Саграда Фамилия",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Опера Гарнье",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Королевский павильон в Брайтоне",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "«Свобода, ведущая народ»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Странник над морем тумана»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Последний рейс корабля „Отважный“»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Впечатление. Восход солнца»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Завтрак на траве» — Мане",
+        "type": "Картина"
+      },
+      {
+        "name": "«Бал в Мулен де ла Галетт»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Звёздная ночь» — нью-йоркская версия",
+        "type": "Картина"
+      },
+      {
+        "name": "«Бурлаки на Волге»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Грачи прилетели»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Рожь»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Мыслитель»",
+        "type": "Скульптура"
+      },
+      {
+        "name": "«Маленькая четырнадцатилетняя танцовщица» — восковой оригинал",
+        "type": "Скульптура"
+      },
+      {
+        "name": "Статуя Свободы",
+        "type": "Скульптура"
+      },
+      {
+        "name": "Национализм",
+        "type": "Понятие"
+      },
+      {
+        "name": "Либерализм",
+        "type": "Понятие"
+      },
+      {
+        "name": "Социализм",
+        "type": "Понятие"
+      },
+      {
+        "name": "Импрессионизм",
+        "type": "Понятие"
+      }
+    ],
+    "learning": {
+      "properties": [
+        "Год события",
+        "Период события",
+        "Период правления",
+        "Историческая роль",
+        "Авторы произведения",
+        "Тема произведения",
+        "Город памятника",
+        "Архитектурная традиция",
+        "Краткое определение",
+        "Автор скульптуры",
+        "Правление во Франции",
+        "Композитор",
+        "Королевская власть в Пруссии",
+        "Правление в Российской империи",
+        "Автор проекта монумента",
+        "Первое императорское правление во Франции",
+        "Правление в Соединённом королевстве",
+        "Императорская власть в Германской империи",
+        "Императорская власть в Австрии",
+        "Императорская власть во Франции",
+        "Правление в Италии"
+      ],
+      "imageRecognition": true
+    },
+    "cover": {
+      "file": "media/asset-13.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+      "license": "Public domain; Benh LIEU SONG; "
+    }
+  }
+}
