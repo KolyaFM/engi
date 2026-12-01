@@ -1,0 +1,562 @@
+[
+  {
+    "entity": "«Град женский»",
+    "file": "media/asset-1.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg",
+    "license": "Public domain; Master of the City of Ladies; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Meister_der_'Cité_des_Dames'_002.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Master of the City of Ladies",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      788
+    ],
+    "sha256": "1421d2705e368723c93781ce71dcc20165c24f42771c46098579ad7b1045e4dd"
+  },
+  {
+    "entity": "«Смерть Артура»",
+    "file": "media/asset-2.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Birth,_Life,_and_Acts_of_King_Arthur.png",
+    "license": "Public domain; Cedric Chivers / Aubrey Beardsley; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "The_Birth,_Life,_and_Acts_of_King_Arthur.png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Birth%2C_Life%2C_and_Acts_of_King_Arthur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Cedric Chivers / Aubrey Beardsley",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The Birth, Life, and Acts of King Arthur, of His Noble Knights of the Round Table, Their Marvellous Enquests and Adventures, the Achieving of the San Greal and in the End Le Morte d'Arthur, with the Dolorous Death and Departing Out of This World of Them All , two volumes. First Beardsley edition of Malory's Arthurian epic, vellucent binding by Cedric Chivers, hand-painted after Beardsley's own artwork within. London: J. M. Dent, 1893. Large square octavo (240 × 192 mm).",
+    "dimensions": [
+      862,
+      970
+    ],
+    "sha256": "0887c7f58cf523c3fbdc70ad3a8693623a4c5ad34342355c31124c8ac9de0bf6"
+  },
+  {
+    "entity": "«Корабль дураков»",
+    "file": "media/asset-3.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narrenschiff_Titelblatt.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Narrenschiff_Titelblatt.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Narrenschiff_Titelblatt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      928,
+      1200
+    ],
+    "sha256": "64ed37dfddccb8f24a71c5f2bdd7546fc9a0f5f400b943e30eae5bae32af1a33"
+  },
+  {
+    "entity": "«О живописи»",
+    "file": "media/asset-4.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Della_Pittura_Alberti_perspective_vanishing_point.jpg",
+    "license": "Public domain; Leon Battista Alberti; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Della_Pittura_Alberti_perspective_vanishing_point.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Della_Pittura_Alberti_perspective_vanishing_point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Leon Battista Alberti",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Alberti's diagram showing perspective lines leading to a vanishing point in Della Pittura",
+    "dimensions": [
+      669,
+      341
+    ],
+    "sha256": "d3c010c487229254eeb570821e56538e3cdd3dc495c4619e54baa1add631f972"
+  },
+  {
+    "entity": "«Хождение за три моря»",
+    "file": "media/asset-7.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Af_nik_za_3_mor_fax.JPG",
+    "license": "CC BY-SA 3.0; Valerikpunk; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Af_nik_za_3_mor_fax.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Af_nik_za_3_mor_fax.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Valerikpunk",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Факсимиле первой страницы рукописи по Троицкой Летописи. Взято из книги Путешествие Афанасия Никитина, 1988",
+    "dimensions": [
+      818,
+      1200
+    ],
+    "sha256": "35697d0db837e83ecd9319a5338c471563c5e2e81f0e7c3e168fbd25163aa262"
+  },
+  {
+    "entity": "Купол собора Санта-Мария-дель-Фьоре",
+    "file": "media/florence-dome.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+    "license": "CC BY 2.0; Gary Campbell-Hall; https://creativecommons.org/licenses/by/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Gary Campbell-Hall",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Il Duomo di Firenze",
+    "dimensions": [
+      1200,
+      803
+    ],
+    "sha256": "0627863215ee5ab99a3887edf7633091f9a355a1b699971e175eac42c53094f4"
+  },
+  {
+    "entity": "Воспитательный дом во Флоренции",
+    "file": "media/asset-9.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg",
+    "license": "CC BY-SA 4.0; MenkinAlRire; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Florence%2C_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_%281419-39%29_and_part_of_SS_Annunziata_%281601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "MenkinAlRire",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Florence, Piazza Santissima Annunziata with Bruneleschi's Ospedale degli Innocenti (1419-39) and part of the SS Annunziata facade on the left by Giovanni Battista Caccini (1601)",
+    "dimensions": [
+      1200,
+      675
+    ],
+    "sha256": "77169707cdb0d7f533d869ed3b480ccc0112a555ab6c68fd5eefb44023d5e8ea"
+  },
+  {
+    "entity": "Палаццо Медичи-Риккарди",
+    "file": "media/asset-10.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi-Florence.jpg",
+    "license": "CC BY-SA 3.0; Yair Haklai; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Palazzo_Medici_Riccardi-Florence.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Palazzo_Medici_Riccardi-Florence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Yair Haklai",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Palazzo Medici Riccardi (Florence) - Facade.",
+    "dimensions": [
+      1200,
+      962
+    ],
+    "sha256": "5167e74cebaebb33692aff75a337e144d826d7348370366afcb9232d78ad2386"
+  },
+  {
+    "entity": "Палаццо Дукале в Урбино",
+    "file": "media/asset-11.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_(Urbino).jpg",
+    "license": "CC BY-SA 4.0; NikonZ7II; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Palazzo_Ducale_(Urbino).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Palazzo_Ducale_%28Urbino%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "NikonZ7II",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Palazzo Ducale (Urbino)",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "5e365a5e4d1ab547b43d5b728c895610099c326d55bcf43da5ddc72bbd28b0b5"
+  },
+  {
+    "entity": "Успенский собор Московского Кремля",
+    "file": "media/asset-12.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dormition_Cathedral,_Moscow.jpg",
+    "license": "CC BY-SA 2.0; Daniel Kruczynski; https://creativecommons.org/licenses/by-sa/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Dormition_Cathedral,_Moscow.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Dormition_Cathedral%2C_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Daniel Kruczynski",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Dormition Cathedral, Moscow",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "sha256": "f99bcf5394ac27fe718a13717eb75a48ef259c7a594ce4d34f95afa2674f9de0"
+  },
+  {
+    "entity": "Ратуша Лёвена",
+    "file": "media/asset-13.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+    "license": "CC BY-SA 4.0; EmDee; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "42150_-_België_-_Leuven_-_Stadhuis_-_00.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "EmDee",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Belgique - Brabant flamand - Louvain - Hôtel de Ville",
+    "dimensions": [
+      734,
+      1200
+    ],
+    "sha256": "7f836edd6f1e953b62aac2cea6d959cbd31f21fa0eef56d546ddb1a5478581e7"
+  },
+  {
+    "entity": "Гентский алтарь",
+    "file": "media/asset-14.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg",
+    "license": "Public domain; Jan van Eyck / Presumably Hubert van Eyck; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Ghent_Altarpiece_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ghent_Altarpiece_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jan van Eyck / Presumably Hubert van Eyck",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Lamb of God Annunciation",
+    "dimensions": [
+      1200,
+      885
+    ],
+    "sha256": "04ab0cc947c7858b246ef0d9b99ed2dd64723a921fa6698caff1a886be5d3620"
+  },
+  {
+    "entity": "«Портрет четы Арнольфини»",
+    "file": "media/asset-15.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg",
+    "license": "Public domain; Jan van Eyck; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "The_Arnolfini_portrait_(1434).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/The_Arnolfini_portrait_%281434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jan van Eyck",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      877,
+      1200
+    ],
+    "sha256": "255160882ffbf074ba7d4a78cc2c990a2d404dfceb639493262e7f21494fb153"
+  },
+  {
+    "entity": "«Троица» в Санта-Мария-Новелла",
+    "file": "media/asset-16.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masaccio,_trinit%C3%A0.jpg",
+    "license": "Public domain; Masaccio; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Masaccio,_trinità.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Masaccio%2C_trinit%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Masaccio",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      595,
+      1200
+    ],
+    "sha256": "1894aff3e3c70db74ea5dbe4d6fd2d11df3dfd7f0ba931ef7e1588f22769050d"
+  },
+  {
+    "entity": "«Благовещение» в Сан-Марко",
+    "file": "media/asset-17.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Fra_Angelico_-_Annunciation.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Fra_Angelico_-_Annunciation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Fra Angelico - Annunciation",
+    "dimensions": [
+      1200,
+      871
+    ],
+    "sha256": "a61060e4e42f93954dab9649c3b3e396c8a742317aba9f000af36be19dcdeb8c"
+  },
+  {
+    "entity": "«Весна»",
+    "file": "media/asset-18.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+    "license": "Public domain; Sandro Botticelli; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Botticelli-primavera.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Botticelli-primavera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Sandro Botticelli",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      788
+    ],
+    "sha256": "3770f24f8faa9a0294df8e6eb96e641e297fab71485d5d1dd29fdbe12bf5187c"
+  },
+  {
+    "entity": "«Рождение Венеры»",
+    "file": "media/asset-19.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "license": "Public domain; Sandro Botticelli; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Sandro Botticelli",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Depicts the goddess Venus, having emerged from the sea as a fully grown woman, arriving at the sea-shore. The seashell she stands on was a symbol in classical antiquity for a woman's vulva. Thought to be based in part on the Venus de' Medici , an ancient Greek marble sculpture of Aphrodite.",
+    "dimensions": [
+      1200,
+      754
+    ],
+    "sha256": "6ae6c7d2fb7816ae2c638da5cd29a8f38cad2c2234f320d76313b9c42002a4c8"
+  },
+  {
+    "entity": "«Тайная вечеря» в Милане",
+    "file": "media/asset-20.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+    "license": "Public domain; Leonardo da Vinci; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Leonardo da Vinci",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The Last Supper Restored - Leonardo Da Vinci",
+    "dimensions": [
+      1200,
+      600
+    ],
+    "sha256": "00d0b66caf877f309e370186d1a9af5ecd1b5fe427d0d33ce3b5aa5917ba6a73"
+  },
+  {
+    "entity": "«Автопортрет в перчатках»",
+    "file": "media/asset-21.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selbstportr%C3%A4t,_by_Albrecht_D%C3%BCrer,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public domain; Albrecht Dürer; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Selbstporträt,_by_Albrecht_Dürer,_from_Prado_in_Google_Earth.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Selbstportr%C3%A4t%2C_by_Albrecht_D%C3%BCrer%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Albrecht Dürer",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Dürer painted himself half-length and slightly turned, beside a window that opens onto a mountainous landscape. Dürer painted himself with an open black and white doublet with a striped cap, an undershirt trimmed with gold and a silk cord of blue and white threads holding up a grey-brown cloak that falls over his right shoulder and grey kidskin gloves. He wears long hair and is shown in half-length three-quarter view. The choice of elegant, aristocratic clothing and the severe gaze he directs at the viewer with haughty serenity indicate Dürer’s wish to show off his social standing. This work is outstanding for its rich details, the meticulous treatment of qualities, and its brilliant, gold-toned color scheme, all of which complement an impeccably precise drawing. His satisfaction with his own artistic capacity is manifest in the German inscription on the window ledge, which reads: “1498, I painted it according to my figure. I was twenty-six years old Albrecht Dürer.”",
+    "dimensions": [
+      950,
+      1200
+    ],
+    "sha256": "fc5e30904241f8d630bac24706388151909d3ecb53b1dfdad6795e77951e6fbd"
+  },
+  {
+    "entity": "Бронзовый «Давид»",
+    "file": "media/asset-22.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donatello_-_David_-_Floren%C3%A7a.jpg",
+    "license": "CC BY-SA 2.0; original file by Patrick A. Rodgers; https://creativecommons.org/licenses/by-sa/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Donatello - David - Florença.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Donatello_-_David_-_Floren%C3%A7a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "original file by Patrick A. Rodgers",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "A bronze statue of David by Donatello",
+    "dimensions": [
+      744,
+      1200
+    ],
+    "sha256": "d6977644bc7e9b7e8fb1aa139429a3b8ade7704dab4f6bf5ad4f85e5f340072c"
+  },
+  {
+    "entity": "Ватиканская «Пьета»",
+    "file": "media/asset-23.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieta_de_Michelangelo_-_Vaticano.jpg",
+    "license": "CC BY 2.5; original file by Stanislav Traykov; https://creativecommons.org/licenses/by/2.5",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Pieta_de_Michelangelo_-_Vaticano.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Pieta_de_Michelangelo_-_Vaticano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "original file by Stanislav Traykov",
+    "licenseName": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "description": "Michelangelo's Pietà in St. Peter's Basilica in the Vatican .",
+    "dimensions": [
+      1145,
+      1200
+    ],
+    "sha256": "d6c6036b5b3b1520e41b04e171f6c8a965bb3c22c9e33c19c180d1f277b7a86c"
+  },
+  {
+    "entity": "Жанна д’Арк",
+    "file": "media/joan.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Joan_of_Arc_miniature_graded.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Joan_of_Arc_miniature_graded.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Joan of Arc depicted in an historiated initial. Miniature probably produced in the late 19th century by an anonymous artist, possibly the painter and collector Georges Spetz or the \"Spanish Forger\" - French National Archives, AE-II-2490.",
+    "dimensions": [
+      805,
+      1200
+    ],
+    "sha256": "da45eeffcff17e0ae8d756d485c9409cc1d8edf7cca0485b9841b90ac098b719"
+  },
+  {
+    "entity": "Иоганн Гутенберг",
+    "file": "media/gutenberg.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg",
+    "license": "CC BY-SA 4.0; Kenneth C. Zirkel; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Mainz_Gutenbergdenkmal_2016_(cropped).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mainz_Gutenbergdenkmal_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Kenneth C. Zirkel",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Gutenbergdenkmal. Mainz, Germany",
+    "dimensions": [
+      666,
+      887
+    ],
+    "sha256": "164acc78c1dc6b255cf5b3c1225ccba5a9b9fe9729fe21f158cd53c49b5fe3a2"
+  },
+  {
+    "entity": "Лоренцо Медичи",
+    "file": "media/lorenzo.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lorenzo_de_Medici.jpg",
+    "license": "Public domain; Workshop of Bronzino; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Lorenzo_de_Medici.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lorenzo_de_Medici.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Workshop of Bronzino",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      550,
+      687
+    ],
+    "sha256": "2a23d19528cfbcb60f94ba226f9fc972ac93af666b155279c1295e1456bc1288"
+  },
+  {
+    "entity": "Изабелла I Кастильская",
+    "file": "media/isabella.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IsabellaofCastile03.jpg",
+    "license": "Public domain; anonymous; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "IsabellaofCastile03.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/IsabellaofCastile03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "anonymous",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Isabella I of Castile (1451-1504), queen of Castile and León.",
+    "dimensions": [
+      970,
+      1200
+    ],
+    "sha256": "fdfc457bfdf9ef80e2748d12940719e002addce00b421c9f82b1605c0f495023"
+  },
+  {
+    "entity": "Мехмед II",
+    "file": "media/mehmed.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+    "license": "Public domain; Gentile Bellini; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Gentile Bellini",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      889,
+      1200
+    ],
+    "sha256": "952747e35e6f5a317400e0c436e243b122e8f016ba92b60c02d3d25592bed8b3"
+  },
+  {
+    "entity": "Кристина Пизанская",
+    "file": "media/christine.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christine_de_pisan.jpg",
+    "license": "Public domain; The original uploader was Kelson at French Wikipedia .; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Christine_de_pisan.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Christine_de_pisan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "The original uploader was Kelson at French Wikipedia .",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Christine de Pisan Cette oeuvre est issue de http://courses.ats.rochester.edu/hahn/ENG206/01pisan.html , issue de Andrea Hopkins, Six Medieval Women, p. 108. L'oeuvre originale est dans le domaine public vu son âge. Il peut figurer sur wikipedia, conformément à la politique wiki en matière de peinture, telle qu'elle figure sur http://en.wikipedia.org/wiki/Public_domain_image_resources : \"Accurate photographs of paintings lack expressive content and are automatically in the public domain once the painting's copyright has expired (which it has in the US if it was published before 1923). All other copyright notices can safely be ignored.\" Cette position, qui résulte du jugement Bridgeman -v- Corel , n'est pas contraire au droit d'auteur français, s'agissant de photographies de tableaux dépourvues d'originalité au sens du code de la propriété intellectuelle. infos: Christine de Pizan, Collected Works (1407), BL, MS Harley 4431, fol. 004r : Christine writing her own book, in her own room, within the conventionalized architecture of a house, holding scraper / eraser in left hand and pen in right, with her dog at her feet. Andrea Hopkins, Six Medieval Women, p. 108. fr:Catégorie:Image provenant d'un manuscrit médiéval",
+    "dimensions": [
+      849,
+      1173
+    ],
+    "sha256": "634fd5db3fab743afcdcf4e0a2a2000bfd88579bc5c9bfc2a7fd7f0cf342cafb"
+  },
+  {
+    "entity": "Леонардо да Винчи",
+    "file": "media/leonardo.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+    "license": "Public domain; Attributed to Francesco Melzi; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Attributed to Francesco Melzi",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      838,
+      1200
+    ],
+    "sha256": "92cca6757be7819870f30b98c64fd34b20a95ce4d5de0ae42bb671ea14ffa4a8"
+  }
+]

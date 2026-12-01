@@ -1,0 +1,5621 @@
+{
+  "schemaVersion": 3,
+  "name": "XV век — Европа",
+  "description": "Европа XV века: завершение средневековых войн, усиление монархий, гуситы, Османское государство и Возрождение. Литература, искусство, книгопечатание и европейские экспедиции. Короткие вопросы, полные периоды и описания под ⓘ. Спорные даты и прерывистые правления не выдаются за точные непрерывные рамки.",
+  "entityTypes": [
+    {
+      "name": "Скульптура",
+      "aliases": [
+        "Sculpture"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "Год события",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "В каком году?",
+        "sort": "По порядку: от ранних к поздним."
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "on",
+        "timeline": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период события",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "Годы события?",
+        "rangeStart": "Когда началось?",
+        "rangeEnd": "Когда закончилось?"
+      },
+      "shortName": "Период события",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало события",
+          "question": "В каком году началось это событие?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Государство правления",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Где правил?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период правления",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления?",
+        "rangeStart": "Начало правления?",
+        "rangeEnd": "Конец правления?"
+      },
+      "shortName": "Правление",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления",
+          "question": "В каком году началось правление?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Императорская власть",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы императорской власти?",
+        "rangeStart": "Начало императорской власти?",
+        "rangeEnd": "Конец императорской власти?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало императорской власти",
+          "question": "Начало императорской власти?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Династия",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Династия?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Историческая роль",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Чем известен?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Историческое значение",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "В чём суть?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off"
+      }
+    },
+    {
+      "name": "Авторы произведения",
+      "valueType": "entity",
+      "multiple": true,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга",
+        "Картина"
+      ],
+      "promptTemplates": {
+        "forward": "Кто автор?",
+        "reverse": "Какое произведение?"
+      },
+      "targetTypes": [
+        "Человек"
+      ],
+      "shortName": "Автор",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    },
+    {
+      "name": "Тема произведения",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "promptTemplates": {
+        "forward": "О чём?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off"
+      }
+    },
+    {
+      "name": "Город памятника",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "promptTemplates": {
+        "forward": "В каком городе?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Архитектурная традиция",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "promptTemplates": {
+        "forward": "Какой стиль?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off",
+        "categorize": "off"
+      }
+    },
+    {
+      "name": "Краткое определение",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Понятие"
+      ],
+      "promptTemplates": {
+        "forward": "Что это?",
+        "reverse": "Какое понятие?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": true,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Правление в Венгрии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Венгрии?",
+        "rangeStart": "Начало правления в Венгрии?",
+        "rangeEnd": "Конец правления в Венгрии?"
+      },
+      "shortName": "Правление в Венгрии",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Венгрии",
+          "question": "Начало правления в Венгрии?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Польше",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Польше?",
+        "rangeStart": "Начало правления в Польше?",
+        "rangeEnd": "Конец правления в Польше?"
+      },
+      "shortName": "Правление в Польше",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Польше",
+          "question": "Начало правления в Польше?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Великое княжение Литовское",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы великого княжения в Литве?",
+        "rangeStart": "Начало великого княжения в Литве?",
+        "rangeEnd": "Конец великого княжения в Литве?"
+      },
+      "shortName": "Великое княжение Литовское",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало великого княжения в Литве",
+          "question": "Начало великого княжения в Литве?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Московское княжение",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы княжения в Москве?",
+        "rangeStart": "Начало княжения в Москве?",
+        "rangeEnd": "Конец княжения в Москве?"
+      },
+      "shortName": "Княжение в Москве",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало княжения в Москве",
+          "question": "Начало княжения в Москве?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Кастилии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Кастилии?",
+        "rangeStart": "Начало правления в Кастилии?",
+        "rangeEnd": "Конец правления в Кастилии?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Кастилии",
+          "question": "Начало правления в Кастилии?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Германии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Германии?",
+        "rangeStart": "Начало правления в Германии?",
+        "rangeEnd": "Конец правления в Германии?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Германии",
+          "question": "Начало правления в Германии?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Арагоне",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Арагоне?",
+        "rangeStart": "Начало правления в Арагоне?",
+        "rangeEnd": "Конец правления в Арагоне?"
+      },
+      "shortName": "Правление в Арагоне",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Арагоне",
+          "question": "Начало правления в Арагоне?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Основное правление в Португалии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы основного правления?",
+        "rangeStart": "Начало основного правления?",
+        "rangeEnd": "Конец основного правления?"
+      },
+      "shortName": "Основное правление в Португалии",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало основного правления",
+          "question": "Начало основного правления?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Второе правление султана",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы второго правления?",
+        "rangeStart": "Начало второго правления?",
+        "rangeEnd": "Конец второго правления?"
+      },
+      "shortName": "Второе правление султана",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало второго правления",
+          "question": "Начало второго правления?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Автор скульптуры",
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Скульптура"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто скульптор?",
+        "reverse": "Какая скульптура?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "name": "Столетняя война",
+      "type": "Событие",
+      "aliases": [
+        "Hundred Years' War"
+      ],
+      "description": "Серия войн между английской и французской коронами, условно объединяемая рамкой 1337–1453. Долгие перемирия чередовались с боевыми действиями. Название не означает ровно сто лет непрерывной войны; окончание относится уже к XV веку.",
+      "tags": [
+        "XIV век",
+        "История Европы",
+        "Франция и Англия",
+        "XV век"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1337,
+            "end": 1453
+          },
+          "source": {
+            "kind": "url",
+            "name": "Hundred Years' War",
+            "url": "https://royalarmouries.org/objects-and-stories/stories/the-hundred-years-war-1337-1453"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Великий западный раскол",
+      "type": "Событие",
+      "aliases": [
+        "Western Schism"
+      ],
+      "description": "В Западной церкви одновременно существовали соперничающие линии пап, а позднее претендентов стало трое. Принятая рамка связана с восстановлением общего признанного папства после Констанцского собора. Это не разделение католической и православной церквей 1054 года.",
+      "tags": [
+        "XIV век",
+        "История Европы",
+        "Церковь",
+        "XV век"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1378,
+            "end": 1417
+          },
+          "source": {
+            "kind": "url",
+            "name": "Western Schism",
+            "url": "https://en.wikipedia.org/wiki/Western_Schism"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ягайло",
+      "type": "Человек",
+      "aliases": [
+        "Władysław II Jagiełło"
+      ],
+      "description": "После Кревского соглашения принял католичество, женился на Ядвиге и получил польскую корону. Литовская власть началась раньше и имела собственную сложную хронологию. Учебный период относится только к польскому престолу и продолжается в XV веке. Династия или правящий дом: Ягеллоны.",
+      "tags": [
+        "XIV век",
+        "История Европы",
+        "Польша и Литва",
+        "XV век"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Польша и Литва",
+          "source": {
+            "kind": "url",
+            "name": "Władysław II Jagiełło",
+            "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_II_Jagie%C5%82%C5%82o"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Польше",
+          "value": {
+            "start": 1386,
+            "end": 1434
+          },
+          "source": {
+            "kind": "url",
+            "name": "Władysław II Jagiełło",
+            "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_II_Jagie%C5%82%C5%82o"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Литовский правитель, ставший польским королём Владиславом II",
+          "source": {
+            "kind": "url",
+            "name": "Władysław II Jagiełło",
+            "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_II_Jagie%C5%82%C5%82o"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Ягеллоны",
+          "source": {
+            "kind": "url",
+            "name": "Władysław II Jagiełło",
+            "url": "https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_II_Jagie%C5%82%C5%82o"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Витовт",
+      "type": "Человек",
+      "aliases": [
+        "Vytautas"
+      ],
+      "description": "Закрепился во главе Великого княжества после Островского соглашения 1392 года. Сотрудничал и соперничал с Ягайло. Его правление продолжалось до 1430 года, а главные поздние военные успехи относятся уже к XV веку. Династия или правящий дом: Гедиминовичи.",
+      "tags": [
+        "XIV век",
+        "История Европы",
+        "Великое княжество Литовское",
+        "XV век"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Великое княжество Литовское",
+          "source": {
+            "kind": "url",
+            "name": "Vytautas",
+            "url": "https://en.wikipedia.org/wiki/Vytautas"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Великое княжение Литовское",
+          "value": {
+            "start": 1392,
+            "end": 1430
+          },
+          "source": {
+            "kind": "url",
+            "name": "Vytautas",
+            "url": "https://en.wikipedia.org/wiki/Vytautas"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Великий князь литовский, укрепивший самостоятельную власть при союзе с Польшей",
+          "source": {
+            "kind": "url",
+            "name": "Vytautas",
+            "url": "https://en.wikipedia.org/wiki/Vytautas"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Гедиминовичи",
+          "source": {
+            "kind": "url",
+            "name": "Vytautas",
+            "url": "https://en.wikipedia.org/wiki/Vytautas"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Жуан I",
+      "type": "Человек",
+      "aliases": [
+        "John I of Portugal"
+      ],
+      "description": "Магистр Ависского ордена стал королём в ходе кризиса 1383–1385 годов. Победа при Алжубарроте закрепила его власть. Годы правления сохраняются полностью, включая XV век. Династия или правящий дом: Ависская династия.",
+      "tags": [
+        "XIV век",
+        "История Европы",
+        "Португалия",
+        "XV век"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Португалия",
+          "source": {
+            "kind": "url",
+            "name": "John I of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_I_of_Portugal"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1385,
+            "end": 1433
+          },
+          "source": {
+            "kind": "url",
+            "name": "John I of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_I_of_Portugal"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Португальский король, утвердившийся после династического кризиса",
+          "source": {
+            "kind": "url",
+            "name": "John I of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_I_of_Portugal"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Ависская династия",
+          "source": {
+            "kind": "url",
+            "name": "John I of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_I_of_Portugal"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Анкаре",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Ankara"
+      ],
+      "description": "Тимур разгромил войско Баязида I, а султан оказался в плену. Поражение вызвало борьбу его сыновей за власть и временно ослабило османское давление на Византию.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Османское государство"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1402,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Ankara",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Ankara"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Грюнвальдская битва",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Grunwald"
+      ],
+      "description": "Войско Ягайло и Витовта победило Тевтонский орден. Победа изменила соотношение сил в регионе, но сам орден не прекратил существование.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Польша и Литва"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1410,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Grunwald",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Grunwald"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Констанцский собор",
+      "type": "Событие",
+      "aliases": [
+        "Council of Constance"
+      ],
+      "description": "Собор стремился прекратить западный раскол и реформировать церковь. Здесь осудили Яна Гуса, а избрание Мартина V в 1417 году помогло восстановить единство папства.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1414,
+            "end": 1418
+          },
+          "source": {
+            "kind": "url",
+            "name": "Council of Constance",
+            "url": "https://en.wikipedia.org/wiki/Council_of_Constance"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Казнь Яна Гуса",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Чешского проповедника осудили на Констанцском соборе и сожгли. Его смерть усилила конфликт в Чехии и стала важной предпосылкой гуситского движения.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Богемия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1415,
+          "source": {
+            "kind": "url",
+            "name": "Jan Hus",
+            "url": "https://en.wikipedia.org/wiki/Jan_Hus"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Гуситские войны",
+      "type": "Событие",
+      "aliases": [
+        "Hussite Wars"
+      ],
+      "description": "Гуситы воевали с противниками движения и между собой. Рамка завершается битвой при Липанах; окончательное соглашение продолжали вырабатывать до 1436 года.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Богемия"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1419,
+            "end": 1434
+          },
+          "source": {
+            "kind": "url",
+            "name": "Hussite Wars",
+            "url": "https://en.wikipedia.org/wiki/Hussite_Wars"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Липанах",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Lipany"
+      ],
+      "description": "Умеренные гуситы и их католические союзники разгромили таборитов и сирот. Победа открыла путь к политическому и религиозному соглашению.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Богемия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1434,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Lipany",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Lipany"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Азенкуре",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Agincourt"
+      ],
+      "description": "Армия Генриха V разгромила французское войско. Победа укрепила английские притязания, но не означала окончательной победы в Столетней войне.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция и Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1415,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Agincourt",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Договор в Труа",
+      "type": "Событие",
+      "aliases": [
+        "Treaty of Troyes"
+      ],
+      "description": "Генрих V был признан наследником французского престола в обход дофина Карла. Сторонники дофина не приняли соглашение; борьба продолжилась после смерти подписавших его королей.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция и Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1420,
+          "source": {
+            "kind": "url",
+            "name": "Treaty of Troyes",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Troyes"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Осада Орлеана",
+      "type": "Событие",
+      "aliases": [
+        "Siege of Orléans"
+      ],
+      "description": "Англичане осадили важный город на Луаре. Прибытие Жанны д’Арк и действия французских сил завершились снятием осады и стали переломом в пользу Карла VII.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция и Англия"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1428,
+            "end": 1429
+          },
+          "source": {
+            "kind": "url",
+            "name": "Siege of Orléans",
+            "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Коронация Карла VII в Реймсе",
+      "type": "Событие",
+      "aliases": [],
+      "description": "После похода с участием Жанны д’Арк Карл был коронован в традиционном центре французских коронаций. Его королевский титул начался в 1422 году; эти даты не смешиваются.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1429,
+          "source": {
+            "kind": "url",
+            "name": "Charles VII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Казнь Жанны д’Арк",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Захваченную бургундцами Жанну передали англичанам, осудили в Руане и сожгли. Позднейший церковный процесс признал первоначальный приговор недействительным.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1431,
+          "source": {
+            "kind": "url",
+            "name": "Joan of Arc",
+            "url": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Аррасский договор",
+      "type": "Событие",
+      "aliases": [
+        "Treaty of Arras (1435)"
+      ],
+      "description": "Карл VII и Филипп Добрый примирились. Выход Бургундии из английского союза существенно ухудшил положение Англии во Франции.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция и Бургундия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1435,
+          "source": {
+            "kind": "url",
+            "name": "Treaty of Arras (1435)",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Arras_(1435)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Кастийоне",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Castillon"
+      ],
+      "description": "Французская армия с сильной артиллерией разбила англичан в Гиени. Победа условно завершает Столетнюю войну; Кале оставался английским до 1558 года.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция и Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1453,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Castillon",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Castillon"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Войны Алой и Белой розы",
+      "type": "Событие",
+      "aliases": [
+        "Wars of the Roses"
+      ],
+      "description": "Династические конфликты Йорков, Ланкастеров и их преемников. Концом считают Босворт 1485 года или Сток-Филд 1487 года; общая рамка справочная, точные битвы изучаются отдельно.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1455,
+            "end": 1487
+          },
+          "source": {
+            "kind": "url",
+            "name": "Wars of the Roses",
+            "url": "https://en.wikipedia.org/wiki/Wars_of_the_Roses"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Историческое значение",
+          "value": "Борьба Йорков и Ланкастеров за английский престол",
+          "source": {
+            "kind": "url",
+            "name": "Wars of the Roses",
+            "url": "https://en.wikipedia.org/wiki/Wars_of_the_Roses"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Таутоне",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Towton"
+      ],
+      "description": "Йоркисты победили силы Ланкастеров в одном из самых кровопролитных сражений династических войн. Победа укрепила положение Эдуарда IV.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1461,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Towton",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Towton"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Босворте",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Bosworth Field"
+      ],
+      "description": "Генрих Тюдор разгромил Ричарда III, погибшего в бою, и стал Генрихом VII. Приход Тюдоров не прекратил все выступления претендентов.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1485,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Bosworth Field",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Сток-Филде",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Stoke Field"
+      ],
+      "description": "Генрих VII победил сторонников претендента Ламберта Симнела. Сражение часто считают последней крупной битвой войн Алой и Белой розы.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1487,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Stoke Field",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Stoke_Field"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Возвращение Козимо Медичи",
+      "type": "Событие",
+      "aliases": [],
+      "description": "После изгнания Козимо вернулся во Флоренцию и закрепил политическое влияние семьи. Он действовал через республиканские институты, не получив великогерцогского титула.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1434,
+          "source": {
+            "kind": "url",
+            "name": "Cosimo de' Medici",
+            "url": "https://en.wikipedia.org/wiki/Cosimo_de%27_Medici"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Лодийский мир",
+      "type": "Событие",
+      "aliases": [
+        "Treaty of Lodi"
+      ],
+      "description": "Соглашение Милана и Венеции стало основой более широкого равновесия ведущих итальянских держав. Оно не создало единого итальянского государства.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1454,
+          "source": {
+            "kind": "url",
+            "name": "Treaty of Lodi",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Lodi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Заговор Пацци",
+      "type": "Событие",
+      "aliases": [
+        "Pazzi conspiracy"
+      ],
+      "description": "Заговорщики убили Джулиано Медичи, но Лоренцо выжил. Провал заговора вызвал расправу над участниками и международный конфликт.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1478,
+          "source": {
+            "kind": "url",
+            "name": "Pazzi conspiracy",
+            "url": "https://en.wikipedia.org/wiki/Pazzi_conspiracy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Начало похода Карла VIII в Италию",
+      "type": "Событие",
+      "aliases": [
+        "Italian War of 1494–1495"
+      ],
+      "description": "Французский король вторгся в Италию с претензиями на Неаполь. Поход открыл эпоху Итальянских войн, продолжившуюся далеко в XVI веке.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1494,
+          "source": {
+            "kind": "url",
+            "name": "Italian War of 1494–1495",
+            "url": "https://en.wikipedia.org/wiki/Italian_War_of_1494%E2%80%931495"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Казнь Савонаролы",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Доминиканский проповедник, влиявший на Флоренцию после изгнания Медичи, был осуждён и казнён. Он критиковал роскошь и политику папства.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1498,
+          "source": {
+            "kind": "url",
+            "name": "Girolamo Savonarola",
+            "url": "https://en.wikipedia.org/wiki/Girolamo_Savonarola"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ферраро-Флорентийский собор",
+      "type": "Событие",
+      "aliases": [
+        "Council of Florence"
+      ],
+      "description": "Собор продолжал работу в нескольких городах и обсуждал единство западной и восточных церквей. Флорентийская уния не получила устойчивого признания в византийском обществе.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1438,
+            "end": 1445
+          },
+          "source": {
+            "kind": "url",
+            "name": "Council of Florence",
+            "url": "https://en.wikipedia.org/wiki/Council_of_Florence"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Флорентийская уния",
+      "type": "Событие",
+      "aliases": [
+        "Laetentur caeli"
+      ],
+      "description": "Собор провозгласил согласие Рима и византийской делегации. Многие восточные христиане отвергли условия, поэтому декларация не стала прочным объединением церквей.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1439,
+          "source": {
+            "kind": "url",
+            "name": "Laetentur caeli",
+            "url": "https://en.wikipedia.org/wiki/Laetentur_caeli"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Варне",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Varna"
+      ],
+      "description": "Османская армия Мурада II разгромила крестоносцев. Польско-венгерский король Владислав III погиб, а попытка остановить османское продвижение провалилась.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1444,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Varna",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Varna"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Падение Константинополя",
+      "type": "Событие",
+      "aliases": [
+        "Fall of Constantinople"
+      ],
+      "description": "Армия Мехмеда II взяла византийскую столицу после осады. Константин XI погиб; падение города не означало мгновенного исчезновения всех других византийских владений.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Византия и Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1453,
+          "source": {
+            "kind": "url",
+            "name": "Fall of Constantinople",
+            "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Осада Белграда",
+      "type": "Событие",
+      "aliases": [
+        "Siege of Belgrade (1456)"
+      ],
+      "description": "Защитники Белграда и войска Яноша Хуньяди отбили наступление Мехмеда II. Победа сдержала османское продвижение в Венгрию.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1456,
+          "source": {
+            "kind": "url",
+            "name": "Siege of Belgrade (1456)",
+            "url": "https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1456)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Начало восстания Скандербега",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Георгий Кастриоти разорвал связи с османской службой и возглавил сопротивление в Албании. Борьба опиралась на местные союзы и внешнюю помощь.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1443,
+          "source": {
+            "kind": "url",
+            "name": "Skanderbeg",
+            "url": "https://en.wikipedia.org/wiki/Skanderbeg"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Сеуты",
+      "type": "Событие",
+      "aliases": [
+        "Conquest of Ceuta"
+      ],
+      "description": "Португальцы захватили североафриканский порт. Экспансия сочетала торговые, династические и религиозные интересы, а не следовала единственному готовому плану открытий.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Португалия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1415,
+          "source": {
+            "kind": "url",
+            "name": "Conquest of Ceuta",
+            "url": "https://en.wikipedia.org/wiki/Conquest_of_Ceuta"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Брак Изабеллы и Фердинанда",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Династический брак создал основу совместной политики будущих правителей Кастилии и Арагона. Королевства сохраняли собственные законы и учреждения.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1469,
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand II of Aragon",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Гранадская война",
+      "type": "Событие",
+      "aliases": [
+        "Granada War"
+      ],
+      "description": "Кастильско-арагонские силы завоевали Гранадский эмират. Кампания завершилась сдачей Гранады, последнего мусульманского государства на полуострове.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1482,
+            "end": 1492
+          },
+          "source": {
+            "kind": "url",
+            "name": "Granada War",
+            "url": "https://en.wikipedia.org/wiki/Granada_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Сдача Гранады",
+      "type": "Событие",
+      "aliases": [
+        "Fall of Granada"
+      ],
+      "description": "Последний эмир передал город католическим монархам. Первоначальные условия капитуляции и последующие ограничения мусульман — разные этапы.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1492,
+          "source": {
+            "kind": "url",
+            "name": "Fall of Granada",
+            "url": "https://en.wikipedia.org/wiki/Fall_of_Granada"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Первое плавание Колумба",
+      "type": "Событие",
+      "aliases": [
+        "First voyage of Christopher Columbus"
+      ],
+      "description": "Экспедиция кастильской короны достигла Карибских островов и вернулась. Это не первое заселение Америки и не первое европейское посещение её берегов.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1492,
+            "end": 1493
+          },
+          "source": {
+            "kind": "url",
+            "name": "First voyage of Christopher Columbus",
+            "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Тордесильясский договор",
+      "type": "Событие",
+      "aliases": [
+        "Treaty of Tordesillas"
+      ],
+      "description": "Кастилия и Португалия согласовали раздел притязаний за пределами Европы. Согласия народов разделяемых территорий договор не учитывал.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1494,
+          "source": {
+            "kind": "url",
+            "name": "Treaty of Tordesillas",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Диаш у южной оконечности Африки",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Португальская экспедиция обогнула юг Африки и показала возможность пути в Индийский океан. До Индии Диаш в этом плавании не дошёл.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1488,
+          "source": {
+            "kind": "url",
+            "name": "Bartolomeu Dias",
+            "url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Первое плавание Васко да Гамы",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Экспедиция прошла вокруг Африки в Индию и обратно. Каликут достигнут в 1498 году; период всей экспедиции не сокращён до года прибытия.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1497,
+            "end": 1499
+          },
+          "source": {
+            "kind": "url",
+            "name": "Vasco da Gama",
+            "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Васко да Гама в Каликуте",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Португальские корабли достигли индийского порта через Атлантику и Индийский океан. Они вошли в уже существовавшую сеть торговли.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1498,
+          "source": {
+            "kind": "url",
+            "name": "Vasco da Gama",
+            "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Присоединение Новгорода к Москве",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Иван III ликвидировал самостоятельность Новгородской республики. Присоединение сопровождалось перераспределением власти и земель; это не основание самого города.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1478,
+          "source": {
+            "kind": "url",
+            "name": "Novgorod Republic",
+            "url": "https://en.wikipedia.org/wiki/Novgorod_Republic"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Стояние на Угре",
+      "type": "Событие",
+      "aliases": [
+        "Great Stand on the Ugra River"
+      ],
+      "description": "Противостояние Ивана III и хана Ахмата завершилось отступлением ордынцев. Его считают рубежом прекращения зависимости Москвы от Большой Орды, но отношения с другими ханствами продолжались.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1480,
+          "source": {
+            "kind": "url",
+            "name": "Great Stand on the Ugra River",
+            "url": "https://en.wikipedia.org/wiki/Great_Stand_on_the_Ugra_River"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Судебник Ивана III",
+      "type": "Событие",
+      "aliases": [
+        "Sudebnik of 1497"
+      ],
+      "description": "Сборник укреплял единый порядок суда и ограничивал крестьянские переходы сроком около Юрьева дня. Он не вводил сразу всю систему позднейшего крепостного права.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1497,
+          "source": {
+            "kind": "url",
+            "name": "Sudebnik of 1497",
+            "url": "https://en.wikipedia.org/wiki/Sudebnik_of_1497"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Тринадцатилетняя война",
+      "type": "Событие",
+      "aliases": [
+        "Thirteen Years' War (1454–1466)"
+      ],
+      "description": "Польская корона и Прусский союз воевали с Тевтонским орденом. Война закончилась Вторым Торуньским миром и изменила положение ордена.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Польша и Пруссия"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1454,
+            "end": 1466
+          },
+          "source": {
+            "kind": "url",
+            "name": "Thirteen Years' War (1454–1466)",
+            "url": "https://en.wikipedia.org/wiki/Thirteen_Years%27_War_(1454%E2%80%931466)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Второй Торуньский мир",
+      "type": "Событие",
+      "aliases": [
+        "Second Peace of Thorn (1466)"
+      ],
+      "description": "Польская корона получила Королевскую Пруссию. Оставшаяся орденская Пруссия признала зависимость от польского короля.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Польша и Пруссия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1466,
+          "source": {
+            "kind": "url",
+            "name": "Second Peace of Thorn (1466)",
+            "url": "https://en.wikipedia.org/wiki/Second_Peace_of_Thorn_(1466)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Бургундские войны",
+      "type": "Событие",
+      "aliases": [
+        "Burgundian Wars"
+      ],
+      "description": "Карл Смелый столкнулся со швейцарцами и их союзниками. Поражения разрушили его планы; после гибели герцога началась борьба за наследство.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Бургундия и Швейцария"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1474,
+            "end": 1477
+          },
+          "source": {
+            "kind": "url",
+            "name": "Burgundian Wars",
+            "url": "https://en.wikipedia.org/wiki/Burgundian_Wars"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Нанси",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Nancy"
+      ],
+      "description": "Карл Смелый погиб при поражении от войска герцога Лотарингского и союзников. Бургундское наследство стало предметом соперничества Франции и Габсбургов.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Бургундия и Швейцария"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1477,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Nancy",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Nancy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Основание Лёвенского университета",
+      "type": "Событие",
+      "aliases": [
+        "Old University of Leuven"
+      ],
+      "description": "Папская булла санкционировала создание университета при поддержке местной власти. Он стал центром учёности Нидерландов; начало занятий последовало позже, в 1426 году.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Нидерланды"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1425,
+          "source": {
+            "kind": "url",
+            "name": "Old University of Leuven",
+            "url": "https://en.wikipedia.org/wiki/Old_University_of_Leuven"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Издание Библии Гутенберга",
+      "type": "Событие",
+      "aliases": [
+        "Gutenberg Bible"
+      ],
+      "description": "Библия напечатана в Майнце примерно в середине 1450-х. Условный год 1455 справочный: выпуск шёл поэтапно. Это не первая печатная книга в мировой истории.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Книгопечатание"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1455,
+          "source": {
+            "kind": "url",
+            "name": "Gutenberg Bible",
+            "url": "https://guides.loc.gov/gutenberg"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Историческое значение",
+          "value": "Распространение европейского книгопечатания металлическими подвижными литерами",
+          "source": {
+            "kind": "url",
+            "name": "Gutenberg Bible",
+            "url": "https://guides.loc.gov/gutenberg"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Карл VII",
+      "type": "Человек",
+      "aliases": [
+        "Charles VII of France"
+      ],
+      "description": "Принял титул в 1422 году, а коронован в Реймсе в 1429-м. Перелом в войне и возвращение территорий связаны с его правлением. Правящий дом: Валуа.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "name": "Charles VII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1422,
+            "end": 1461
+          },
+          "source": {
+            "kind": "url",
+            "name": "Charles VII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Французский король, при котором завершилась Столетняя война",
+          "source": {
+            "kind": "url",
+            "name": "Charles VII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Валуа",
+          "source": {
+            "kind": "url",
+            "name": "Charles VII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Людовик XI",
+      "type": "Человек",
+      "aliases": [
+        "Louis XI"
+      ],
+      "description": "Укреплял королевскую власть и боролся с крупными князьями. После гибели Карла Смелого добился важных приобретений, но не получил всё его наследство. Правящий дом: Валуа.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "name": "Louis XI",
+            "url": "https://en.wikipedia.org/wiki/Louis_XI"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1461,
+            "end": 1483
+          },
+          "source": {
+            "kind": "url",
+            "name": "Louis XI",
+            "url": "https://en.wikipedia.org/wiki/Louis_XI"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Французский король, соперничавший с Карлом Смелым",
+          "source": {
+            "kind": "url",
+            "name": "Louis XI",
+            "url": "https://en.wikipedia.org/wiki/Louis_XI"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Валуа",
+          "source": {
+            "kind": "url",
+            "name": "Louis XI",
+            "url": "https://en.wikipedia.org/wiki/Louis_XI"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Карл VIII",
+      "type": "Человек",
+      "aliases": [
+        "Charles VIII of France"
+      ],
+      "description": "Вступил на престол ребёнком. Поход на Неаполь вызвал длительное вмешательство европейских держав в итальянские дела. Правящий дом: Валуа.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "name": "Charles VIII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VIII_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1483,
+            "end": 1498
+          },
+          "source": {
+            "kind": "url",
+            "name": "Charles VIII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VIII_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Французский король, начавший Итальянские войны",
+          "source": {
+            "kind": "url",
+            "name": "Charles VIII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VIII_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Валуа",
+          "source": {
+            "kind": "url",
+            "name": "Charles VIII of France",
+            "url": "https://en.wikipedia.org/wiki/Charles_VIII_of_France"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Генрих IV Английский",
+      "type": "Человек",
+      "aliases": [
+        "Henry IV of England"
+      ],
+      "description": "Генрих Болингброк сверг Ричарда II. Его власть сталкивалась с восстаниями и спором о престолонаследии; полный период начинается ещё в XIV веке. Правящий дом: Ланкастеры.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "Henry IV of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_IV_of_England"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1399,
+            "end": 1413
+          },
+          "source": {
+            "kind": "url",
+            "name": "Henry IV of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_IV_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Первый английский король из Ланкастеров",
+          "source": {
+            "kind": "url",
+            "name": "Henry IV of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_IV_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Ланкастеры",
+          "source": {
+            "kind": "url",
+            "name": "Henry IV of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_IV_of_England"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Генрих V",
+      "type": "Человек",
+      "aliases": [
+        "Henry V of England"
+      ],
+      "description": "Добился договора в Труа, но умер раньше Карла VI. Поэтому не успел унаследовать французскую корону по условиям договора. Правящий дом: Ланкастеры.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "Henry V of England",
+            "url": "https://www.royal.uk/henry-v"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1413,
+            "end": 1422
+          },
+          "source": {
+            "kind": "url",
+            "name": "Henry V of England",
+            "url": "https://www.royal.uk/henry-v"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Английский король, победивший при Азенкуре",
+          "source": {
+            "kind": "url",
+            "name": "Henry V of England",
+            "url": "https://www.royal.uk/henry-v"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Ланкастеры",
+          "source": {
+            "kind": "url",
+            "name": "Henry V of England",
+            "url": "https://www.royal.uk/henry-v"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ричард III",
+      "type": "Человек",
+      "aliases": [
+        "Richard III of England"
+      ],
+      "description": "Получил власть после отстранения Эдуарда V. Судьба принцев в Тауэре остаётся спорной: версия их гибели не задаётся как бесспорный факт. Правящий дом: Йорки.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "Richard III of England",
+            "url": "https://www.royal.uk/richard-iii"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1483,
+            "end": 1485
+          },
+          "source": {
+            "kind": "url",
+            "name": "Richard III of England",
+            "url": "https://www.royal.uk/richard-iii"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Английский король, погибший при Босворте",
+          "source": {
+            "kind": "url",
+            "name": "Richard III of England",
+            "url": "https://www.royal.uk/richard-iii"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Йорки",
+          "source": {
+            "kind": "url",
+            "name": "Richard III of England",
+            "url": "https://www.royal.uk/richard-iii"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Генрих VII",
+      "type": "Человек",
+      "aliases": [
+        "Henry VII of England"
+      ],
+      "description": "Победил Ричарда III, женился на Елизавете Йоркской и укреплял новую династию. Правление сохраняется полностью, включая XVI век. Правящий дом: Тюдоры.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "Henry VII of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1485,
+            "end": 1509
+          },
+          "source": {
+            "kind": "url",
+            "name": "Henry VII of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Основатель династии Тюдоров на английском престоле",
+          "source": {
+            "kind": "url",
+            "name": "Henry VII of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Тюдоры",
+          "source": {
+            "kind": "url",
+            "name": "Henry VII of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Изабелла I Кастильская",
+      "type": "Человек",
+      "aliases": [
+        "Isabella I of Castile"
+      ],
+      "description": "Вместе с Фердинандом вела завоевание Гранады. Проверяется её собственный кастильский престол с 1474 года, а не более поздний арагонский титул супруги. Правящий дом: Трастамара. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Кастилия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Кастилия",
+          "source": {
+            "kind": "url",
+            "name": "Isabella I of Castile",
+            "url": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Кастилии",
+          "value": {
+            "start": 1474,
+            "end": 1504
+          },
+          "source": {
+            "kind": "url",
+            "name": "Isabella I of Castile",
+            "url": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Кастильская королева, поддержавшая плавание Колумба",
+          "source": {
+            "kind": "url",
+            "name": "Isabella I of Castile",
+            "url": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Трастамара",
+          "source": {
+            "kind": "url",
+            "name": "Isabella I of Castile",
+            "url": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": [
+        {
+          "file": "media/isabella.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IsabellaofCastile03.jpg",
+          "license": "Public domain; anonymous; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фердинанд II Арагонский",
+      "type": "Человек",
+      "aliases": [
+        "Ferdinand II of Aragon"
+      ],
+      "description": "Унаследовал Арагон в 1479 году, ранее получив другие титулы. Проверяемый период не подменяется датой брака или началом соправления в Кастилии. Правящий дом: Трастамара.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Арагон"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Арагон",
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand II of Aragon",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Арагоне",
+          "value": {
+            "start": 1479,
+            "end": 1516
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand II of Aragon",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Арагонский король, супруг и соправитель Изабеллы Кастильской",
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand II of Aragon",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Трастамара",
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand II of Aragon",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_II_of_Aragon"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Жуан II",
+      "type": "Человек",
+      "aliases": [
+        "John II of Portugal"
+      ],
+      "description": "Основное правление после смерти отца началось в 1481 году. Краткий эпизод 1477 года оговорён отдельно и не превращён в непрерывную рамку. Правящий дом: Ависская династия.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Португалия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Португалия",
+          "source": {
+            "kind": "url",
+            "name": "John II of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_II_of_Portugal"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Основное правление в Португалии",
+          "value": {
+            "start": 1481,
+            "end": 1495
+          },
+          "source": {
+            "kind": "url",
+            "name": "John II of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_II_of_Portugal"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Португальский король эпохи плавания Диаша",
+          "source": {
+            "kind": "url",
+            "name": "John II of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_II_of_Portugal"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Ависская династия",
+          "source": {
+            "kind": "url",
+            "name": "John II of Portugal",
+            "url": "https://en.wikipedia.org/wiki/John_II_of_Portugal"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Казимир IV Ягеллон",
+      "type": "Человек",
+      "aliases": [
+        "Casimir IV Jagiellon"
+      ],
+      "description": "Великим князем литовским стал в 1440 году, польским королём — в 1447-м. Учебный период относится только к польскому престолу. Правящий дом: Ягеллоны.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Польша"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Польша",
+          "source": {
+            "kind": "url",
+            "name": "Casimir IV Jagiellon",
+            "url": "https://en.wikipedia.org/wiki/Casimir_IV_Jagiellon"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Польше",
+          "value": {
+            "start": 1447,
+            "end": 1492
+          },
+          "source": {
+            "kind": "url",
+            "name": "Casimir IV Jagiellon",
+            "url": "https://en.wikipedia.org/wiki/Casimir_IV_Jagiellon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Польский король, победивший в Тринадцатилетней войне",
+          "source": {
+            "kind": "url",
+            "name": "Casimir IV Jagiellon",
+            "url": "https://en.wikipedia.org/wiki/Casimir_IV_Jagiellon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Ягеллоны",
+          "source": {
+            "kind": "url",
+            "name": "Casimir IV Jagiellon",
+            "url": "https://en.wikipedia.org/wiki/Casimir_IV_Jagiellon"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Матьяш Корвин",
+      "type": "Человек",
+      "aliases": [
+        "Matthias Corvinus"
+      ],
+      "description": "Сын Яноша Хуньяди, укреплявший королевскую власть и поддерживавший гуманизм. Его чешские притязания и австрийские завоевания не меняют рамку венгерского правления. Правящий дом: Хуньяди.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Венгрия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Венгрия",
+          "source": {
+            "kind": "url",
+            "name": "Matthias Corvinus",
+            "url": "https://en.wikipedia.org/wiki/Matthias_Corvinus"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Венгрии",
+          "value": {
+            "start": 1458,
+            "end": 1490
+          },
+          "source": {
+            "kind": "url",
+            "name": "Matthias Corvinus",
+            "url": "https://en.wikipedia.org/wiki/Matthias_Corvinus"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Венгерский король, создавший Чёрную армию",
+          "source": {
+            "kind": "url",
+            "name": "Matthias Corvinus",
+            "url": "https://en.wikipedia.org/wiki/Matthias_Corvinus"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Хуньяди",
+          "source": {
+            "kind": "url",
+            "name": "Matthias Corvinus",
+            "url": "https://en.wikipedia.org/wiki/Matthias_Corvinus"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фридрих III Габсбург",
+      "type": "Человек",
+      "aliases": [
+        "Frederick III, Holy Roman Emperor"
+      ],
+      "description": "Римско-германским королём избран в 1440 году, императором коронован в 1452-м. Проверяется именно императорский титул; его сын женился на Марии Бургундской. Правящий дом: Габсбурги.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Священная Римская империя"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Священная Римская империя",
+          "source": {
+            "kind": "url",
+            "name": "Frederick III, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_III,_Holy_Roman_Emperor"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Императорская власть",
+          "value": {
+            "start": 1452,
+            "end": 1493
+          },
+          "source": {
+            "kind": "url",
+            "name": "Frederick III, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_III,_Holy_Roman_Emperor"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Император, при котором бургундский брак усилил Габсбургов",
+          "source": {
+            "kind": "url",
+            "name": "Frederick III, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_III,_Holy_Roman_Emperor"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Габсбурги",
+          "source": {
+            "kind": "url",
+            "name": "Frederick III, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_III,_Holy_Roman_Emperor"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Максимилиан I",
+      "type": "Человек",
+      "aliases": [
+        "Maximilian I, Holy Roman Emperor"
+      ],
+      "description": "Римско-германским королём избран при живом отце в 1486 году. Единоличное управление началось в 1493-м, императорский титул принят в 1508-м. Здесь проверяется королевский титул. Правящий дом: Габсбурги.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Священная Римская империя"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Священная Римская империя",
+          "source": {
+            "kind": "url",
+            "name": "Maximilian I, Holy Roman Emperor",
+            "url": "https://www.habsburger.net/en/persons/habsburg-emperor/maximilian-i-last-knight"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Германии",
+          "value": {
+            "start": 1486,
+            "end": 1519
+          },
+          "source": {
+            "kind": "url",
+            "name": "Maximilian I, Holy Roman Emperor",
+            "url": "https://www.habsburger.net/en/persons/habsburg-emperor/maximilian-i-last-knight"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Габсбургский правитель, женившийся на Марии Бургундской",
+          "source": {
+            "kind": "url",
+            "name": "Maximilian I, Holy Roman Emperor",
+            "url": "https://www.habsburger.net/en/persons/habsburg-emperor/maximilian-i-last-knight"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Габсбурги",
+          "source": {
+            "kind": "url",
+            "name": "Maximilian I, Holy Roman Emperor",
+            "url": "https://www.habsburger.net/en/persons/habsburg-emperor/maximilian-i-last-knight"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Иван III",
+      "type": "Человек",
+      "aliases": [
+        "Ivan III of Russia"
+      ],
+      "description": "Усилил власть Москвы и принял Судебник. Не носил коронованного царского титула Ивана IV: эти правители не смешиваются. Правящий дом: Рюриковичи.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Московское княжество"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Московское княжество",
+          "source": {
+            "kind": "url",
+            "name": "Ivan III of Russia",
+            "url": "https://en.wikipedia.org/wiki/Ivan_III_of_Russia"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Московское княжение",
+          "value": {
+            "start": 1462,
+            "end": 1505
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ivan III of Russia",
+            "url": "https://en.wikipedia.org/wiki/Ivan_III_of_Russia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Московский правитель эпохи присоединения Новгорода и стояния на Угре",
+          "source": {
+            "kind": "url",
+            "name": "Ivan III of Russia",
+            "url": "https://en.wikipedia.org/wiki/Ivan_III_of_Russia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Рюриковичи",
+          "source": {
+            "kind": "url",
+            "name": "Ivan III of Russia",
+            "url": "https://en.wikipedia.org/wiki/Ivan_III_of_Russia"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Мехмед II",
+      "type": "Человек",
+      "aliases": [
+        "Mehmed II"
+      ],
+      "description": "Первое правление пришлось на 1444–1446 годы, затем вернулся Мурад II. Проверяемый период явно ограничен вторым непрерывным правлением с 1451 года. Правящий дом: Османы. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Османское государство"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Османское государство",
+          "source": {
+            "kind": "url",
+            "name": "Mehmed II",
+            "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Второе правление султана",
+          "value": {
+            "start": 1451,
+            "end": 1481
+          },
+          "source": {
+            "kind": "url",
+            "name": "Mehmed II",
+            "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Историческая роль",
+          "value": "Османский султан, взявший Константинополь",
+          "source": {
+            "kind": "url",
+            "name": "Mehmed II",
+            "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Османы",
+          "source": {
+            "kind": "url",
+            "name": "Mehmed II",
+            "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "images": [
+        {
+          "file": "media/mehmed.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+          "license": "Public domain; Gentile Bellini; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Генрих VI",
+      "type": "Человек",
+      "aliases": [
+        "Henry VI of England"
+      ],
+      "description": "Правил в 1422–1461 и 1470–1471 годах. Это два периода; единой непрерывной рамки нет. Его французский титул признавали не все участники конфликта.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Английский король, дважды терявший престол в войнах Роз",
+          "source": {
+            "kind": "url",
+            "name": "Henry VI of England",
+            "url": "https://www.royal.uk/henry-vi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Эдуард IV",
+      "type": "Человек",
+      "aliases": [
+        "Edward IV of England"
+      ],
+      "description": "Правил в 1461–1470 и 1471–1483 годах. Между периодами вернулся Генрих VI; ложного непрерывного периода 1461–1483 здесь нет.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Йоркский король, вернувший престол в 1471 году",
+          "source": {
+            "kind": "url",
+            "name": "Edward IV of England",
+            "url": "https://www.royal.uk/edward-iv"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Жанна д’Арк",
+      "type": "Человек",
+      "aliases": [
+        "Joan of Arc"
+      ],
+      "description": "Крестьянская девушка связывала свою миссию с божественными голосами. Участвовала в переломе 1429 года; была захвачена, осуждена и казнена в Руане. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Участница освобождения Орлеана и похода к коронации Карла VII",
+          "source": {
+            "kind": "url",
+            "name": "Joan of Arc",
+            "url": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/joan.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg",
+          "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Ян Гус",
+      "type": "Человек",
+      "aliases": [
+        "Jan Hus"
+      ],
+      "description": "Критиковал церковные злоупотребления. После его казни последователи стали крупной религиозной и политической силой в Чехии.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Богемия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Чешский реформатор, сожжённый по приговору Констанцского собора",
+          "source": {
+            "kind": "url",
+            "name": "Jan Hus",
+            "url": "https://en.wikipedia.org/wiki/Jan_Hus"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ян Жижка",
+      "type": "Человек",
+      "aliases": [
+        "Jan Žižka"
+      ],
+      "description": "Военный руководитель раннего гуситского движения. Организация пехоты, артиллерии и повозок помогала противостоять рыцарским армиям.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Богемия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Гуситский полководец, применявший укреплённые повозками позиции",
+          "source": {
+            "kind": "url",
+            "name": "Jan Žižka",
+            "url": "https://en.wikipedia.org/wiki/Jan_%C5%BDi%C5%BEka"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Янош Хуньяди",
+      "type": "Человек",
+      "aliases": [
+        "John Hunyadi"
+      ],
+      "description": "Воевал с османами и занимал высшие государственные должности. Был отцом Матьяша Корвина, но сам венгерским королём не являлся.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Венгрия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Венгерский военачальник, организовавший оборону Белграда",
+          "source": {
+            "kind": "url",
+            "name": "John Hunyadi",
+            "url": "https://en.wikipedia.org/wiki/John_Hunyadi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Скандербег",
+      "type": "Человек",
+      "aliases": [
+        "Skanderbeg"
+      ],
+      "description": "Георгий Кастриоти возглавил длительную борьбу с османами. Его союзы не составляли современного государства с позднейшими национальными границами.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Албанский предводитель сопротивления османскому завоеванию",
+          "source": {
+            "kind": "url",
+            "name": "Skanderbeg",
+            "url": "https://en.wikipedia.org/wiki/Skanderbeg"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Карл Смелый",
+      "type": "Человек",
+      "aliases": [
+        "Charles the Bold"
+      ],
+      "description": "Стремился связать и расширить владения между Францией и Империей. Поражения привели к краху его планов и борьбе за наследство.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Бургундия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Бургундский герцог, погибший при Нанси",
+          "source": {
+            "kind": "url",
+            "name": "Charles the Bold",
+            "url": "https://en.wikipedia.org/wiki/Charles_the_Bold"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Козимо Медичи",
+      "type": "Человек",
+      "aliases": [
+        "Cosimo de' Medici"
+      ],
+      "description": "Вернулся из изгнания в 1434 году. Доминировал через союзы и республиканские учреждения, не будучи великим герцогом Тосканским.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский банкир, закрепивший политическое влияние Медичи",
+          "source": {
+            "kind": "url",
+            "name": "Cosimo de' Medici",
+            "url": "https://en.wikipedia.org/wiki/Cosimo_de%27_Medici"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Лоренцо Медичи",
+      "type": "Человек",
+      "aliases": [
+        "Lorenzo de' Medici"
+      ],
+      "description": "Влиял на управление Флоренцией и баланс держав. Пережил заговор Пацци; покровительство искусству сочетал с семейной политической властью. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский политик и меценат по прозвищу Великолепный",
+          "source": {
+            "kind": "url",
+            "name": "Lorenzo de' Medici",
+            "url": "https://en.wikipedia.org/wiki/Lorenzo_de%27_Medici"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/lorenzo.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lorenzo_de_Medici.jpg",
+          "license": "Public domain; Workshop of Bronzino; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Джироламо Савонарола",
+      "type": "Человек",
+      "aliases": [
+        "Girolamo Savonarola"
+      ],
+      "description": "Доминиканец выступал против роскоши и церковных злоупотреблений. Конфликт с папством и противниками закончился арестом и казнью.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Италия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Проповедник, влиявший на Флоренцию после изгнания Медичи",
+          "source": {
+            "kind": "url",
+            "name": "Girolamo Savonarola",
+            "url": "https://en.wikipedia.org/wiki/Girolamo_Savonarola"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Иоганн Гутенберг",
+      "type": "Человек",
+      "aliases": [
+        "Johannes Gutenberg"
+      ],
+      "description": "Сочетание литер, краски и пресса сделало европейскую печать массово воспроизводимой. Он не изобрёл все формы печати в мире; точный единичный год изобретения не задаётся. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Книгопечатание"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Майнцский печатник, развивший европейскую систему металлических подвижных литер",
+          "source": {
+            "kind": "url",
+            "name": "Johannes Gutenberg",
+            "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/gutenberg.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg",
+          "license": "CC BY-SA 4.0; Kenneth C. Zirkel; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Христофор Колумб",
+      "type": "Человек",
+      "aliases": [
+        "Christopher Columbus"
+      ],
+      "description": "Генуэзец на службе Кастилии искал западный путь в Азию. Его плавания положили начало колониальной экспансии, сопровождавшейся насилием и принудительным трудом.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Мореплаватель, чья экспедиция 1492 года достигла Карибских островов",
+          "source": {
+            "kind": "url",
+            "name": "Christopher Columbus",
+            "url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Васко да Гама",
+      "type": "Человек",
+      "aliases": [
+        "Vasco da Gama"
+      ],
+      "description": "Первая экспедиция прибыла в Каликут в 1498 году. Следующие плавания связаны с португальской системой военного и торгового господства.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Португальский мореплаватель, достигший Индии вокруг Африки",
+          "source": {
+            "kind": "url",
+            "name": "Vasco da Gama",
+            "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Бартоломеу Диаш",
+      "type": "Человек",
+      "aliases": [
+        "Bartolomeu Dias"
+      ],
+      "description": "Плавание 1488 года показало связь Атлантики с Индийским океаном. До Индии он не дошёл; его достижение предшествовало да Гаме.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Европейские экспедиции"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Португальский мореплаватель, обогнувший юг Африки",
+          "source": {
+            "kind": "url",
+            "name": "Bartolomeu Dias",
+            "url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Филиппо Брунеллески",
+      "type": "Человек",
+      "aliases": [
+        "Filippo Brunelleschi"
+      ],
+      "description": "Мастер раннего Возрождения изучал античность и перспективу. Купол завершил ключевую часть собора, но он не был автором всего здания.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Архитектор купола флорентийского собора",
+          "source": {
+            "kind": "url",
+            "name": "Filippo Brunelleschi",
+            "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Леон Баттиста Альберти",
+      "type": "Человек",
+      "aliases": [
+        "Leon Battista Alberti"
+      ],
+      "description": "Писатель и архитектор связывал искусство с геометрией и античной культурой. Его трактаты касались живописи, архитектуры и скульптуры.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Гуманист и теоретик искусства, автор трактата «О живописи»",
+          "source": {
+            "kind": "url",
+            "name": "Leon Battista Alberti",
+            "url": "https://en.wikipedia.org/wiki/Leon_Battista_Alberti"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ян ван Эйк",
+      "type": "Человек",
+      "aliases": [
+        "Jan van Eyck"
+      ],
+      "description": "Работал при бургундском дворе и создавал религиозные картины и портреты. Не был первым изобретателем масляной краски.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Нидерландский живописец, мастер детальной масляной живописи",
+          "source": {
+            "kind": "url",
+            "name": "Jan van Eyck",
+            "url": "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Мазаччо",
+      "type": "Человек",
+      "aliases": [
+        "Masaccio"
+      ],
+      "description": "Развивал пространственную композицию, объём фигур и перспективу. Его короткая карьера стала важной вехой флорентийской живописи.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский живописец раннего Возрождения, автор «Троицы»",
+          "source": {
+            "kind": "url",
+            "name": "Masaccio",
+            "url": "https://en.wikipedia.org/wiki/Masaccio"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фра Анджелико",
+      "type": "Человек",
+      "aliases": [
+        "Fra Angelico"
+      ],
+      "description": "Создавал фрески и алтари во Флоренции и Риме. Его несколько «Благовещений» различаются; карточка изображения уточняет Сан-Марко.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Доминиканский художник, расписавший монастырь Сан-Марко",
+          "source": {
+            "kind": "url",
+            "name": "Fra Angelico",
+            "url": "https://en.wikipedia.org/wiki/Fra_Angelico"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Сандро Боттичелли",
+      "type": "Человек",
+      "aliases": [
+        "Sandro Botticelli"
+      ],
+      "description": "Писал мифологические и религиозные картины. Их программа и точная датировка исследуются и не выдаются за единственный бесспорный ответ.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский художник, автор «Весны» и «Рождения Венеры»",
+          "source": {
+            "kind": "url",
+            "name": "Sandro Botticelli",
+            "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Леонардо да Винчи",
+      "type": "Человек",
+      "aliases": [
+        "Leonardo da Vinci"
+      ],
+      "description": "Работал во Флоренции, Милане и других центрах. Его занятия продолжились в XVI веке; поздние работы не датируются искусственно XV столетием. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Художник и исследователь, автор миланской «Тайной вечери»",
+          "source": {
+            "kind": "url",
+            "name": "Leonardo da Vinci",
+            "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/leonardo.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+          "license": "Public domain; Attributed to Francesco Melzi; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Альбрехт Дюрер",
+      "type": "Человек",
+      "aliases": [
+        "Albrecht Dürer"
+      ],
+      "description": "Нюрнбергский мастер соединял северную традицию с изучением итальянского искусства. Создавал гравюры, живопись и теоретические сочинения.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Немецкий художник и гравёр, мастер Северного Возрождения",
+          "source": {
+            "kind": "url",
+            "name": "Albrecht Dürer",
+            "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Донателло",
+      "type": "Человек",
+      "aliases": [
+        "Donatello"
+      ],
+      "description": "Работал с бронзой, мрамором и другими материалами. Его «Давид» отличается от мраморной статуи Микеланджело, созданной в XVI веке.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский скульптор, создавший бронзового «Давида»",
+          "source": {
+            "kind": "url",
+            "name": "Donatello",
+            "url": "https://en.wikipedia.org/wiki/Donatello"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Микеланджело Буонарроти",
+      "type": "Человек",
+      "aliases": [
+        "Michelangelo"
+      ],
+      "description": "Ранняя «Пьета» относится к концу XV века. «Давид» и потолок Сикстинской капеллы созданы в XVI веке и не становятся здесь событиями XV столетия.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Скульптор ватиканской «Пьеты»",
+          "source": {
+            "kind": "url",
+            "name": "Michelangelo",
+            "url": "https://en.wikipedia.org/wiki/Michelangelo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Кристина Пизанская",
+      "type": "Человек",
+      "aliases": [
+        "Christine de Pizan"
+      ],
+      "description": "Работала при французском дворе, писала политические и литературные сочинения. «Град женский» использует аллегорию и примеры женщин прошлого. Изображение справочное; достоверность внешности не проверяется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Писательница, защищавшая достоинство женщин в «Граде женском»",
+          "source": {
+            "kind": "url",
+            "name": "Christine de Pizan",
+            "url": "https://en.wikipedia.org/wiki/Christine_de_Pizan"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/christine.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christine_de_pisan.jpg",
+          "license": "Public domain; The original uploader was Kelson at French Wikipedia .; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Томас Мэлори",
+      "type": "Человек",
+      "aliases": [
+        "Thomas Malory"
+      ],
+      "description": "«Смерть Артура» напечатана Кэкстоном в 1485 году. Отождествление автора с конкретным историческим Мэлори обсуждается исследователями.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Английский автор прозаического свода артуровских преданий",
+          "source": {
+            "kind": "url",
+            "name": "Thomas Malory",
+            "url": "https://en.wikipedia.org/wiki/Thomas_Malory"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Себастьян Брант",
+      "type": "Человек",
+      "aliases": [
+        "Sebastian Brant"
+      ],
+      "description": "Писал на немецком и латинском языках. Его сатира соединяет моральные наставления с критикой человеческих пороков.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Гуманист, автор сатиры «Корабль дураков»",
+          "source": {
+            "kind": "url",
+            "name": "Sebastian Brant",
+            "url": "https://en.wikipedia.org/wiki/Sebastian_Brant"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Джованни Пико делла Мирандола",
+      "type": "Человек",
+      "aliases": [
+        "Giovanni Pico della Mirandola"
+      ],
+      "description": "Сопоставлял разные философские и религиозные традиции. Знаменитая речь предназначалась для диспута, не состоявшегося в задуманном виде.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Мысль"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Гуманист, автор «Речи о достоинстве человека»",
+          "source": {
+            "kind": "url",
+            "name": "Giovanni Pico della Mirandola",
+            "url": "https://en.wikipedia.org/wiki/Giovanni_Pico_della_Mirandola"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Марсилио Фичино",
+      "type": "Человек",
+      "aliases": [
+        "Marsilio Ficino"
+      ],
+      "description": "Развивал христианский платонизм. Его круг поддерживали Медичи, но это не университетская академия с современной формальной структурой.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Мысль"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский философ и переводчик Платона",
+          "source": {
+            "kind": "url",
+            "name": "Marsilio Ficino",
+            "url": "https://en.wikipedia.org/wiki/Marsilio_Ficino"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Афанасий Никитин",
+      "type": "Человек",
+      "aliases": [
+        "Afanasy Nikitin"
+      ],
+      "description": "Описал дорогу через Иран и Индию, торговлю и жизнь увиденных стран. Датировка этапов различается; точного периода путешествия здесь нет.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Тверской путешественник, автор «Хождения за три моря»",
+          "source": {
+            "kind": "url",
+            "name": "Afanasy Nikitin",
+            "url": "https://en.wikipedia.org/wiki/Afanasy_Nikitin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Хуберт ван Эйк",
+      "type": "Человек",
+      "aliases": [
+        "Hubert van Eyck"
+      ],
+      "description": "Старший брат Яна ван Эйка, которому надпись на Гентском алтаре приписывает начало работы. Конкретный вклад братьев исследуется; завершение связано с Яном.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "«Град женский»",
+      "type": "Книга",
+      "aliases": [
+        "The Book of the City of Ladies"
+      ],
+      "description": "Аллегорическая героиня строит город вместе с Разумом, Праведностью и Правосудием. Датировка создания на рубеже 1404–1405 годов не превращается в точный год. Показана иллюстрация, страница или издание; это не обязательно авторский оригинал.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Кристина Пизанская",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Book of the City of Ladies",
+            "url": "https://en.wikipedia.org/wiki/The_Book_of_the_City_of_Ladies"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Защита достоинства женщин через исторические примеры",
+          "source": {
+            "kind": "url",
+            "name": "The Book of the City of Ladies",
+            "url": "https://en.wikipedia.org/wiki/The_Book_of_the_City_of_Ladies"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-1.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meister_der_%27Cit%C3%A9_des_Dames%27_002.jpg",
+          "license": "Public domain; Master of the City of Ladies; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Смерть Артура»",
+      "type": "Книга",
+      "aliases": [
+        "Le Morte d'Arthur"
+      ],
+      "description": "Прозаический свод напечатан Кэкстоном в 1485 году. Дата печати не подменяет датировку создания всех частей рукописного текста. Показана иллюстрация, страница или издание; это не обязательно авторский оригинал.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Томас Мэлори",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Le Morte d'Arthur",
+            "url": "https://en.wikipedia.org/wiki/Le_Morte_d%27Arthur"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Артуровские предания и судьба рыцарей Круглого стола",
+          "source": {
+            "kind": "url",
+            "name": "Le Morte d'Arthur",
+            "url": "https://en.wikipedia.org/wiki/Le_Morte_d%27Arthur"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-2.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Birth,_Life,_and_Acts_of_King_Arthur.png",
+          "license": "Public domain; Cedric Chivers / Aubrey Beardsley; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Корабль дураков»",
+      "type": "Книга",
+      "aliases": [
+        "Ship of Fools (satire)"
+      ],
+      "description": "Книга впервые напечатана в Базеле в 1494 году. Иллюстрация служит справкой, а не проверкой узнавания конкретного издания. Показана иллюстрация, страница или издание; это не обязательно авторский оригинал.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Себастьян Брант",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ship of Fools (satire)",
+            "url": "https://en.wikipedia.org/wiki/Ship_of_Fools_(satire)"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Сатирическое изображение человеческих пороков",
+          "source": {
+            "kind": "url",
+            "name": "Ship of Fools (satire)",
+            "url": "https://en.wikipedia.org/wiki/Ship_of_Fools_(satire)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-3.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narrenschiff_Titelblatt.jpg",
+          "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«О живописи»",
+      "type": "Книга",
+      "aliases": [
+        "De pictura"
+      ],
+      "description": "Трактат обсуждает пространство картины и построение изображения. Латинская и итальянская редакции относятся к разным годам; единого точного года здесь нет. Показана иллюстрация, страница или издание; это не обязательно авторский оригинал.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Леон Баттиста Альберти",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "De pictura",
+            "url": "https://en.wikipedia.org/wiki/De_pictura"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Теория живописи и линейной перспективы",
+          "source": {
+            "kind": "url",
+            "name": "De pictura",
+            "url": "https://en.wikipedia.org/wiki/De_pictura"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-4.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Della_Pittura_Alberti_perspective_vanishing_point.jpg",
+          "license": "Public domain; Leon Battista Alberti; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Речь о достоинстве человека»",
+      "type": "Книга",
+      "aliases": [
+        "Oration on the Dignity of Man"
+      ],
+      "description": "Текст задуман как вступление к философскому диспуту. Современное заглавие закрепилось в истории публикаций; это не просто лозунг неограниченной свободы.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Джованни Пико делла Мирандола",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Oration on the Dignity of Man",
+            "url": "https://en.wikipedia.org/wiki/Oration_on_the_Dignity_of_Man"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Свобода человека и его место в мироздании",
+          "source": {
+            "kind": "url",
+            "name": "Oration on the Dignity of Man",
+            "url": "https://en.wikipedia.org/wiki/Oration_on_the_Dignity_of_Man"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Платоновское богословие»",
+      "type": "Книга",
+      "aliases": [
+        "Platonic Theology (Ficino)"
+      ],
+      "description": "Сочинение связывает платоническую традицию с христианством. Его не следует смешивать с одноимённым древним трудом Прокла.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Марсилио Фичино",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Platonic Theology (Ficino)",
+            "url": "https://en.wikipedia.org/wiki/Platonic_Theology_(Ficino)"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Бессмертие души и христианский платонизм",
+          "source": {
+            "kind": "url",
+            "name": "Platonic Theology (Ficino)",
+            "url": "https://en.wikipedia.org/wiki/Platonic_Theology_(Ficino)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Хождение за три моря»",
+      "type": "Книга",
+      "aliases": [
+        "A Journey Beyond the Three Seas"
+      ],
+      "description": "Записки тверского купца о дороге через несколько стран и жизни в Индии. История текста и датировка сложнее единственного точного года. Показана иллюстрация, страница или издание; это не обязательно авторский оригинал.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Афанасий Никитин",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "A Journey Beyond the Three Seas",
+            "url": "https://en.wikipedia.org/wiki/A_Journey_Beyond_the_Three_Seas"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Путевые заметки о путешествии в Индию",
+          "source": {
+            "kind": "url",
+            "name": "A Journey Beyond the Three Seas",
+            "url": "https://en.wikipedia.org/wiki/A_Journey_Beyond_the_Three_Seas"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-7.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Af_nik_za_3_mor_fax.JPG",
+          "license": "CC BY-SA 3.0; Valerikpunk; https://creativecommons.org/licenses/by-sa/3.0",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "Купол собора Санта-Мария-дель-Фьоре",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Florence Cathedral"
+      ],
+      "description": "Купол Брунеллески построен в 1420–1436 годах над ранее начатым собором. Фотография может показывать весь комплекс; фасад XIX века не принадлежит Брунеллески.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Флоренция",
+          "source": {
+            "kind": "url",
+            "name": "Florence Cathedral",
+            "url": "https://duomo.firenze.it/en/40/dome"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Раннее Возрождение",
+          "source": {
+            "kind": "url",
+            "name": "Florence Cathedral",
+            "url": "https://duomo.firenze.it/en/40/dome"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/florence-dome.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+          "license": "CC BY 2.0; Gary Campbell-Hall; https://creativecommons.org/licenses/by/2.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Воспитательный дом во Флоренции",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Ospedale degli Innocenti"
+      ],
+      "description": "Приют с аркадной лоджией по проекту Брунеллески. Строительство и оформление продолжали другие мастера; весь ансамбль не приписывается одному мгновению.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Флоренция",
+          "source": {
+            "kind": "url",
+            "name": "Ospedale degli Innocenti",
+            "url": "https://en.wikipedia.org/wiki/Ospedale_degli_Innocenti"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Раннее Возрождение",
+          "source": {
+            "kind": "url",
+            "name": "Ospedale degli Innocenti",
+            "url": "https://en.wikipedia.org/wiki/Ospedale_degli_Innocenti"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-9.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg",
+          "license": "CC BY-SA 4.0; MenkinAlRire; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Палаццо Медичи-Риккарди",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Palazzo Medici Riccardi"
+      ],
+      "description": "Дворец Медичи с рустованным фасадом. Ядро XV века связывают с Микелоццо; позднейшие расширения Риккарди изменили нынешний вид.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Флоренция",
+          "source": {
+            "kind": "url",
+            "name": "Palazzo Medici Riccardi",
+            "url": "https://en.wikipedia.org/wiki/Palazzo_Medici_Riccardi"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Раннее Возрождение",
+          "source": {
+            "kind": "url",
+            "name": "Palazzo Medici Riccardi",
+            "url": "https://en.wikipedia.org/wiki/Palazzo_Medici_Riccardi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-10.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi-Florence.jpg",
+          "license": "CC BY-SA 3.0; Yair Haklai; https://creativecommons.org/licenses/by-sa/3.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Палаццо Дукале в Урбино",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Ducal Palace, Urbino"
+      ],
+      "description": "Дворец Федерико да Монтефельтро создавали несколько архитекторов. Не следует смешивать его с Дворцом дожей в Венеции, несмотря на похожее итальянское название.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Урбино",
+          "source": {
+            "kind": "url",
+            "name": "Ducal Palace, Urbino",
+            "url": "https://en.wikipedia.org/wiki/Ducal_Palace,_Urbino"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Ренессанс",
+          "source": {
+            "kind": "url",
+            "name": "Ducal Palace, Urbino",
+            "url": "https://en.wikipedia.org/wiki/Ducal_Palace,_Urbino"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-11.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_(Urbino).jpg",
+          "license": "CC BY-SA 4.0; NikonZ7II; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Успенский собор Московского Кремля",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Dormition Cathedral, Moscow"
+      ],
+      "description": "Нынешний собор построен Фиораванти в 1475–1479 годах на месте более ранних зданий. Итальянский мастер учитывал традиции русской церковной архитектуры.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Москва",
+          "source": {
+            "kind": "url",
+            "name": "Dormition Cathedral, Moscow",
+            "url": "https://en.wikipedia.org/wiki/Dormition_Cathedral,_Moscow"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Русская архитектура с ренессансным влиянием",
+          "source": {
+            "kind": "url",
+            "name": "Dormition Cathedral, Moscow",
+            "url": "https://en.wikipedia.org/wiki/Dormition_Cathedral,_Moscow"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-12.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dormition_Cathedral,_Moscow.jpg",
+          "license": "CC BY-SA 2.0; Daniel Kruczynski; https://creativecommons.org/licenses/by-sa/2.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Ратуша Лёвена",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Leuven Town Hall"
+      ],
+      "description": "Богато украшенное здание строилось в XV веке. Большая часть наружных статуй появилась позже, поэтому фотография не воспроизводит первоначальное убранство.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Лёвен",
+          "source": {
+            "kind": "url",
+            "name": "Leuven Town Hall",
+            "url": "https://en.wikipedia.org/wiki/Leuven_Town_Hall"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Брабантская готика",
+          "source": {
+            "kind": "url",
+            "name": "Leuven Town Hall",
+            "url": "https://en.wikipedia.org/wiki/Leuven_Town_Hall"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-13.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:42150_-_Belgi%C3%AB_-_Leuven_-_Stadhuis_-_00.jpg",
+          "license": "CC BY-SA 4.0; EmDee; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Гентский алтарь",
+      "type": "Картина",
+      "aliases": [
+        "Ghent Altarpiece"
+      ],
+      "description": "Многочастный алтарь собора Святого Бавона, открытый в 1432 году. Надпись связывает начало работы с Хубертом, завершение — с Яном. Распределение их вклада исследуется.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Ян ван Эйк",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ghent Altarpiece",
+            "url": "https://www.sintbaafskathedraal.be/en/history/the-ghent-altarpiece/"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Хуберт ван Эйк",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ghent Altarpiece",
+            "url": "https://www.sintbaafskathedraal.be/en/history/the-ghent-altarpiece/"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-14.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_Google_Art_Project.jpg",
+          "license": "Public domain; Jan van Eyck / Presumably Hubert van Eyck; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Портрет четы Арнольфини»",
+      "type": "Картина",
+      "aliases": [
+        "Arnolfini Portrait"
+      ],
+      "description": "Двойной портрет в богатом интерьере с выпуклым зеркалом. Имена изображённых и смысл сцены спорны; они не становятся вопросом с единственным бесспорным ответом.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Ян ван Эйк",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Arnolfini Portrait",
+            "url": "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-15.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg",
+          "license": "Public domain; Jan van Eyck; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Троица» в Санта-Мария-Новелла",
+      "type": "Картина",
+      "aliases": [
+        "Holy Trinity (Masaccio)"
+      ],
+      "description": "Фреска флорентийской церкви с иллюзорной архитектурной нишей. Известна применением линейной перспективы; место уточняет конкретную «Троицу».",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Мазаччо",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Holy Trinity (Masaccio)",
+            "url": "https://en.wikipedia.org/wiki/Holy_Trinity_(Masaccio)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-16.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masaccio,_trinit%C3%A0.jpg",
+          "license": "Public domain; Masaccio; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Благовещение» в Сан-Марко",
+      "type": "Картина",
+      "aliases": [
+        "Annunciation (Fra Angelico, San Marco)"
+      ],
+      "description": "Фреска у лестницы монастыря Сан-Марко во Флоренции. Отличается от других «Благовещений» этого мастера; место включено в название для однозначности.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Фра Анджелико",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Annunciation (Fra Angelico, San Marco)",
+            "url": "https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_San_Marco)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-17.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg",
+          "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Весна»",
+      "type": "Картина",
+      "aliases": [
+        "Primavera (Botticelli)"
+      ],
+      "description": "Мифологическая композиция с Венерой и грациями. Точная программа и датировка обсуждаются; проверяется автор, а не единственная спорная расшифровка.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Сандро Боттичелли",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Primavera (Botticelli)",
+            "url": "https://www.uffizi.it/en/artworks/botticelli-spring"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-18.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+          "license": "Public domain; Sandro Botticelli; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Рождение Венеры»",
+      "type": "Картина",
+      "aliases": [
+        "The Birth of Venus"
+      ],
+      "description": "Картина с Венерой на раковине у берега создана в последней части XV века. Приблизительная датировка не превращена в точный год.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Сандро Боттичелли",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Birth of Venus",
+            "url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-19.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+          "license": "Public domain; Sandro Botticelli; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Тайная вечеря» в Милане",
+      "type": "Картина",
+      "aliases": [
+        "The Last Supper (Leonardo)"
+      ],
+      "description": "Композиция в трапезной Санта-Мария-делле-Грацие создана в 1490-х экспериментальной техникой. Это не обычная фреска по сырой штукатурке; разрушение началось рано.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Леонардо да Винчи",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Last Supper (Leonardo)",
+            "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-20.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+          "license": "Public domain; Leonardo da Vinci; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Автопортрет в перчатках»",
+      "type": "Картина",
+      "aliases": [
+        "Self-Portrait (Dürer, Madrid)"
+      ],
+      "description": "Автопортрет 1498 года с видом на пейзаж через окно. Не следует смешивать его с фронтальным автопортретом 1500 года.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Альбрехт Дюрер",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Self-Portrait (Dürer, Madrid)",
+            "url": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Madrid)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-21.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selbstportr%C3%A4t,_by_Albrecht_D%C3%BCrer,_from_Prado_in_Google_Earth.jpg",
+          "license": "Public domain; Albrecht Dürer; ",
+          "primary": true,
+          "recognition": true
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "Бронзовый «Давид»",
+      "type": "Скульптура",
+      "aliases": [
+        "David (Donatello)"
+      ],
+      "description": "Статуя юного Давида после победы над Голиафом. Точная датировка обсуждается; это не мраморный «Давид» Микеланджело. Учебная цель связывает изображение с автором.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Автор скульптуры",
+          "value": {
+            "name": "Донателло",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "David (Donatello)",
+            "url": "https://en.wikipedia.org/wiki/David_(Donatello)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-22.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donatello_-_David_-_Floren%C3%A7a.jpg",
+          "license": "CC BY-SA 2.0; original file by Patrick A. Rodgers; https://creativecommons.org/licenses/by-sa/2.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Ватиканская «Пьета»",
+      "type": "Скульптура",
+      "aliases": [
+        "Pietà (Michelangelo)"
+      ],
+      "description": "Мраморная композиция Марии с телом Христа создана в конце XV века. Ныне находится в соборе Святого Петра, нынешнее здание которого в основном относится к следующему столетию.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Автор скульптуры",
+          "value": {
+            "name": "Микеланджело Буонарроти",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Pietà (Michelangelo)",
+            "url": "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/asset-23.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieta_de_Michelangelo_-_Vaticano.jpg",
+          "license": "CC BY 2.5; original file by Stanislav Traykov; https://creativecommons.org/licenses/by/2.5",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Инкунабулы",
+      "type": "Понятие",
+      "aliases": [
+        "Incunable"
+      ],
+      "description": "Термин обозначает ранние европейские печатные книги до 1500 года включительно. Не всякая старинная рукопись является инкунабулой.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Европейские печатные книги, выпущенные до 1501 года",
+          "source": {
+            "kind": "url",
+            "name": "Incunable",
+            "url": "https://en.wikipedia.org/wiki/Incunable"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Линейная перспектива",
+      "type": "Понятие",
+      "aliases": [
+        "Perspective (graphical)"
+      ],
+      "description": "Геометрический метод согласованно передаёт глубину на плоскости. Систематически разрабатывался в раннем Возрождении; не любое ощущение глубины создано этим методом.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Способ изображения пространства со сходящимися в глубину линиями",
+          "source": {
+            "kind": "url",
+            "name": "Perspective (graphical)",
+            "url": "https://en.wikipedia.org/wiki/Perspective_(graphical)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Каравелла",
+      "type": "Понятие",
+      "aliases": [
+        "Caravel"
+      ],
+      "description": "Сравнительно небольшое судно с разными вариантами вооружения. Экспедиции использовали и другие суда; не любой корабль Колумба или да Гамы был каравеллой.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Манёвренное парусное судно португальских морских экспедиций",
+          "source": {
+            "kind": "url",
+            "name": "Caravel",
+            "url": "https://en.wikipedia.org/wiki/Caravel"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Гуситы",
+      "type": "Понятие",
+      "aliases": [
+        "Hussites"
+      ],
+      "description": "Движение включало умеренные и радикальные течения. Их политические и религиозные программы различались; это не единая одинаковая доктрина всех участников.",
+      "tags": [
+        "XV век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Сторонники чешского реформаторского движения, связанного с Яном Гусом",
+          "source": {
+            "kind": "url",
+            "name": "Hussites",
+            "url": "https://en.wikipedia.org/wiki/Hussites"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "deck": {
+    "name": "XV век — Европа",
+    "description": "От Азенкура и Орлеана до Гранады, Гутенберга и Возрождения.",
+    "members": [
+      {
+        "name": "Столетняя война",
+        "type": "Событие"
+      },
+      {
+        "name": "Великий западный раскол",
+        "type": "Событие"
+      },
+      {
+        "name": "Ягайло",
+        "type": "Человек"
+      },
+      {
+        "name": "Витовт",
+        "type": "Человек"
+      },
+      {
+        "name": "Жуан I",
+        "type": "Человек"
+      },
+      {
+        "name": "Битва при Анкаре",
+        "type": "Событие"
+      },
+      {
+        "name": "Грюнвальдская битва",
+        "type": "Событие"
+      },
+      {
+        "name": "Констанцский собор",
+        "type": "Событие"
+      },
+      {
+        "name": "Казнь Яна Гуса",
+        "type": "Событие"
+      },
+      {
+        "name": "Гуситские войны",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Липанах",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Азенкуре",
+        "type": "Событие"
+      },
+      {
+        "name": "Договор в Труа",
+        "type": "Событие"
+      },
+      {
+        "name": "Осада Орлеана",
+        "type": "Событие"
+      },
+      {
+        "name": "Коронация Карла VII в Реймсе",
+        "type": "Событие"
+      },
+      {
+        "name": "Казнь Жанны д’Арк",
+        "type": "Событие"
+      },
+      {
+        "name": "Аррасский договор",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Кастийоне",
+        "type": "Событие"
+      },
+      {
+        "name": "Войны Алой и Белой розы",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Таутоне",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Босворте",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Сток-Филде",
+        "type": "Событие"
+      },
+      {
+        "name": "Возвращение Козимо Медичи",
+        "type": "Событие"
+      },
+      {
+        "name": "Лодийский мир",
+        "type": "Событие"
+      },
+      {
+        "name": "Заговор Пацци",
+        "type": "Событие"
+      },
+      {
+        "name": "Начало похода Карла VIII в Италию",
+        "type": "Событие"
+      },
+      {
+        "name": "Казнь Савонаролы",
+        "type": "Событие"
+      },
+      {
+        "name": "Ферраро-Флорентийский собор",
+        "type": "Событие"
+      },
+      {
+        "name": "Флорентийская уния",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Варне",
+        "type": "Событие"
+      },
+      {
+        "name": "Падение Константинополя",
+        "type": "Событие"
+      },
+      {
+        "name": "Осада Белграда",
+        "type": "Событие"
+      },
+      {
+        "name": "Начало восстания Скандербега",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Сеуты",
+        "type": "Событие"
+      },
+      {
+        "name": "Брак Изабеллы и Фердинанда",
+        "type": "Событие"
+      },
+      {
+        "name": "Гранадская война",
+        "type": "Событие"
+      },
+      {
+        "name": "Сдача Гранады",
+        "type": "Событие"
+      },
+      {
+        "name": "Первое плавание Колумба",
+        "type": "Событие"
+      },
+      {
+        "name": "Тордесильясский договор",
+        "type": "Событие"
+      },
+      {
+        "name": "Диаш у южной оконечности Африки",
+        "type": "Событие"
+      },
+      {
+        "name": "Первое плавание Васко да Гамы",
+        "type": "Событие"
+      },
+      {
+        "name": "Васко да Гама в Каликуте",
+        "type": "Событие"
+      },
+      {
+        "name": "Присоединение Новгорода к Москве",
+        "type": "Событие"
+      },
+      {
+        "name": "Стояние на Угре",
+        "type": "Событие"
+      },
+      {
+        "name": "Судебник Ивана III",
+        "type": "Событие"
+      },
+      {
+        "name": "Тринадцатилетняя война",
+        "type": "Событие"
+      },
+      {
+        "name": "Второй Торуньский мир",
+        "type": "Событие"
+      },
+      {
+        "name": "Бургундские войны",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Нанси",
+        "type": "Событие"
+      },
+      {
+        "name": "Основание Лёвенского университета",
+        "type": "Событие"
+      },
+      {
+        "name": "Издание Библии Гутенберга",
+        "type": "Событие"
+      },
+      {
+        "name": "Карл VII",
+        "type": "Человек"
+      },
+      {
+        "name": "Людовик XI",
+        "type": "Человек"
+      },
+      {
+        "name": "Карл VIII",
+        "type": "Человек"
+      },
+      {
+        "name": "Генрих IV Английский",
+        "type": "Человек"
+      },
+      {
+        "name": "Генрих V",
+        "type": "Человек"
+      },
+      {
+        "name": "Ричард III",
+        "type": "Человек"
+      },
+      {
+        "name": "Генрих VII",
+        "type": "Человек"
+      },
+      {
+        "name": "Изабелла I Кастильская",
+        "type": "Человек"
+      },
+      {
+        "name": "Фердинанд II Арагонский",
+        "type": "Человек"
+      },
+      {
+        "name": "Жуан II",
+        "type": "Человек"
+      },
+      {
+        "name": "Казимир IV Ягеллон",
+        "type": "Человек"
+      },
+      {
+        "name": "Матьяш Корвин",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих III Габсбург",
+        "type": "Человек"
+      },
+      {
+        "name": "Максимилиан I",
+        "type": "Человек"
+      },
+      {
+        "name": "Иван III",
+        "type": "Человек"
+      },
+      {
+        "name": "Мехмед II",
+        "type": "Человек"
+      },
+      {
+        "name": "Генрих VI",
+        "type": "Человек"
+      },
+      {
+        "name": "Эдуард IV",
+        "type": "Человек"
+      },
+      {
+        "name": "Жанна д’Арк",
+        "type": "Человек"
+      },
+      {
+        "name": "Ян Гус",
+        "type": "Человек"
+      },
+      {
+        "name": "Ян Жижка",
+        "type": "Человек"
+      },
+      {
+        "name": "Янош Хуньяди",
+        "type": "Человек"
+      },
+      {
+        "name": "Скандербег",
+        "type": "Человек"
+      },
+      {
+        "name": "Карл Смелый",
+        "type": "Человек"
+      },
+      {
+        "name": "Козимо Медичи",
+        "type": "Человек"
+      },
+      {
+        "name": "Лоренцо Медичи",
+        "type": "Человек"
+      },
+      {
+        "name": "Джироламо Савонарола",
+        "type": "Человек"
+      },
+      {
+        "name": "Иоганн Гутенберг",
+        "type": "Человек"
+      },
+      {
+        "name": "Христофор Колумб",
+        "type": "Человек"
+      },
+      {
+        "name": "Васко да Гама",
+        "type": "Человек"
+      },
+      {
+        "name": "Бартоломеу Диаш",
+        "type": "Человек"
+      },
+      {
+        "name": "Филиппо Брунеллески",
+        "type": "Человек"
+      },
+      {
+        "name": "Леон Баттиста Альберти",
+        "type": "Человек"
+      },
+      {
+        "name": "Ян ван Эйк",
+        "type": "Человек"
+      },
+      {
+        "name": "Мазаччо",
+        "type": "Человек"
+      },
+      {
+        "name": "Фра Анджелико",
+        "type": "Человек"
+      },
+      {
+        "name": "Сандро Боттичелли",
+        "type": "Человек"
+      },
+      {
+        "name": "Леонардо да Винчи",
+        "type": "Человек"
+      },
+      {
+        "name": "Альбрехт Дюрер",
+        "type": "Человек"
+      },
+      {
+        "name": "Донателло",
+        "type": "Человек"
+      },
+      {
+        "name": "Микеланджело Буонарроти",
+        "type": "Человек"
+      },
+      {
+        "name": "Кристина Пизанская",
+        "type": "Человек"
+      },
+      {
+        "name": "Томас Мэлори",
+        "type": "Человек"
+      },
+      {
+        "name": "Себастьян Брант",
+        "type": "Человек"
+      },
+      {
+        "name": "Джованни Пико делла Мирандола",
+        "type": "Человек"
+      },
+      {
+        "name": "Марсилио Фичино",
+        "type": "Человек"
+      },
+      {
+        "name": "Афанасий Никитин",
+        "type": "Человек"
+      },
+      {
+        "name": "«Град женский»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Смерть Артура»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Корабль дураков»",
+        "type": "Книга"
+      },
+      {
+        "name": "«О живописи»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Речь о достоинстве человека»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Платоновское богословие»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Хождение за три моря»",
+        "type": "Книга"
+      },
+      {
+        "name": "Купол собора Санта-Мария-дель-Фьоре",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Воспитательный дом во Флоренции",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Палаццо Медичи-Риккарди",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Палаццо Дукале в Урбино",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Успенский собор Московского Кремля",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Ратуша Лёвена",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Гентский алтарь",
+        "type": "Картина"
+      },
+      {
+        "name": "«Портрет четы Арнольфини»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Троица» в Санта-Мария-Новелла",
+        "type": "Картина"
+      },
+      {
+        "name": "«Благовещение» в Сан-Марко",
+        "type": "Картина"
+      },
+      {
+        "name": "«Весна»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Рождение Венеры»",
+        "type": "Картина"
+      },
+      {
+        "name": "«Тайная вечеря» в Милане",
+        "type": "Картина"
+      },
+      {
+        "name": "«Автопортрет в перчатках»",
+        "type": "Картина"
+      },
+      {
+        "name": "Бронзовый «Давид»",
+        "type": "Скульптура"
+      },
+      {
+        "name": "Ватиканская «Пьета»",
+        "type": "Скульптура"
+      },
+      {
+        "name": "Инкунабулы",
+        "type": "Понятие"
+      },
+      {
+        "name": "Линейная перспектива",
+        "type": "Понятие"
+      },
+      {
+        "name": "Каравелла",
+        "type": "Понятие"
+      },
+      {
+        "name": "Гуситы",
+        "type": "Понятие"
+      }
+    ],
+    "learning": {
+      "properties": [
+        "Год события",
+        "Период события",
+        "Государство правления",
+        "Период правления",
+        "Императорская власть",
+        "Династия",
+        "Историческая роль",
+        "Историческое значение",
+        "Авторы произведения",
+        "Тема произведения",
+        "Город памятника",
+        "Архитектурная традиция",
+        "Краткое определение",
+        "Правление в Венгрии",
+        "Правление в Польше",
+        "Великое княжение Литовское",
+        "Московское княжение",
+        "Правление в Кастилии",
+        "Правление в Германии",
+        "Правление в Арагоне",
+        "Основное правление в Португалии",
+        "Второе правление султана",
+        "Автор скульптуры"
+      ],
+      "imageRecognition": true
+    },
+    "cover": {
+      "file": "media/florence-dome.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+      "license": "CC BY 2.0; Gary Campbell-Hall; https://creativecommons.org/licenses/by/2.0"
+    }
+  }
+}
