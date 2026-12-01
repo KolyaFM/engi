@@ -1,0 +1,762 @@
+[
+  {
+    "entity": "«Кандид»",
+    "file": "media/asset-1.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candide1759.jpg",
+    "license": "Public domain; Voltaire; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Candide1759.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Candide1759.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Voltaire",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "This was a frontispiece of Voltaire 's Candide, or Optimism . It reads, \"Candide, or Optimism. Translated from the German of Dr. Ralph.\"",
+    "dimensions": [
+      661,
+      1200
+    ],
+    "sha256": "49e8ab2297dc3dfea264db923179fc88a4e0c12302db0d17542f0c48df9eac51"
+  },
+  {
+    "entity": "«О духе законов»",
+    "file": "media/asset-2.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montesquieu,_De_l%27Esprit_des_loix_(1st_ed,_1748,_vol_1,_title_page).jpg",
+    "license": "Public domain; Smuconlaw .; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Montesquieu,_De_l'Esprit_des_loix_(1st_ed,_1748,_vol_1,_title_page).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Smuconlaw .",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The title page of volume 1 of Charles-Louis de Secondat, Baron de La Brède et de Montesquieu (1748) De l'Esprit des loix ou du rapport que les Loix doivent avoir avec la Constitution de chaque Gouvernement, les Moeurs, le Climat, la Religion, le Commerce, &c : à quoi l'Auteur a ajouté Des recherches nouvelles sur les Loix Romaines touchant les Successions, sur les Loix Françoises, & sur les Loix Féodales [The Spirit of the Laws, or the rapport that the Laws should have with the Constitution of each Government, the Customs, the Climate, the Religion, the Commerce, &c: to which the Author has added new research on the Roman Laws concerning Succession, on French Laws, and on the Feudal Laws] , Geneva : Barrillot & Fils OCLC : 150438488 .",
+    "dimensions": [
+      895,
+      1200
+    ],
+    "sha256": "3bfe15eb58b3664687ebe57f65cb277b6da13615734d1840dbe52fd633f4abde"
+  },
+  {
+    "entity": "«Об общественном договоре»",
+    "file": "media/asset-3.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Social_contract_rousseau_page.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      318,
+      510
+    ],
+    "sha256": "853f85f140886b07390a6e9c60519296da96ec7a2871ea0962975c9f736f3502"
+  },
+  {
+    "entity": "«Богатство народов»",
+    "file": "media/asset-4.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wealth_of_Nations.jpg",
+    "license": "Public domain; Gerhard Streminger; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Wealth_of_Nations.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Wealth_of_Nations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Gerhard Streminger",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "First page from Wealth of Nations, 1776 London edition",
+    "dimensions": [
+      376,
+      450
+    ],
+    "sha256": "be0695be46b8650ea3a7cee0f3b82867d535eec48fc2f199dafa5f88d6849e6d"
+  },
+  {
+    "entity": "«Критика чистого разума»",
+    "file": "media/asset-5.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kritik_der_reinen_vernunft_erstausgabe.jpg",
+    "license": "CC BY-SA 3.0; Fofo durch H.-P.Haack, Leipzig . H.-P.Haack at de.wikipedia; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Kritik der reinen vernunft erstausgabe.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kritik_der_reinen_vernunft_erstausgabe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Fofo durch H.-P.Haack, Leipzig . H.-P.Haack at de.wikipedia",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Titelblatt des Erstdruckes",
+    "dimensions": [
+      1048,
+      887
+    ],
+    "sha256": "eec3b65b3b92bae64e5debec800b2074dbd63ba8db37dc18f591c6ac5eaf4f7f"
+  },
+  {
+    "entity": "«Робинзон Крузо»",
+    "file": "media/asset-6.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robinson_Crusoe_1719_1st_edition.jpg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Robinson_Crusoe_1719_1st_edition.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Robinson_Crusoe_1719_1st_edition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Frontispiece of 1st edition of Robinson Cruose by Daniel Defoe from 1719. The artist who created the image is unknown but the engravers are \"Clark & Pine\", eg. John Clark and John Pine",
+    "dimensions": [
+      618,
+      534
+    ],
+    "sha256": "977a9d2dbaf80a76d61a1e0ee54047678a6c18db96b44f4af28d90d4090f4c74"
+  },
+  {
+    "entity": "«Путешествия Гулливера»",
+    "file": "media/asset-7.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gullivers_travels.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Gullivers_travels.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gullivers_travels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      923
+    ],
+    "sha256": "718c58c6b6080c5fc75eb9d63a240d7af76d6967d9c74da24b538923fedc7e09"
+  },
+  {
+    "entity": "«Страдания юного Вертера»",
+    "file": "media/asset-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goethe_1774.JPG",
+    "license": "CC BY-SA 3.0; Foto H.-P.Haack.; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Goethe_1774.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Goethe_1774.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Foto H.-P.Haack.",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Goethe, Johann Wolfgang: Die Leiden des jungen Werthers. Erstausgabe 1774",
+    "dimensions": [
+      1200,
+      950
+    ],
+    "sha256": "9b07dec66c13e184dd874c31f63c12df6109aa522c79158e302c7933c610b251"
+  },
+  {
+    "entity": "«Разбойники»",
+    "file": "media/asset-9.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schiller_Die_R%C3%A4uber_1781.jpg",
+    "license": "CC BY 3.0; © Foto H.-P.Haack ( H.-P.Haack ); https://creativecommons.org/licenses/by/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Schiller_Die_Räuber_1781.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Schiller_Die_R%C3%A4uber_1781.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "© Foto H.-P.Haack ( H.-P.Haack )",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Schiller, Friedrich : Die Räuber . Ein Schauspiel. Frankfurt und Leipzig [vermutlich Stuttgart, Metzler] 1781, Titel + 1 Blatt Personenzettel + 12 n. pag. Seiten Vorrede + 222 Seiten, Titel- und Schlussvignette, W./G.² 3 Erstausgabe (Erstdruck); Buchdeckel 17 x 10 cm; auf dem Vorsatz rechts oben handschriftlicher Besitzervermerk des Goetheforschers \"Gustav von Löper, Unruhstadt, 15. Mai 1855\" in kleiner Gelehrtenschrift; Identifikation des Druckes: Die Seiten 69, 163 und 204 sind falsch paginiert, zwei Druckfehler auf Seite 65 (\"lansch\" statt lausch, \"grossrr\" statt grosser). Ohne Nennung von Autor und Verleger. Gedruckt in einer Auflage von 800 Exemplaren auf Kosten des jungen Schillers, der ein Darlehen von 150 Gulden dafür aufnehmen musste. Wegen des schleppenden Verkaufs als Lesedrama wurde der größere Teil makuliert. Erst die Mannheimer Uraufführung Januar 1782 machte das Stück auf einen Schlag populär. Einer der seltensten Erstdrucke der deutschen Literatur. Provenienz: Sammlung Adam, Auktion Dr. Tenner Heidelberg 03.11.1981, Katalog-Nr. 430 mit Abbildung auf Tafel XVII.",
+    "dimensions": [
+      1200,
+      942
+    ],
+    "sha256": "1dee593ed81be61edd979985a45477bc79eff3ac4ed423802f07f3762e0baaa0"
+  },
+  {
+    "entity": "«Женитьба Фигаро» — пьеса",
+    "file": "media/asset-10.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Figaro-1785-title-page.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Figaro-1785-title-page.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Figaro-1785-title-page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page of first edition of La Folle journée ou Le Mariage de Figaro . Image cleaned up by uploader, removing library stamps and specks. Date of publication : 1785 Source: Bibliothèque nationale de France",
+    "dimensions": [
+      319,
+      580
+    ],
+    "sha256": "4e50a1bb1663ccd8a6ec90daff9a6fc396d803ee7933ebb69678b90d5e03c718"
+  },
+  {
+    "entity": "«Лирические баллады»",
+    "file": "media/asset-11.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyrical_Ballads.jpg",
+    "license": "Public domain; William Wordsworth (1770-1850) and Samuel Taylor Coleridge (1772-1834).; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Lyrical_Ballads.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lyrical_Ballads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "William Wordsworth (1770-1850) and Samuel Taylor Coleridge (1772-1834).",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page from: Wordsworth, William and Samuel Taylor Coleridge. Lyrical Ballads, with a few other poems . London: Printed for J. & A. Arch, 1798.",
+    "dimensions": [
+      397,
+      655
+    ],
+    "sha256": "85a3992f1678bb83a4a20cdbccb5c30bd7a81867f750e53286018be6a86395f2"
+  },
+  {
+    "entity": "Французская «Энциклопедия»",
+    "file": "media/asset-12.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+    "license": "Public domain; Long List of Contributors to the Encyclopédie; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Encyclopedie_de_D'Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Long List of Contributors to the Encyclopédie",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Cover of the \"Encyclopédie, ou dictionnaire raisonné des sciences, des arts et des métiers\" (Encyclopaedia or a Systematic Dictionary of the Sciences, Arts and Crafts) Edited by Denis Diderot and Jean le Rond D'Alembert (retouched version: annoying minor dark spots removed; two greater luminous spots (top + bottom right) removed; little perspective transformation of the whole page; little retouching of surrounding borders; extra perspective transformation for the whole block below \"Tome Premier\")",
+    "dimensions": [
+      734,
+      1200
+    ],
+    "sha256": "835f6e756c1b6cb9d87668d7a1b866ac6a042f92d432c184c675ed6288782e6f"
+  },
+  {
+    "entity": "Бранденбургские концерты",
+    "file": "media/asset-13.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Title_page_of_Brandenburg_Concertos.png",
+    "license": "CC0; J.S. Bach or his writer; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Title_page_of_Brandenburg_Concertos.png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Title_page_of_Brandenburg_Concertos.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "J.S. Bach or his writer",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Title page of Brandenburg Concertos written in French, composed by Johann Sebastian Bach, was dedicated to the Margraviate of Brandenburg on March 24, 1721.",
+    "dimensions": [
+      1200,
+      724
+    ],
+    "sha256": "7909ef5ecf84ada4c617d6c1fabcb9505bbbf8be3b17350177eae713abd25a7e"
+  },
+  {
+    "entity": "«Мессия» — оратория",
+    "file": "media/asset-14.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messiah-titlepage.jpg",
+    "license": "Public domain; George Frideric Handel; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Messiah-titlepage.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Messiah-titlepage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "George Frideric Handel",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "George Frideric Handel 's autograph manuscript of the title page of Messiah , 1741: Fascimiles of this were already reproduced with permission and sold before 1903. [ 1 ]",
+    "dimensions": [
+      361,
+      295
+    ],
+    "sha256": "3612ab30f96cdd0bc21adb5f5df178fe41ad764ca0a462d96c9f2001478a6e14"
+  },
+  {
+    "entity": "Зимний дворец",
+    "file": "media/asset-17.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace_(crop).jpg",
+    "license": "CC BY-SA 4.0; Godot13; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "RUS-2016-Aerial-SPB-Winter_Palace_(crop).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/RUS-2016-Aerial-SPB-Winter_Palace_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Godot13",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "An aerial view of the Winter Palace , Saint Petersburg , Russia . Altitude ~1,000 - 1,200 feet.",
+    "dimensions": [
+      1200,
+      713
+    ],
+    "sha256": "d342ba874f85f9f4e31f791a2dea08344a00bd68faf653c1931c21612b3a02a6"
+  },
+  {
+    "entity": "Шёнбрунн",
+    "file": "media/asset-18.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "license": "CC BY-SA 4.0; C.Stadler/Bwag; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Wien_-_Schloss_Schönbrunn.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "C.Stadler/Bwag",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "South view of the Schönbrunn Palace and park.",
+    "dimensions": [
+      1200,
+      819
+    ],
+    "sha256": "00eb5582d03a7f237386540cfe13e3a2d413501321b73b2c419c44208824028c"
+  },
+  {
+    "entity": "Сан-Суси",
+    "file": "media/asset-19.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg",
+    "license": "CC BY-SA 3.0; ernstol; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Schloss_Sanssouci_2014.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Schloss_Sanssouci_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "ernstol",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Schloss Sanssouci Potsdam Oktober 2014",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "15a0ab0e97f3aaaa750c4e1df6a63e1b7cd9661c35648240f09600470a006b98"
+  },
+  {
+    "entity": "Пантеон в Париже",
+    "file": "media/asset-20.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG",
+    "license": "CC BY-SA 3.0; Moonik; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Pantheon_of_Paris_007.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Pantheon_of_Paris_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Moonik",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Pantheon of Paris located in the 5th arrondissement of Paris , France .",
+    "dimensions": [
+      1200,
+      901
+    ],
+    "sha256": "7318bcc5dc2018b088462a6e0eba04bf243697208b7439c7ae4e77d4f0a6fc53"
+  },
+  {
+    "entity": "Бранденбургские ворота",
+    "file": "media/asset-21.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+    "license": "CC BY-SA 3.0; Thomas Wolf , www.foto-tw.de; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Brandenburger_Tor_abends.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Brandenburger_Tor_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Thomas Wolf , www.foto-tw.de",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "The Brandenburg Gate in Berlin , Germany",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "f91b626b1a20f08fee2feb3fecb9feba6f9f2d354a93654e67dda32261c81155"
+  },
+  {
+    "entity": "Чизик-хаус",
+    "file": "media/asset-22.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiswick_House_from_SE_(cropped).jpg",
+    "license": "CC BY-SA 4.0; Michael Coppins; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Chiswick_House_from_SE_(cropped).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Chiswick_House_from_SE_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Michael Coppins",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Chiswick House .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important} Wikidata has entry Chiswick House (Q1074877) with data related to this item.",
+    "dimensions": [
+      1200,
+      720
+    ],
+    "sha256": "67e5d90fdc4fd967cac4a30747f82d643c6f6dfd6b4fa518578235efe2bcb04d"
+  },
+  {
+    "entity": "«Паломничество на остров Киферу» — луврская версия",
+    "file": "media/asset-23.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
+    "license": "Public domain; Jean-Antoine Watteau; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "L'Embarquement_pour_Cythère,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jean-Antoine Watteau",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      787
+    ],
+    "sha256": "513031e6bdabcef6426c4c7a2b7d0bba9482a4f3137bdc06fad59351f2ee0fee"
+  },
+  {
+    "entity": "«Качели» — собрание Уоллеса",
+    "file": "media/asset-24.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg",
+    "license": "Public domain; Jean-Honoré Fragonard; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "The_Swing_(P430).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/The_Swing_%28P430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jean-Honoré Fragonard",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "A rococo painting of a woman on a swing",
+    "dimensions": [
+      929,
+      1200
+    ],
+    "sha256": "b789265e8906ee66b96ea0d484d0c9907424de8e0501b8dcc91223dd9d6012e0"
+  },
+  {
+    "entity": "«Клятва Горациев»",
+    "file": "media/asset-25.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg",
+    "license": "Public domain; Jacques-Louis David; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Musée_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jacques-Louis David",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      931
+    ],
+    "sha256": "1281756564804578767641bf2572cb441ad1a4746a1b882309cecf42966a6d2d"
+  },
+  {
+    "entity": "«Смерть Марата»",
+    "file": "media/asset-26.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+    "license": "Public domain; Jacques-Louis David; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Death_of_Marat_by_David.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Death_of_Marat_by_David.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jacques-Louis David",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      933,
+      1200
+    ],
+    "sha256": "ec091a20542e6acaa385ee95dece94b44498b21354dca0b5134811cee145adaf"
+  },
+  {
+    "entity": "«Брак по моде»: брачный контракт",
+    "file": "media/asset-27.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marriage_A-la-Mode_1,_The_Marriage_Settlement_-_William_Hogarth.jpg",
+    "license": "Public domain; William Hogarth; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Marriage_A-la-Mode_1,_The_Marriage_Settlement_-_William_Hogarth.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marriage_A-la-Mode_1%2C_The_Marriage_Settlement_-_William_Hogarth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "William Hogarth",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Marriage A-la-Mode: 1, The Marriage Settlement . William Hogarth. Oil on canvas. 69.9 x 90.8 cm",
+    "dimensions": [
+      1200,
+      912
+    ],
+    "sha256": "25655579d36e21de4b3e571827d43c750fa8d168c1a1ed53413afaefaddbe2b6"
+  },
+  {
+    "entity": "«Регата на Большом канале»",
+    "file": "media/asset-28.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_Regatta_on_the_Canale_Grande_-_WGA03904.jpg",
+    "license": "Public domain; Giovanni Antonio Canal; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Giovanni_Antonio_Canal,_il_Canaletto_-_Regatta_on_the_Canale_Grande_-_WGA03904.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Giovanni_Antonio_Canal%2C_il_Canaletto_-_Regatta_on_the_Canale_Grande_-_WGA03904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Giovanni Antonio Canal",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Art series: Two Venetian Ceremonial Scenes ; Regatta held during carnival season on 2 February, the Feast of the Purification of the Virgin, as suggested by the numerous spectators wearing the carnival ‘bauta’ of a white mask and black cape",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "66c619eee55eee4af066a53169ba0177bf5a80e69e6604534aa59d79b5680243"
+  },
+  {
+    "entity": "«Мальчик в голубом»",
+    "file": "media/asset-29.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Boy.jpg",
+    "license": "Public domain; Thomas Gainsborough; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "The_Blue_Boy.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/The_Blue_Boy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Thomas Gainsborough",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      812,
+      1200
+    ],
+    "sha256": "43a3791f5b0d600cb95e7858dd56e3691eee430797aa0d8ac2e89b9725b98ff8"
+  },
+  {
+    "entity": "«Автопортрет в соломенной шляпе»",
+    "file": "media/asset-30.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun.jpg",
+    "license": "Public domain; Élisabeth Louise Vigée Le Brun; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vigée-Lebrun.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Élisabeth Louise Vigée Le Brun",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Self-portrait in a Straw Hat",
+    "dimensions": [
+      864,
+      1200
+    ],
+    "sha256": "108e495cee0273a9a128c19d6774a7d6520880d90215c492a2261bfa8a667cd1"
+  },
+  {
+    "entity": "«Зонтик»",
+    "file": "media/asset-31.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Quitasol_(Goya).jpg",
+    "license": "Public domain; Francisco Goya; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "El_Quitasol_(Goya).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/El_Quitasol_%28Goya%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Francisco Goya",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      832
+    ],
+    "sha256": "8b35fdac9756f83430968d25ce116a559b39b8fd7106854ecc90e3ca29447af8"
+  },
+  {
+    "entity": "Медный всадник",
+    "file": "media/asset-32.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bronze_Horseman_(St._Petersburg,_Russia).jpg",
+    "license": "CC BY-SA 3.0; Godot13; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "The_Bronze_Horseman_(St._Petersburg,_Russia).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/The_Bronze_Horseman_%28St._Petersburg%2C_Russia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Godot13",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "The Bronze Horseman (Медный всадник) statue of Peter the Great .",
+    "dimensions": [
+      1200,
+      877
+    ],
+    "sha256": "19369ff2fce6921c513f97caf239f594fe12f5c033c85b89a9a367970c8b62d5"
+  },
+  {
+    "entity": "«Амур и Психея» — луврская версия",
+    "file": "media/asset-33.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour_-_Canova_-_Louvre_1.JPG",
+    "license": "CC BY 4.0; Jean-Pol GRANDMONT; https://creativecommons.org/licenses/by/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "0_Psyché_ranimée_par_le_baiser_de_l'Amour_-_Canova_-_Louvre_1.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/0_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour_-_Canova_-_Louvre_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jean-Pol GRANDMONT",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "description": "Psyche revived by the kiss of Love (H. 5 ft. 1 in., W. 5 ft. 6 in., D. (3 ft. 3 ¾ in.). Marble statue, Venetian work produced between 1787 and 1793 by Antonio Canova for the English colonel John Campbell, acquired in 1801 by Joachim Murat. Currently kept at the Louvre in Paris (ref: MR 1777) and photographed there on December 09, 2011.",
+    "dimensions": [
+      1200,
+      1045
+    ],
+    "sha256": "f93986214b845cb4b77c28b3c3cc7689685fc246c8298962c311162f06194d51"
+  },
+  {
+    "entity": "«Сидящий Вольтер» — эрмитажная версия",
+    "file": "media/asset-34.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Antoine_houdon-Voltaire_Seated_in_an_armchair-Hermitage.jpg",
+    "license": "CC BY-SA 3.0; Yair Haklai; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Jean Antoine houdon-Voltaire Seated in an armchair-Hermitage.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jean_Antoine_houdon-Voltaire_Seated_in_an_armchair-Hermitage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Yair Haklai",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Voltaire Seated in an armchair by Jean Antoine houdon at The Hermitage Marble height 138 cm",
+    "dimensions": [
+      900,
+      1200
+    ],
+    "sha256": "3b33f841ae9c0d50d50098ada61d762e98769b1f49cbba248a04e7e583425ed9"
+  },
+  {
+    "entity": "Екатерина II",
+    "file": "media/portrait-35.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+    "license": "Public domain; After Alexander Roslin; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Catherine_II_after_Roslin%2C_Rokotov_%281780s%2C_Kunsthistorisches_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "After Alexander Roslin",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Person depicted: Empress Catherine II of Russia, daughter of C.A. Anhalt-Zerb.",
+    "dimensions": [
+      1006,
+      1200
+    ],
+    "sha256": "4d5594ffe83ded2a9bcfd63185415a1d58797f4928885b27b9e858d5d2b8d433"
+  },
+  {
+    "entity": "Фридрих II Прусский",
+    "file": "media/portrait-36.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg",
+    "license": "Public domain; Johann Georg Ziesenis; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Friedrich_der_Große_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Johann Georg Ziesenis",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      870,
+      1200
+    ],
+    "sha256": "8711822646e66b5c7d387a87135524ab966b28d078c15408058d47bccc87fe1b"
+  },
+  {
+    "entity": "Мария Терезия",
+    "file": "media/portrait-37.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaiserin_Maria_Theresia_(HRR).jpg",
+    "license": "Public domain; Martin van Meytens; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Kaiserin_Maria_Theresia_(HRR).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kaiserin_Maria_Theresia_%28HRR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Martin van Meytens",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "\"Meytens painted this portrait on the occasion of the opening of the new building of the Academy in 1759 (Husslein-Arco/Lechner 2014) vanaf 1759\" [1]",
+    "dimensions": [
+      968,
+      1200
+    ],
+    "sha256": "0c2fba0799d398b31190a602369168031669d71bc82dbe17413efcbfcd89e623"
+  },
+  {
+    "entity": "Вольтер",
+    "file": "media/portrait-38.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg",
+    "license": "CC0; Nicolas de Largillière; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Nicolas_de_Largillière_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_musée_Carnavalet_-_5_(cropped).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_%281694-1778%29_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Nicolas de Largillière",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "\"L'existence de la version de Versailles , de plus belle qualité, a fait douter de l'authenticité du portrait du musée Carnavalet, dont l'historique est pourtant assez sûr. D'après les recherches de Samuel Taylor, il semble que le tableau de Carnavalet soit bien l'original et que le tableau de Versailles soit une réplique autographe, demandée par Voltaire à l'artiste vers 1740. La différence de qualité peut s'expliquer par la plus grande notoriété du modèle en 1740 : Largillierre aurait alors pris plus de soin à représenter le plus célèbre écrivain de toute l'Europe qu'il n'en avait pris, vers 1720, à représenter un auteur encore à ses débuts.\" [1]",
+    "dimensions": [
+      901,
+      1200
+    ],
+    "sha256": "af84c7126a525695ba7368b81e3872c2d4865d7d874318c265e3a30529e5f61d"
+  },
+  {
+    "entity": "Вольфганг Амадей Моцарт",
+    "file": "media/portrait-39.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+    "license": "Public domain; Johann Nepomuk della Croce; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Johann Nepomuk della Croce",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Family portrait: Maria Anna (\"Nannerl\") , Wolfgang , Anna Maria (medallion) and Leopold Mozart",
+    "dimensions": [
+      900,
+      1200
+    ],
+    "sha256": "2f514d2d5dece0daf5fab2b8c4ec11def8d2b222e9963749aa75c9f68521ad85"
+  },
+  {
+    "entity": "Наполеон Бонапарт",
+    "file": "media/portrait-40.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "license": "Public domain; Jacques-Louis David; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jacques-Louis David",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      719,
+      1200
+    ],
+    "sha256": "0a7321568dfdd6128f43015a4dea1e214f414db12f2cb9666948a8547906a221"
+  }
+]

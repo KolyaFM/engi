@@ -36,6 +36,9 @@ test('period starts generate independent exact-year questions without copying st
 test('mixed chronology can order overlapping reigns, wars and exact events by their starts',()=>{
  const b=periodBundle(),proposals=canonicalTargets(b).filter(i=>i.dateEdge==='start'||i.factId==='f3').map(i=>{const q=composeUnit(b,triagedMemory(i,'red','test',0),'all','choice')!;assert(q);return {recipe:q.recipe,items:q.items,goals:compileTaskContract(b,q).primaryGoals}});
  const q=buildLearningChronology(b,proposals,[],[],0)!;assert(q);assert.equal(q.recipe.format,'sort');assert.equal(q.items.length,4);assert(q.items.every(i=>i.chronologyLabel));
+ assert.equal(q.recipe.prompt,'По времени: от ранних к поздним.','Mixed starts must not ask every object about the anchor property');
+ const same=periodBundle();same.facts[1].key='reign';const ready=canonicalTargets(same).filter(i=>i.dateEdge).map(i=>{const t=composeUnit(same,triagedMemory(i,'red','test',0),'all','choice')!;return {recipe:t.recipe,items:t.items,goals:compileTaskContract(same,t).primaryGoals};});
+ const sameProperty=buildLearningChronology(same,ready,[],[],0)!;assert.equal(sameProperty.recipe.prompt,'По времени: от ранних к поздним.','Even one period property orders its starts, not whole ranges');
  const c=compileTaskContract(b,q);assert.equal(c.primaryGoals.length,4);assert(c.primaryGoals.filter(g=>g.precision==='period-start-year').length===3);
 });
 test('start goals stay opt-in, reject approximate bounds and never duplicate recipes',()=>{

@@ -81,8 +81,9 @@ try{
     const expected=task.studyContract.response.expected;
     for(let slot=0;slot<expected.length;slot++){
      const id=expected[slot];let current=(await page.locator('.sort-row').evaluateAll(rows=>rows.map(r=>r.dataset.item))).indexOf(id);
-     while(current>slot){await page.locator(`[data-item="${id}"]`).focus();await page.keyboard.press('ArrowUp');current--;}
+     while(current>slot){const next=current-1;await page.locator(`[data-item="${id}"]`).press('ArrowUp');await page.waitForFunction(({id,next})=>[...document.querySelectorAll('.sort-row')].findIndex(row=>row.getAttribute('data-item')===id)===next,{id,next});current=next;}
     }
+    assert.deepEqual(await page.locator('.sort-row').evaluateAll(rows=>rows.map(r=>r.dataset.item)),expected,'Every keyboard move must reach the rendered slot before checking');
     await page.getByRole('button',{name:'Проверить',exact:true}).click();await recorded(task);await page.locator('.sort-year').first().waitFor();assert((await page.locator('.sort-year').allTextContents()).every(Boolean));
    }else if(kind==='selfcheck'){
     const tiles=page.locator('.self-check-tile');assert(await tiles.count()>=3);await tiles.first().click();await page.waitForTimeout(250);await tiles.first().click();
