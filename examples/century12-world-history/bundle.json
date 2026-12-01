@@ -1,0 +1,4261 @@
+{
+  "schemaVersion": 3,
+  "name": "XII век — Всемирная история (v21, сокращённая)",
+  "description": "Сжатая подборка ключевых событий, правителей, произведений и запоминающихся фактов XII века. Без зубрёжки сфер деятельности и принципов работы технологий. Дополнение: ключевые события Азии, Африки и Америки; европейская основа сохранена. Российский раздел не расширен.",
+  "properties": [
+    {
+      "name": "Год события",
+      "aliases": [],
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "В каком году?",
+        "sort": "По порядку: от ранних к поздним."
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "timeline": "off",
+        "sort": "on",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период события",
+      "aliases": [],
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "Годы события?"
+      },
+      "learning": {
+        "periodStart": {
+          "name": "Начало события",
+          "question": "В каком году началось это событие?",
+          "sort": "on"
+        },
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "timeline": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Государство правления",
+      "aliases": [],
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Где правил?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Церковная должность",
+      "aliases": [],
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Какой сан?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Военно-политическая должность",
+      "aliases": [],
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Какова роль?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Связанная личность",
+      "aliases": [],
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Биографический эпизод"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто это?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "match": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Автор произведения",
+      "aliases": [],
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто автор?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "match": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Составитель произведения",
+      "aliases": [],
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто составил?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "match": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Инициатор строительства",
+      "aliases": [],
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто начал строительство?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Инициатор перестройки",
+      "aliases": [],
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Кто начал перестройку?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Правитель-покровитель строительства",
+      "aliases": [],
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "targetTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "При каком правителе?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "match": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Справочный статус",
+      "aliases": [],
+      "valueType": "text",
+      "multiple": false,
+      "learnable": false,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Исторический статус?"
+      },
+      "learning": {
+        "forward": false,
+        "reverse": false,
+        "choice": "off",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период правления",
+      "aliases": [],
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления?"
+      },
+      "learning": {
+        "periodStart": {
+          "name": "Начало правления",
+          "question": "В каком году началось правление?",
+          "sort": "on"
+        },
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "timeline": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период титулярного соправительства",
+      "aliases": [],
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы соправительства?"
+      },
+      "learning": {
+        "periodStart": {
+          "name": "Начало соправительства",
+          "question": "В каком году началось соправительство?",
+          "sort": "on"
+        },
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "timeline": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период понтификата",
+      "aliases": [],
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы понтификата?"
+      },
+      "learning": {
+        "periodStart": {
+          "name": "Начало понтификата",
+          "question": "В каком году начался понтификат?",
+          "sort": "on"
+        },
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "timeline": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Историческая тема произведения",
+      "aliases": [],
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "promptTemplates": {
+        "forward": "О чём?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "timeline": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    }
+  ],
+  "entityTypes": [
+    {
+      "name": "Биографический эпизод",
+      "aliases": []
+    },
+    {
+      "name": "Архитектурный памятник",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "Битва при Теншбре",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "После смерти Вильгельма Завоевателя Англия и Нормандия оказались у разных наследников. В 1106 году английский король Генрих I разбил брата Роберта Куртгёза при Теншбре и взял его в плен. Генрих объединил под своей властью Англию и Нормандию; судьба этих владений затем стала ключевой проблемой престолонаследия.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1106,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Robert%2C_dukes_of_Normandy",
+            "name": "1911 Britannica — Robert, Duke of Normandy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Гибель «Белого корабля»",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1120 году у нормандского побережья затонул «Белый корабль». Среди погибших был Вильгельм Аделин, единственный законный сын Генриха I. Король назначил наследницей дочь Матильду, однако после его смерти знать раскололась: гибель наследника стала важной предпосылкой гражданской войны 1135–1153 годов.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1120,
+          "source": {
+            "kind": "url",
+            "url": "https://www.bl.uk/stories/blogs/posts/900-years-since-the-white-ship-disaster",
+            "name": "British Library — White Ship disaster (1120)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Освящение хора аббатства Сен-Дени",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1144 году освятили перестроенный хор аббатства Сен-Дени под Парижем. Аббат Сугерий объединил стрельчатые арки, нервюрные своды и крупные витражи, создав светлое пространство для богослужения. Сен-Дени стал одним из ранних образцов готики и повлиял на строительство французских соборов.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1144,
+          "source": {
+            "kind": "url",
+            "url": "https://www.saint-denis-basilique.fr/en/discover/the-cradle-of-gothic-art",
+            "name": "Basilica of Saint-Denis — Birth of Gothic"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Лиссабона португальцами и крестоносцами",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1147 году португальский король Афонсу I вместе с крестоносцами, направлявшимися в Святую землю, осадил Лиссабон. После нескольких месяцев осады город капитулировал. Португалия получила важный атлантический порт, ставший её столицей; захват ускорил продвижение королевства на юг и изменил жизнь мусульманского населения города.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1147,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/Second_Crusade/",
+            "name": "World History Encyclopedia — Second Crusade timeline"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Брак Генриха Плантагенета с Алиенорой Аквитанской",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "После расторжения брака с Людовиком VII Алиенора Аквитанская в 1152 году вышла за Генриха Плантагенета. Её обширные юго-западные французские владения соединились с землями Генриха, а в 1154 году он стал королём Англии. Так сформировалась Анжуйская держава, чьи земли во Франции стали предметом длительного соперничества с Капетингами.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1152,
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Вступление Генриха II на английский престол",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "По соглашению 1153 года Стефан Блуаский признал своим наследником Генриха Плантагенета. После смерти Стефана в 1154 году Генрих II занял английский престол, завершив борьбу за наследование. Он укреплял королевское управление и суды, одновременно правя обширными землями во Франции — ядром Анжуйской державы.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1154,
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Начало строительства собора Парижской Богоматери",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Строительство нового собора Парижской Богоматери по инициативе епископа Мориса де Сюлли традиционно датируют 1163 годом. В соборе использовали готические своды, стрельчатые арки и систему опор, позволившие возвести высокие стены с большими окнами. Работы продолжались поколениями и сделали Нотр-Дам одним из главных памятников французской готики.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1163,
+          "source": {
+            "kind": "url",
+            "url": "https://www.notredamedeparis.fr/en/understand/architecture/",
+            "name": "Notre-Dame de Paris — Architecture"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Кларендонские постановления",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1164 году Генрих II издал Кларендонские постановления, утверждая права короны в спорах с церковью, в частности по вопросам подсудности духовенства. Архиепископ Томас Бекет счёл ряд требований нарушением церковной автономии. Постановления обострили конфликт, закончившийся изгнанием и убийством Бекета.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1164,
+          "source": {
+            "kind": "url",
+            "url": "https://avalon.law.yale.edu/medieval/constcla.asp?no_redirect=true",
+            "name": "Yale Avalon Project — Constitutions of Clarendon (1164)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Формирование Ломбардской лиги",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Североитальянские коммуны противились попыткам Фридриха Барбароссы восстановить имперский контроль над налогами, судами и городскими должностями. В 1167 году они создали Ломбардскую лигу. Объединённые города победили императора при Леньяно (1176), а Констанцский мир 1183 года закрепил их широкое самоуправление при формальном признании имперской власти.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1167,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lombard_League",
+            "name": "Encyclopaedia Britannica 1911 — Lombard League"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Убийство Томаса Бекета",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "После спора с Генрихом II о независимости церковных судов Томас Бекет вернулся из изгнания в Англию. В декабре 1170 года четыре рыцаря убили архиепископа в Кентерберийском соборе; прямой приказ короля не доказан. Бекета канонизировали, Кентербери стало центром паломничества, а Генрих II был вынужден публично каяться.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1170,
+          "source": {
+            "kind": "url",
+            "url": "https://www.britishmuseum.org/exhibitions/thomas-becket-murder-and-making-saint/timeline-thomas-beckets-life-and-legacy",
+            "name": "British Museum — Thomas Becket: life and legacy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-019.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Becket_Murder.JPG",
+          "license": "Public domain (PD-Art)",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Битва при Леньяно",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1176 году у Леньяно войска Ломбардской лиги победили армию Фридриха Барбароссы, пытавшегося восстановить имперское господство над городами Северной Италии. Поражение не лишило императора формальной власти, но заставило его искать компромисс. В 1183 году Констанцский мир признал многие права городских коммун.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1176,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lombard_League",
+            "name": "Encyclopaedia Britannica 1911 — Lombard League"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Констанцский мир",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Констанцский мир 1183 года завершил противостояние Фридриха Барбароссы с Ломбардской лигой. Император сохранил формальное верховенство, но признал за североитальянскими городами значительные судебные, административные и финансовые права. Коммуны получили юридическую основу для самоуправления, хотя последующие споры с империей продолжались.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1183,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lombard_League",
+            "name": "Encyclopaedia Britannica 1911 — Lombard League"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Эдессы войсками Занги",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1144 году атабек Имад ад-Дин Занги осадил и захватил Эдессу — столицу одного из первых государств крестоносцев. Утрата важнейшего христианского опорного пункта на Востоке вызвала тревогу в Европе и стала непосредственным поводом для Второго крестового похода. Европейская экспедиция Эдессу так и не вернула.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1144,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/Second_Crusade/",
+            "name": "World History Encyclopedia — Second Crusade timeline"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Ближний Восток"
+      ],
+      "images": []
+    },
+    {
+      "name": "Второй крестовый поход",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Второй крестовый поход (1147–1149) организовали после падения Эдессы. Армии Людовика VII и Конрада III понесли тяжёлые потери при переходе через Малую Азию, а совместная осада Дамаска в 1148 году провалилась. Эдессу не вернули; при этом в ходе связанного крестового движения был взят Лиссабон в Португалии.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1147,
+            "end": 1149
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/Second_Crusade/",
+            "name": "World History Encyclopedia — Second Crusade timeline"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Межрегиональное"
+      ],
+      "images": []
+    },
+    {
+      "name": "Неудачная осада Дамаска крестоносцами",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1148 году участники Второго крестового похода вместе с войсками Иерусалимского королевства осадили Дамаск. Город прежде нередко был союзником крестоносцев против других мусульманских правителей, поэтому нападение разрушило полезный баланс сил. Из-за нехватки снабжения и разногласий осаду сняли спустя несколько дней; главная восточная экспедиция завершилась неудачей.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1148,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/Second_Crusade/",
+            "name": "World History Encyclopedia — Second Crusade timeline"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Ближний Восток"
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Иерусалима Саладином",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "После разгрома крестоносцев при Хаттине Саладин в 1187 году осадил Иерусалим. Балиан Ибелин договорился о сдаче: многим горожанам разрешили покинуть город за выкуп, однако часть жителей попала в плен. Переход Иерусалима под мусульманскую власть вызвал в Европе призыв к Третьему крестовому походу.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1187,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Ближний Восток"
+      ],
+      "images": []
+    },
+    {
+      "name": "Третий крестовый поход",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Третий крестовый поход (1189–1192) начался после возвращения Иерусалима под власть Саладина. Его возглавили Фридрих Барбаросса, Филипп II и Ричард I; Фридрих погиб по дороге. Крестоносцы взяли Акру, победили при Арсуфе и удержали часть побережья, но не вернули Иерусалим. Перемирие 1192 года сохранило доступ христианских паломников в город.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1189,
+            "end": 1192
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Межрегиональное"
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Акры крестоносцами",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Осада Акры началась в 1189 году после захватов Саладина в Святой земле. Прибытие армий Филиппа II и Ричарда I помогло крестоносцам добиться капитуляции города в июле 1191 года. Акра стала главной морской базой уцелевших латинских владений на побережье и позволила продолжить Третий крестовый поход.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1191,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Ближний Восток"
+      ],
+      "images": []
+    },
+    {
+      "name": "Яффское соглашение",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1192 году Ричард I и Саладин заключили Яффское перемирие после неудачных попыток крестоносцев вернуть Иерусалим. За крестоносцами сохранилась прибрежная полоса, тогда как Иерусалим остался под властью Саладина; христианским паломникам разрешили посещать святыни. Соглашение завершило Третий крестовый поход, но не конфликт за Святую землю.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1192,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Ближний Восток"
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Аларкосе",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1195 году у Аларкоса армия альмохадского халифа Якуба аль-Мансура разгромила войско кастильского короля Альфонсо VIII. Кастилия лишилась части завоёванных позиций и на время прекратила продвижение на юг. Поражение было преодолено позднее: в 1212 году коалиция христианских королей победила Альмохадов при Лас-Навас-де-Толоса.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1195,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._22.djvu/341",
+            "name": "1911 Britannica history of Spain — Battle of Alarcos 1195"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Изгнание князя Всеволода из Новгорода",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1136 году новгородцы изгнали князя Всеволода Мстиславича после военных неудач и конфликта с городскими влиятельными группами. Новгородское вече и должностные лица укрепили возможности приглашать и сменять князей. Событие традиционно считают рубежом развития Новгородской республики, хотя княжеская власть и прежде зависела от местных политических соглашений.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1136,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Vsevolod_of_Pskov",
+            "name": "Vsevolod Mstislavich, 1136 dismissal"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": []
+    },
+    {
+      "name": "Первое летописное упоминание Москвы",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Под 1147 годом летопись упоминает встречу Юрия Долгорукого со Святославом Ольговичем в Москве. Это первое известное письменное упоминание Москвы, а не дата основания поселения. Со временем поселение на пересечении путей Северо-Восточной Руси выросло в важный политический центр.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1147,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Moscow",
+            "name": "Encyclopaedia Britannica 1911 — Moscow"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": []
+    },
+    {
+      "name": "Разгром и разграбление Киева княжеской коалицией",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1169 году коалиция русских князей, действовавшая при ведущей роли Андрея Боголюбского, захватила и разграбила Киев. Сам Андрей остался княжить во Владимиро-Суздальской земле, не переехав в Киев. Разорение стало знаком перераспределения сил между княжескими центрами, но не означало немедленной потери Киевом религиозного и политического значения.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1169,
+          "source": {
+            "kind": "url",
+            "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CA%5CN%5CAndreiBogoliubskii.htm",
+            "name": "Encyclopedia of Ukraine — Andrei Bogoliubskii"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": []
+    },
+    {
+      "name": "Неудачный поход Игоря Святославича против половцев",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1185 году князь Игорь Святославич без широкой поддержки других русских князей выступил против половцев. Его войско было разбито, а сам Игорь попал в плен и позднее бежал. Неудачный поход стал сюжетом «Слова о полку Игореве», призывающего к княжескому согласию; происхождение и датировка памятника остаются предметом обсуждения.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1185,
+          "source": {
+            "kind": "url",
+            "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CI%5CH%5CIhorSviatoslavych.htm",
+            "name": "Encyclopedia of Ukraine — Ihor Sviatoslavych"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": []
+    },
+    {
+      "name": "Дидгорская битва",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1121 году грузинское войско Давида IV разгромило объединённые силы противников у Дидгори. Победа укрепила военное превосходство царя и открыла путь к взятию Тбилиси в 1122 году. Эти успехи закрепили расширение Грузинского царства после серии военных и административных реформ Давида.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1121,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/David_IV_the_Builder/",
+            "name": "World History Encyclopedia — David IV the Builder timeline"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Кавказ"
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Тбилиси Давидом IV",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "После победы при Дидгори Давид IV в 1122 году взял Тбилиси, долго находившийся под властью мусульманских правителей. Город стал главным центром Грузинского царства и важным узлом торговли в Закавказье. Его присоединение закрепило территориальные успехи Давида и подготовило расцвет Грузии при последующих правителях.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1122,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/David_IV_the_Builder/",
+            "name": "World History Encyclopedia — David IV the Builder timeline"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Кавказ"
+      ],
+      "images": []
+    },
+    {
+      "name": "Создание чжурчжэньской империи Цзинь",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Чжурчжэни восстали против киданьской державы Ляо, и в 1115 году их лидер Агуда провозгласил империю Цзинь. Новое государство разгромило Ляо к 1125 году, а затем напало на своего прежнего союзника — китайскую Сун. В результате Северный Китай перешёл под власть Цзинь, а династия Сун продолжила править на юге.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1115,
+          "source": {
+            "kind": "url",
+            "url": "https://www.metmuseum.org/zh/toah/ht/07/eac",
+            "name": "The Metropolitan Museum of Art — China 1000–1400"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Китай"
+      ],
+      "images": []
+    },
+    {
+      "name": "Падение империи Ляо",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В начале XII века чжурчжэни создали империю Цзинь и выступили против правившей на севере державы Ляо. Китайская Сун временно стала их союзником, рассчитывая вернуть часть земель. В 1125 году Ляо окончательно потерпела поражение, однако Цзинь вскоре напала и на Сун, что привело к падению Кайфэна.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1125,
+          "source": {
+            "kind": "url",
+            "url": "https://www.metmuseum.org/zh/toah/ht/07/eac",
+            "name": "The Metropolitan Museum of Art — China 1000–1400"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Китай"
+      ],
+      "images": []
+    },
+    {
+      "name": "Падение Северной Сун и пленение императоров",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1127 году войска чжурчжэньской Цзинь взяли столицу Сун Кайфэн и увели в плен правящего императора Цинь-цзуна и его отца Хуэй-цзуна. Событие известно как Цзинканский инцидент. Династия Сун не исчезла: император Гао-цзун продолжил её правление на юге, где возникла Южная Сун.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1127,
+          "source": {
+            "kind": "url",
+            "url": "https://www.metmuseum.org/art/collection/search/40052",
+            "name": "The Metropolitan Museum of Art — Ma Hezhi collection note"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Китай"
+      ],
+      "images": []
+    },
+    {
+      "name": "Заключение Шаосинского мира между Южной Сун и Цзинь",
+      "type": "Событие",
+      "aliases": [
+        "Мирное соглашение Южной Сун и Цзинь"
+      ],
+      "externalIds": {},
+      "description": "После многолетних войн с чжурчжэньской Цзинь Южная Сун согласилась отказаться от притязаний на значительную часть Северного Китая и выплачивать ежегодные поставки серебра и шёлка. Условия Шаосинского мира согласовали в 1141 году, а официально ратифицировали в 1142-м. Мир закрепил разделение Китая и неравноправное положение Сун по отношению к Цзинь.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1141,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Treaty_of_Shaoxing",
+            "name": "Treaty of Shaoxing (signed 1141, ratified 1142)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Китай"
+      ],
+      "images": []
+    },
+    {
+      "name": "Смута Хогэн",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1156 году борьба между действующим и бывшим императорами Японии и их придворными союзниками переросла в вооружённый конфликт в Киото — смуту Хогэн. Разные группировки кланов Тайра и Минамото сражались по обе стороны. Участие военных родов в решении придворного спора ускорило рост их политического влияния.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1156,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Kamakura_Period/",
+            "name": "World History Encyclopedia — Kamakura Period"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Япония"
+      ],
+      "images": []
+    },
+    {
+      "name": "Война Гэмпэй",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1180 году восстание против господства рода Тайра переросло в войну Гэмпэй между военными группировками Тайра и Минамото. После нескольких кампаний Минамото разгромили соперников у Данноура в 1185 году. Победа позволила Ёритомо создать систему военного управления из Камакуры, изменив соотношение сил между самураями и императорским двором.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1180,
+            "end": 1185
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Kamakura_Period/",
+            "name": "World History Encyclopedia — Kamakura Period"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Япония"
+      ],
+      "images": []
+    },
+    {
+      "name": "Морская битва при Данноура",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1185 году флот Минамото разгромил силы Тайра в морском сражении у Данноура. Во время поражения погиб малолетний император Антоку, находившийся с Тайра. Битва завершила войну Гэмпэй и позволила Минамото укрепить военное управление. Подробности битвы вошли в эпос «Повесть о доме Тайра».",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1185,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Kamakura_Period/",
+            "name": "World History Encyclopedia — Kamakura Period"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Япония"
+      ],
+      "images": [
+        {
+          "file": "media/century12-022.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Battle_at_Dan-no-ura.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Присвоение Ёритомо титула сёгуна",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "После победы Минамото в войне Гэмпэй Ёритомо управлял своими военными вассалами из Камакуры. В 1192 году императорский двор пожаловал ему титул сэйи-тайсёгун. Хотя этот год традиционно связывают с основанием Камакурского сёгуната, его управленческие институты начали складываться ещё раньше.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1192,
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Kamakura_Period/",
+            "name": "World History Encyclopedia — Kamakura Period"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Япония"
+      ],
+      "images": []
+    },
+    {
+      "name": "Генрих II Плантагенет",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Король Англии с 1154 года, правитель обширных владений во Франции. Проводил судебные реформы и конфликтовал с Томасом Бекетом о границах власти короля и церкви.\n\nИконография: Миниатюра XIII века (Матвей Парижский). Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1154,
+            "end": 1189
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Henry-II-king-of-England",
+            "name": "Henry II of England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_henry_ii_of_england_from_matthew_paris.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_II_of_England_from_Matthew_Paris.jpg",
+          "license": "CC BY-SA 4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Алиенора Аквитанская",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Одна из наиболее влиятельных женщин XII века: была королевой Франции, а затем Англии. Её наследственные земли стали важнейшим ресурсом Анжуйской державы.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Справочный статус",
+          "value": "герцогиня Аквитанская",
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified",
+          "learnable": false
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-023.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_Fontevraud_Abbey_Eleanor_of_Aquitaine_effigy_detail.jpg",
+          "license": "CC BY-SA 3.0",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Томас Бекет",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Канцлер Генриха II, затем архиепископ Кентерберийский. Из королевского союзника превратился в его политического противника и был убит в соборе в 1170 году. Иллюстрация не является достоверным прижизненным портретом.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "архиепископ Кентерберийский",
+          "source": {
+            "kind": "url",
+            "url": "https://www.britishmuseum.org/exhibitions/thomas-becket-murder-and-making-saint/timeline-thomas-beckets-life-and-legacy",
+            "name": "British Museum — Thomas Becket: life and legacy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-017.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Becket.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Сугерий",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Аббат Сен-Дени и влиятельный советник французского короля. Руководил перестройкой аббатской церкви, ставшей важнейшим ориентиром ранней готики.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "аббат Сен-Дени",
+          "source": {
+            "kind": "url",
+            "url": "https://www.saint-denis-basilique.fr/en/discover/the-cradle-of-gothic-art",
+            "name": "Basilica of Saint-Denis — Birth of Gothic"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Морис де Сюлли",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Епископ Парижа, связанный с началом строительства собора Парижской Богоматери. При нём готическая архитектура стала выражением престижа крупного города и епископской власти.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "епископ Парижа",
+          "source": {
+            "kind": "url",
+            "url": "https://www.notredamedeparis.fr/en/understand/architecture/",
+            "name": "Notre-Dame de Paris — Architecture"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Стефан Блуаский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Король Англии, чьё вступление на престол в 1135 году вызвало конфликт с Матильдой. Борьба наследников вошла в историю Англии как эпоха Анархии.\n\nИллюстрация: Миниатюра Матвея Парижского, XIII век. Это средневековое условное изображение Стефана Блуаского. Задания на узнавание внешности по этой картинке отключены.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1135,
+            "end": 1154
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Stephen-king-of-England",
+            "name": "Stephen of England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_v9_01.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BL_MS_Royal_14_C_VII_f.8v_(Stephen).jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Ричард I Львиное Сердце",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Английский король и один из предводителей Третьего крестового похода. Добился успехов на побережье Леванта, но не завоевал Иерусалим.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1189,
+            "end": 1199
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Richard-I-king-of-England",
+            "name": "Richard I of England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-014.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richard_I_13th_Century_Manuscript.jpg",
+          "license": "Public domain (PD-Art)",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Филипп II Август",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Французский король, соперник английских Плантагенетов. Участвовал в Третьем крестовом походе, а позднее усилил королевскую власть во Франции.\n\nИконография: Французская миниатюра XIV века. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1180,
+            "end": 1223
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Philip-II-king-of-France",
+            "name": "Philip II of France"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_philip_ii_of_france.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philip_II_of_France.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фридрих I Барбаросса",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Император Священной Римской империи, стремившийся усилить власть в Италии. Потерпел поражение при Леньяно и утонул в походе к Святой земле. Император с 1155 года; германский король с 1152 года.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Священная Римская империя",
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1155,
+            "end": 1190
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Frederick_Barbarossa",
+            "name": "Frederick I Holy Roman emperor"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-026.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Barbarossa_circa_1160.png",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Александр III",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Папа римский, отстаивавший церковную самостоятельность в конфликте с Фридрихом Барбароссой. Мир с императором в Венеции стал важным поворотом в борьбе.\n\nИконография: Поздняя иллюстрация из Нюрнбергской хроники, 1493. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "папа римский",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_(popes)",
+            "name": "1911 Britannica — Alexander III, Lateran council 1179"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период понтификата",
+          "value": {
+            "start": 1159,
+            "end": 1181
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Pope_Alexander_III",
+            "name": "Pope Alexander III"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_pope_alexander_iii.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Alexander_III.png",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Людовик VII",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Король Франции и один из предводителей Второго крестового похода. Его брак с Алиенорой Аквитанской был расторгнут; вскоре она вышла за Генриха Плантагенета.\n\nИконография: Французская миниатюра XIV века. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "url": "https://www.larousse.fr/encyclopedie/personnage/wd/130419",
+            "name": "Louis VII - Larousse"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1137,
+            "end": 1180
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.larousse.fr/encyclopedie/personnage/wd/130419",
+            "name": "Louis VII - Larousse"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_louis_7_of_france.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_7_of_France.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Иоанн Безземельный",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Младший брат Ричарда I и его преемник на английском престоле с 1199 года. Основные события его правления, в том числе Великая хартия вольностей, относятся уже к XIII веку.\n\nИконография: Миниатюра Матвея Парижского, XIII век. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/angevin-empire/",
+            "name": "English Heritage — The Angevin Empire"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1199,
+            "end": 1216
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/John-king-of-England",
+            "name": "John of England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_john_of_england_john_lackland.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_of_England_(John_Lackland).jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Рожер II Сицилийский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Король норманнской Сицилии, при дворе которого встречались разные языки и культурные традиции. Покровительствовал географу аль-Идриси, работавшему над описанием мира.\n\nИконография: Мозаика XII века. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Сицилийское королевство",
+          "source": {
+            "kind": "url",
+            "url": "https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/",
+            "name": "Library of Congress — Islamic World Map of 1154"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1130,
+            "end": 1154
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Roger-II",
+            "name": "Roger II of Sicily"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_roger_ii.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roger_II._Sicilsky.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Саладин",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Курдский военачальник и основатель династии Айюбидов, объединивший Египет и значительную часть Сирии. Победил крестоносцев при Хаттине и вернул Иерусалим в 1187 году. Период правления в качестве султана Египта и Сирии; в Египте находился у власти с 1171 года.\n\nИллюстрация: Миниатюра Матвея Парижского, XIII век. Историческая условная сцена с Саладином, не достоверная реконструкция лица. Задания на узнавание внешности по этой картинке отключены.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Египет и Сирия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1174,
+            "end": 1193
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Saladin",
+            "name": "Saladin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Ближний Восток"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_v9_03.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saladin.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Владимир Мономах",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Великий князь киевский, стремившийся укрепить согласие между князьями и ограничить социальную напряжённость. Его правление и «Поучение» важны для понимания культуры Руси XII века. Указано время великого княжения в Киеве; ранее княжил в других городах.\n\nИконография: Позднее изображение из царского титулярника. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Киевская Русь",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica%2C_Ninth_Edition%2C_v._21.djvu/107",
+            "name": "1911 Britannica — Russia, Vladimir Monomakh"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1113,
+            "end": 1125
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Vladimir_II_Monomakh",
+            "name": "Vladimir II Monomakh"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_vladimir_monomakh.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vladimir_monomakh.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Юрий Долгорукий",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Князь ростово-суздальских земель, также боровшийся за Киев. Его имя связано с первым письменным упоминанием Москвы в 1147 году, но он не обязательно основал поселение. Для Ростово-Суздальского княжения принята условная начальная дата 1125; Киевом правил отдельно в 1149–1151 и 1155–1157 годах.\n\nИллюстрация: Иллюстрация XVI века из Лицевого летописного свода: борьба Изяслава II с Юрием Долгоруким за Городец. Не прижизненное изображение и не портрет. Задания на узнавание внешности по этой картинке отключены.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Ростово-Суздальская земля",
+          "source": {
+            "kind": "url",
+            "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CY%5CU%5CYuriiDolgorukii.htm",
+            "name": "Encyclopedia of Ukraine — Yurii Dolgorukii"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1125,
+            "end": 1157
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Yuri_Dolgorukiy",
+            "name": "Yuri Dolgorukiy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_v9_05.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iziaslav_II_of_Kiev_conquers_Gorodets_from_Yuri_Dolgorukiy.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Андрей Боголюбский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Князь северо-восточной Руси, усиливавший Владимиро-Суздальскую землю. С его политикой связано княжеское наступление на Киев в 1169 году.\n\nИллюстрация: Иконописное изображение Андрея Боголюбского (поздняя традиция). Это изображение святого, а не прижизненный документальный портрет. Задания на узнавание внешности по этой картинке отключены.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Владимиро-Суздальская земля",
+          "source": {
+            "kind": "url",
+            "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CA%5CN%5CAndreiBogoliubskii.htm",
+            "name": "Encyclopedia of Ukraine — Andrei Bogoliubskii"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1157,
+            "end": 1174
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.pravenc.ru/text/115338.html",
+            "name": "Православная энциклопедия — Андрей Боголюбский"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_v9_06.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrey_Bogolubskii.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Игорь Святославич",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Князь Новгорода-Северского, организатор неудачного похода против половцев в 1185 году. Его судьба получила литературное воплощение в «Слове о полку Игореве». Князь Новгород-Северский в 1180–1198 годах; князь Черниговский в 1198–1201/1202 годах.\n\nИллюстрация: Изображение печати князя Игоря Святославича, XII век. Это подлинная историческая вещь, но не портрет князя. Задания на узнавание внешности по этой картинке отключены.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Новгород-Северское княжество",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Igor_Svyatoslavich",
+            "name": "Igor Svyatoslavich"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1180,
+            "end": 1198
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Igor_Svyatoslavich",
+            "name": "Igor Svyatoslavich"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Русь"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_v9_07.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_Igor_Svyatoslavich.jpg",
+          "license": "CC BY-SA 4.0",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Давид IV Строитель",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Грузинский царь-реформатор, добившийся победы при Дидгори в 1121 году и взявший Тбилиси в 1122 году. Укрепил централизованное государство.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Грузия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/timeline/David_IV_the_Builder/",
+            "name": "World History Encyclopedia — David IV the Builder timeline"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1089,
+            "end": 1125
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/David_IV_of_Georgia",
+            "name": "David IV of Georgia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Кавказ"
+      ],
+      "images": [
+        {
+          "file": "media/century12-016.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_David_IV_the_Builder._Gelati_fresco.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Тамара Великая",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Правительница Грузии в конце XII — начале XIII века, с которой связан расцвет политики и культуры средневекового царства. Титул царя в грузинской традиции мог применяться и к ней. Самостоятельная правительница с 1184 года; коронована соправительницей при отце в 1178 году.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Грузия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Queen_Tamar/",
+            "name": "World History Encyclopedia — Tamar of Georgia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1184,
+            "end": 1213
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://georgia.travel/progressive-georgian-kings",
+            "name": "Queen Tamar - Georgia Travel"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Кавказ"
+      ],
+      "images": [
+        {
+          "file": "media/century12-015.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamar%27s_fresco_at_Vardzia.jpg",
+          "license": "Public domain (PD-Art)",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Тайра-но Киёмори",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Глава клана Тайра, сумевший укрепиться при императорском дворе после конфликтов середины XII века. Его возвышение вызвало сопротивление Минамото.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Военно-политическая должность",
+          "value": "глава рода Тайра",
+          "source": {
+            "kind": "url",
+            "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/07/eaj.html",
+            "name": "The Metropolitan Museum — Japan 1000–1400"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Япония"
+      ],
+      "images": []
+    },
+    {
+      "name": "Минамото-но Ёритомо",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Лидер победившего клана Минамото, создавший военную администрацию в Камакуре. Получил титул сёгуна в 1192 году, когда его власть уже существовала. Первый сёгун с 1192 года; фактическую военную власть установил раньше.\n\nИконография: традиционно приписываемый Ёритомо портрет; современные исследователи оспаривают идентификацию изображённого человека. Узнавание по этой картинке не включено.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Камакурский сёгунат",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Minamoto_no_Yoritomo",
+            "name": "Minamoto no Yoritomo"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Военно-политическая должность",
+          "value": "сёгун Камакурского сёгуната",
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Kamakura_Period/",
+            "name": "World History Encyclopedia — Kamakura Period"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1192,
+            "end": 1199
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Minamoto_no_Yoritomo",
+            "name": "Minamoto no Yoritomo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Япония"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_minamoto_no_yoritomo.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoritomo.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Аль-Идриси",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Арабоязычный географ и картограф, работавший при дворе норманнского короля Сицилии. В 1154 году завершил подробное описание мира с картографическим материалом.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Межрегиональное"
+      ],
+      "images": []
+    },
+    {
+      "name": "Ибн Рушд (Аверроэс)",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Андалусский философ, врач и комментатор трудов Аристотеля. Его сочинения повлияли на дальнейшие философские дискуссии в исламском и латинском мире.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Межрегиональное"
+      ],
+      "images": []
+    },
+    {
+      "name": "Маймонид",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Еврейский философ, врач и богослов, живший в мусульманском мире. Его систематизация еврейского права и философские труды оказали долговременное влияние.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Межрегиональное"
+      ],
+      "images": [
+        {
+          "file": "media/century12-034.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maimonides_statue_-_Cordoba.jpg",
+          "license": "CC BY-SA 2.0",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Хильдегарда Бингенская",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Немецкая настоятельница монастыря, писательница, композитор и религиозный мыслитель XII века. Её тексты и музыка дают редкую возможность увидеть интеллектуальную жизнь средневековой женщины.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "аббатиса",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hildegard,_St",
+            "name": "Encyclopaedia Britannica 1911 — Hildegard"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-018.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hildegard.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Афонсу I",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Первый король Португалии, который укреплял независимость государства от Леона и расширял владения в борьбе с мусульманскими правителями. С ним связано взятие Лиссабона в 1147 году. Король с 1139 года; правил графством Португалия до этого.\n\nИконография: Рукопись XIV века. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Португалия",
+          "source": {
+            "kind": "url",
+            "url": "https://pacodosduques.gov.pt/monumentos/castelo-de-guimaraes/historia/afonso-henriques/?lang=en",
+            "name": "Paço dos Duques — Afonso Henriques"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1139,
+            "end": 1185
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/Afonso_I_of_Portugal",
+            "name": "Afonso I of Portugal"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_d.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:D._Afonso_Henriques_-_Compendio_de_crónicas_de_reyes_(Biblioteca_Nacional_de_España).png",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Ангкор-Ват",
+      "type": "Архитектурный памятник",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Крупнейший комплекс храмовой архитектуры кхмеров, сооружённый при Сурьявармане II и посвящённый первоначально индуистскому богу Вишну. Позднее он стал буддийским священным пространством.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Юго-Восточная Азия"
+      ],
+      "images": [
+        {
+          "file": "media/century12-032.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg",
+          "license": "CC BY-SA 2.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Базилика Сен-Дени (готический хор)",
+      "type": "Архитектурный памятник",
+      "aliases": [],
+      "externalIds": {},
+      "description": "При аббате Сугерии восточную часть церкви перестроили с применением решений ранней готики — нервюрных сводов, стрельчатых арок и обилия света. Освящение хора состоялось в 1144 году. Это не единственный источник готики, но одна из важнейших вех её становления.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Инициатор перестройки",
+          "value": {
+            "name": "Сугерий",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.saint-denis-basilique.fr/en/discover/the-cradle-of-gothic-art",
+            "name": "Basilica of Saint-Denis — Birth of Gothic"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-002.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-Denis_Basilique_Saint-Denis_Innen_Chor_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Собор Парижской Богоматери",
+      "type": "Архитектурный памятник",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Парижский готический собор: строительство началось в XII веке и продолжалось позднее. Собор и его школа стали центром развития записанного многоголосного пения — органума, связанного с Леонином и его последователями. Не смешивать дату начала строительства и завершение здания.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Инициатор строительства",
+          "value": {
+            "name": "Морис де Сюлли",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.notredamedeparis.fr/en/understand/architecture/",
+            "name": "Notre-Dame de Paris — Architecture"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-003.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NotreDameDeParis.jpg",
+          "license": "CC BY-SA 3.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Шартрский собор",
+      "type": "Архитектурный памятник",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Один из ярчайших памятников готики. После пожара 1194 года храм был значительно перестроен, но часть более ранних сооружений сохранилась.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/century12-004.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chartres_-_cath%C3%A9drale%2C_ext%C3%A9rieur_(18).jpg",
+          "license": "CC BY-SA 4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "«Книга Рожера»",
+      "type": "Книга",
+      "aliases": [
+        "Географический труд и карты аль-Идриси"
+      ],
+      "externalIds": {},
+      "description": "В 1154 году аль-Идриси завершил при дворе сицилийского короля Рожера II географический труд, известный как «Книга Рожера». Известные карты переданы в поздних копиях и реконструкциях, а не в подлинном оригинале XII века.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "name": "Аль-Идриси",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/",
+            "name": "Library of Congress — The Islamic World Map of 1154"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Межрегиональное"
+      ],
+      "images": [
+        {
+          "file": "media/century12-007.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TabulaRogeriana.jpg",
+          "license": "Public domain (PD-Art)",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Географ Рожера II, поместивший юг сверху карты",
+      "type": "Биографический эпизод",
+      "aliases": [
+        "Средневековую карту мира нарисовали югом вверх",
+        "Географ при дворе Рожера II составил карту, на которой юг находился наверху"
+      ],
+      "externalIds": {},
+      "description": "На картографической традиции знаменитого географа юг находился сверху, север — снизу. В 1154 году была завершена его большая географическая работа при дворе короля Сицилии.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Связанная личность",
+          "value": {
+            "name": "Аль-Идриси",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://blogs.loc.gov/loc/2021/08/the-islamic-world-map-of-1154/",
+            "name": "Library of Congress — The Islamic World Map of 1154"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Наука и открытия"
+      ],
+      "images": []
+    },
+    {
+      "name": "Император, утонувший во время Третьего крестового похода",
+      "type": "Биографический эпизод",
+      "aliases": [
+        "Император утонул на пути к Иерусалиму",
+        "Император Священной Римской империи утонул при переправе через реку во время Третьего крестового похода"
+      ],
+      "externalIds": {},
+      "description": "В 1190 году один из трёх монархов — участников Третьего крестового похода погиб при переправе через реку Салеф в Киликии; многие воины затем оставили поход.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Связанная личность",
+          "value": {
+            "name": "Фридрих I Барбаросса",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Third_Crusade/",
+            "name": "World History Encyclopedia — Third Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Крестовые походы"
+      ],
+      "images": []
+    },
+    {
+      "name": "Мятеж сыновей Генриха II",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1173 году сыновья Генриха II — Генрих Молодой король, Ричард и Жоффруа — восстали против отца при поддержке Алиеноры Аквитанской и иностранных союзников. Король подавил мятеж к 1174 году, но конфликт выявил нестабильность распределения власти внутри семьи Плантагенетов. Алиенору после восстания надолго лишили свободы.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1173,
+            "end": 1174
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/becket-henry-dover-castle/",
+            "name": "English Heritage — Becket, Henry II and Dover Castle"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Третий Латеранский собор",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Третий Латеранский собор 1179 года проходил после завершения длительного раскола между папой Александром III и сторонниками императорских антипап. Собор установил для избрания папы требование двух третей голосов кардиналов и принял решения о церковной дисциплине. Правило выборов должно было снизить вероятность новых расколов.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1179,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Conclave",
+            "name": "1911 Britannica — Conclave and 1179 election reform"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Генрих I Английский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Английский король, после гибели сына Вильгельма Аделина столкнувшийся с проблемой престолонаследия.\n\nИконография: Средневековая миниатюра. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "url": "https://www.bl.uk/stories/blogs/posts/900-years-since-the-white-ship-disaster",
+            "name": "British Library — White Ship disaster (1120)"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1100,
+            "end": 1135
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Henry-I-king-of-England",
+            "name": "Henry I of England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_henry1.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry1.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Гальфрид Монмутский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Автор псевдоисторической «Истории королей Британии», распространившей легенды об Артуре и Мерлине.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век"
+      ],
+      "images": []
+    },
+    {
+      "name": "«История королей Британии»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Псевдоисторическая книга первой половины XII века, ставшая одним из главных каналов распространения легенд о короле Артуре и Мерлине.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "name": "Гальфрид Монмутский",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://searcharchives.bl.uk/catalog/032-002093418",
+            "name": "British Library — Geoffrey of Monmouth, Historia Regum Britanniae"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Культура и наука"
+      ],
+      "images": [
+        {
+          "file": "media/century12-009.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geoffrey_of_Monmouth%2C_Historia_regum_Britanniae%2C_dedication.jpg",
+          "license": "Public domain (PD-Art)",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "«Путеводитель растерянных»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Философское сочинение Маймонида, завершённое около 1190 года, о соотношении веры и философии.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "name": "Маймонид",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://plato.stanford.edu/entries/maimonides/",
+            "name": "Stanford Encyclopedia of Philosophy — Maimonides"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "«Мишне Тора»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Систематическое четырнадцатикнижие еврейского религиозного права, завершённое приблизительно к 1180 году.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "name": "Маймонид",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.myjewishlearning.com/article/the-mishneh-torah/",
+            "name": "My Jewish Learning — The Mishneh Torah"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Культура и наука"
+      ],
+      "images": [
+        {
+          "file": "media/century12-010.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mishneh_Torah_by_Maimonides.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Андалусский философ — комментатор Аристотеля",
+      "type": "Биографический эпизод",
+      "aliases": [
+        "Написал серию комментариев к трудам Аристотеля",
+        "Андалусский судья и философ писал влиятельные комментарии к трудам Аристотеля"
+      ],
+      "externalIds": {},
+      "description": "Андалусский судья и философ писал комментарии на труды Аристотеля, оказавшие влияние на латинский Запад.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Связанная личность",
+          "value": {
+            "name": "Ибн Рушд (Аверроэс)",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.loc.gov/resource/gdcwdl.wdl_10684/?sp=38",
+            "name": "Library of Congress — Averroes and Aristotle commentaries"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "Философ — возлюбленный Элоизы, автор «Истории бедствий»",
+      "type": "Биографический эпизод",
+      "aliases": [
+        "После громкого романа стал монахом и написал историю собственных бедствий",
+        "Французский философ после романа с Элоизой стал монахом и написал «Историю моих бедствий»"
+      ],
+      "externalIds": {},
+      "description": "После отношений с Элоизой философ пережил насилие и ушёл в монастырь; позже написал «Историю моих бедствий».",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Культура"
+      ],
+      "images": []
+    },
+    {
+      "name": "Уоллингфордское соглашение о наследовании английской короны",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "В 1153 году король Стефан Блуаский и сторонники Матильды достигли соглашения о наследовании английского престола. Стефан сохранял корону до смерти, но его наследником признавался сын Матильды Генрих Плантагенет. Компромисс завершил династический кризис; в 1154 году Генрих стал королём Англии.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1153,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._22.djvu/558",
+            "name": "Encyclopaedia Britannica (9th) — King Stephen; Wallingford treaty"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Разгром Милана войсками Фридриха Барбароссы",
+      "type": "Событие",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Милан сопротивлялся требованиям Фридриха Барбароссы восстановить имперские права над городскими судами и доходами. В 1162 году после осады город капитулировал; по приказу императора разрушили значительную часть застройки и укреплений. Разгром усилил стремление других североитальянских коммун объединиться против империи в Ломбардскую лигу.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1162,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/Encyclop%C3%A6dia_Britannica%2C_Ninth_Edition/806",
+            "name": "Encyclopaedia Britannica (9th) — chronology 1162, destruction of Milan"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Анна Комнина",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Автор «Алексиады», сочинения об эпохе отца Алексея I, написанного в середине XII века. Ценный, но пристрастный источник о Византии и Первом крестовом походе.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Византия"
+      ],
+      "images": []
+    },
+    {
+      "name": "Иоанн Солсберийский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Обучался в Париже, писал о власти и образовании, был сторонником Томаса Бекета, позднее стал епископом Шартра.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Грациан",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Итальянский церковный учёный XII века, с именем которого связан «Декрет Грациана» — один из ключевых текстов канонического права.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Пётр Ломбардский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Парижский учитель богословия, впоследствии епископ Парижа; его труд использовали в университетском обучении столетиями.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Кретьен де Труа",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Один из главных поэтов литературы куртуазной эпохи, сочинял истории о Ланселоте, Ивейне и Персевале.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Вениамин Тудельский",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Путешественник из Наварры, описавший города Восточного Средиземноморья и еврейские общины в путевом дневнике.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Средиземноморье"
+      ],
+      "images": []
+    },
+    {
+      "name": "Мануил I Комнин",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Правил Византией в 1143–1180 годах, стремясь восстановить международное влияние империи и лично участвуя в военных походах.\n\nИконография: Прижизненная миниатюра 1179 года. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Византийская империя",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Manuel_I.,_Comnenus",
+            "name": "Encyclopaedia Britannica (1911) — Manuel I Komnenos"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1143,
+            "end": 1180
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.worldhistory.org/Manuel_I_Komnenos/",
+            "name": "Manuel I Komnenos - World History Encyclopedia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Византия"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_manuel_i_komnenos_vat.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuel_I_Komnenos_(Vat.gr.1851_folio_7r).jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Иннокентий III",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Понтифик, избранный на исходе XII века; наиболее известные конфликты и Четвёртый Латеранский собор относятся уже к XIII веку.\n\nИконография: Фреска около 1219 года. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "папа римский",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/1198_papal_election",
+            "name": "Papal election of 1198, Innocent III"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период понтификата",
+          "value": {
+            "start": 1198,
+            "end": 1216
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Innocent-III-pope",
+            "name": "Pope Innocent III"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_innozenz3.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Innozenz3.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Алексей I Комнин",
+      "type": "Человек",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Византийский император 1081–1118 годов. Его дочь Анна написала подробную историю его правления.\n\nИконография: Миниатюра XII века. Изображение отражает историческую художественную традицию, но не гарантирует портретного сходства.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Византийская империя",
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/List_of_Byzantine_emperors",
+            "name": "Byzantine emperors"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Справочный статус",
+          "value": "византийский император, герой «Алексиады»",
+          "source": {
+            "kind": "url",
+            "url": "https://www.cambridge.org/core/books/abs/guide-to-byzantine-historical-writing/anna-komnene/8FE3195F7A5801EDC834EBEA2A9AC07B",
+            "name": "Cambridge University Press — Anna Komnene’s Alexiad"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1081,
+            "end": 1118
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikipedia.org/wiki/List_of_Byzantine_emperors",
+            "name": "Byzantine emperors"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Византия"
+      ],
+      "images": [
+        {
+          "file": "media/ruler_alexios_i_komnenos.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexios_I_Komnenos.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "«Алексиада»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Византийский исторический труд о правлении Алексея I Комнина, написанный его дочерью Анной в середине XII века.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "type": "Человек",
+            "name": "Анна Комнина"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.cambridge.org/core/books/abs/guide-to-byzantine-historical-writing/anna-komnene/8FE3195F7A5801EDC834EBEA2A9AC07B",
+            "name": "Cambridge University Press — Anna Komnene’s Alexiad"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Византия",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "«Поликратик»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Трактат 1159 года о нравственности власти, придворной жизни и устройстве политического сообщества.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "type": "Человек",
+            "name": "Иоанн Солсберийский"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://plato.stanford.edu/entries/medieval-political/",
+            "name": "Stanford Encyclopedia — Medieval Political Philosophy"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "«Декрет» (свод церковного права)",
+      "type": "Книга",
+      "aliases": [
+        "«Декрет Грациана»"
+      ],
+      "externalIds": {},
+      "description": "Около 1140 года Грациан составил влиятельный свод канонического права, сопоставлявший и согласовывавший противоречивые церковные нормы. Этот метод работы с текстами стал характерным для правовых школ XII века, в том числе Болоньи. Не путать дату составления с возрастом позднейших рукописей.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Составитель произведения",
+          "value": {
+            "type": "Человек",
+            "name": "Грациан"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.loc.gov/item/2021668099/",
+            "name": "Library of Congress — Gratian’s Decretum"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Культура и наука"
+      ],
+      "images": [
+        {
+          "file": "media/century12-012.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decretum_Gratiani%2C_Biblioth%C3%A8que_Ceccano.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "«Четыре книги сентенций»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Учебник богословия XII века, ставший ключевым текстом средневековой схоластики.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "type": "Человек",
+            "name": "Пётр Ломбардский"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peter_Lombard",
+            "name": "1911 Britannica — Peter Lombard"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "«Ланселот, или Рыцарь телеги»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Французский стихотворный рыцарский роман о Ланселоте и куртуазной любви, написанный в XII веке.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "type": "Человек",
+            "name": "Кретьен де Труа"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://www.larousse.fr/dictionnaires/college/Chr%C3%A9tien_de_Troyes/7827",
+            "name": "Larousse — Chrétien de Troyes"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "«Персеваль, или Повесть о Граале»",
+      "type": "Книга",
+      "aliases": [],
+      "externalIds": {},
+      "description": "Незавершённый рыцарский роман конца XII века, оказавший большое влияние на развитие сюжетов Святого Грааля.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Автор произведения",
+          "value": {
+            "type": "Человек",
+            "name": "Кретьен де Труа"
+          },
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Perceval",
+            "name": "1911 Britannica — Perceval and the Grail romance"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Культура и наука"
+      ],
+      "images": [
+        {
+          "file": "media/century12-013.webp",
+          "role": "primary",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perceval-arrives-at-grail-castle-bnf-fr-12577-f18v-1330-detail.jpg",
+          "license": "Public domain",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Анархия в Англии: борьба за престол",
+      "type": "Событие",
+      "aliases": [
+        "Английская Анархия",
+        "The Anarchy",
+        "Война Стефана и Матильды"
+      ],
+      "externalIds": {},
+      "description": "После смерти Генриха I в 1135 году английский престол занял Стефан Блуаский, хотя права на корону заявляла дочь Генриха Матильда. С 1139 года противостояние переросло в гражданскую войну, ослабившую королевскую власть. По соглашению 1153 года Стефан сохранил престол, но признал наследником сына Матильды — будущего Генриха II.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1135,
+            "end": 1153
+          },
+          "sources": [
+            {
+              "kind": "url",
+              "url": "https://www.royal.uk/stephen-and-matilda",
+              "name": "The Royal Family — Stephen and Matilda"
+            },
+            {
+              "kind": "url",
+              "url": "https://the-past.com/feature/the-anarchy-the-first-english-civil-war-1135-1153/",
+              "name": "The Past — The Anarchy: the first English civil war"
+            }
+          ],
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Англия"
+      ],
+      "images": []
+    },
+    {
+      "name": "Англо-нормандское вторжение и закрепление власти в Ирландии",
+      "type": "Событие",
+      "aliases": [
+        "Англо-нормандское завоевание Ирландии",
+        "Anglo-Norman invasion of Ireland"
+      ],
+      "externalIds": {},
+      "description": "В 1169 году англо-нормандские воины высадились в Ирландии по приглашению изгнанного правителя Лейнстера. Генрих II прибыл на остров в 1171 году и подчинил своему влиянию часть завоевателей и местных правителей. В 1177 году он пожаловал сыну Иоанну титул лорда Ирландии. Это был ранний этап длительной экспансии, а не завоевание всего острова.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1169,
+            "end": 1177
+          },
+          "sources": [
+            {
+              "kind": "url",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781444338232.wbeow024",
+              "name": "Encyclopedia of War — Anglo-Norman invasion of Ireland"
+            },
+            {
+              "kind": "url",
+              "url": "https://www.newworldencyclopedia.org/entry/Norman_invasion_of_Ireland",
+              "name": "New World Encyclopedia — Norman invasion of Ireland"
+            }
+          ],
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Ирландия"
+      ],
+      "images": []
+    },
+    {
+      "name": "Вормсский конкордат",
+      "type": "Событие",
+      "aliases": [
+        "Concordat of Worms"
+      ],
+      "externalIds": {},
+      "description": "Император Генрих V отказался назначать епископов через вручение кольца и посоха: духовная должность должна была даваться по церковным правилам. При этом император сохранял влияние на выборы и передачу светских владений. Компромисс 1122 года завершил главный этап борьбы за инвеституру и разграничил полномочия папства и имперской власти.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1122,
+          "source": {
+            "kind": "url",
+            "url": "https://avalon.law.yale.edu/medieval/inv16.asp",
+            "name": "Yale Law School, текст Вормсского конкордата"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Провозглашение Сицилийского королевства",
+      "type": "Событие",
+      "aliases": [
+        "Создание Сицилийского королевства"
+      ],
+      "externalIds": {},
+      "description": "В 1130 году норманнский правитель Рожер II получил королевский титул и был коронован в Палермо. Сицилия и владения норманнов на юге Италии стали ядром единого королевства. Сицилийский двор позднее прославился сочетанием латинских, греческих и арабских культурных традиций.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1130,
+          "source": {
+            "kind": "url",
+            "url": "https://www.britannica.com/biography/Roger-II",
+            "name": "Encyclopaedia Britannica — Roger II"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Династическое объединение Арагона и Барселоны",
+      "type": "Событие",
+      "aliases": [
+        "Соглашение Петронилы и Рамона Беренгера IV"
+      ],
+      "externalIds": {},
+      "description": "Король Арагона Рамиро II обручил дочь Петронилу с графом Барселоны Рамоном Беренгером IV и передал ему управление королевством. Брак состоялся позднее; это не было немедленным слиянием законов и учреждений двух территорий. Соглашение стало основой будущей Арагонской короны.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1137,
+          "source": {
+            "kind": "url",
+            "url": "https://patrimoni.gencat.cat/en/catalunyapaisdarxius/digital-resource/resource/document/el-rei-ramir-ii-darago-dona-la-seva-filla-peronella-com-a-esposa-al-comte-de-barcelona-ramon-berenguer-iv-juntament-amb-tot-el-regne-darago/",
+            "name": "Archive of the Crown of Aragon — соглашение 1137 года"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Папское признание Португальского королевства",
+      "type": "Событие",
+      "aliases": [
+        "Булла Manifestis Probatum",
+        "Manifestis Probatum"
+      ],
+      "externalIds": {},
+      "description": "Афонсу Энрикеш укрепил самостоятельность Португалии, признанную в отношениях с Леоном ещё соглашением 1143 года. В 1179 году папа Александр III официально признал его королём и подтвердил королевский статус Португалии. Это важный этап международного утверждения нового государства, а не единственный момент его возникновения.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1179,
+          "source": {
+            "kind": "url",
+            "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/papacy-and-the-establishment-of-the-kingdoms-of-jerusalem-sicily-and-portugal-twelfthcentury-papal-political-thought-on-incipient-kingship/C1C5F8F8DF68F33F0DF642133085379F",
+            "name": "Cambridge Core — признание королевства Португалии"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Ассиза Кларендона",
+      "type": "Событие",
+      "aliases": [
+        "Assize of Clarendon"
+      ],
+      "externalIds": {},
+      "description": "Генрих II ввёл общеанглийскую процедуру расследования тяжких преступлений: присяжные местные жители под клятвой называли подозреваемых королевским судьям. Это усилило королевское правосудие и стало одной из предпосылок развития английской системы присяжных. Не путать с Кларендонскими постановлениями 1164 года о правах церкви.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1166,
+          "source": {
+            "kind": "url",
+            "url": "https://sourcebooks.web.fordham.edu/source/aclarendon.asp",
+            "name": "Fordham — Assize of Clarendon 1166"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Мириокефале",
+      "type": "Событие",
+      "aliases": [
+        "Myriokephalon",
+        "Битва при Мириокефалоне"
+      ],
+      "externalIds": {},
+      "description": "Византийская армия Мануила I Комнина, двигавшаяся против сельджукского султаната Рума, попала в засаду в горном проходе и потерпела поражение. Войско не было полностью уничтожено, но поход сорвался. Неудача показала пределы византийского наступления в центральной Анатолии.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1176,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Manuel_I.,_Comnenus",
+            "name": "Britannica — Мануил I Комнин"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Восстание Асеня и Петра",
+      "type": "Событие",
+      "aliases": [
+        "Uprising of Asen and Peter"
+      ],
+      "externalIds": {},
+      "description": "Братья Асень и Пётр подняли восстание против византийской власти на Балканах. Война 1185–1187 годов привела к восстановлению независимого Болгарского государства, известного как Второе Болгарское царство. Дата 1185 обозначает начало восстания, а не окончание войны.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1185,
+          "source": {
+            "kind": "url",
+            "url": "https://www.czasopisma.uni.lodz.pl/sceranea/article/view/5496",
+            "name": "Studia Ceranea — Uprising of Peter and Asen (1185–1186)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Свержение Андроника I и приход династии Ангелов",
+      "type": "Событие",
+      "aliases": [
+        "Падение династии Комнинов в Константинополе"
+      ],
+      "externalIds": {},
+      "description": "Против жестокого правления византийского императора Андроника I Комнина вспыхнуло восстание в Константинополе. Андроник был свергнут, императором стал Исаак II Ангел. Смена династии завершила правление Комнинов в столице и произошла на фоне усиливавшегося политического кризиса империи.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1185,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Andronicus_I",
+            "name": "Encyclopaedia Britannica — Андроник I"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Завоевание Сицилии Генрихом VI",
+      "type": "Событие",
+      "aliases": [
+        "Henry VI conquest of Sicily"
+      ],
+      "externalIds": {},
+      "description": "Император Генрих VI предъявил права на Сицилийское королевство через супругу Констанцию, наследницу норманнской династии. В 1194 году его войска заняли королевство, и он короновался в Палермо. Сицилийская корона перешла к Гогенштауфенам и оказалась связана с императорской властью.",
+      "completeProperties": [],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1194,
+          "source": {
+            "kind": "url",
+            "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Henry_VI._(Roman_emperor)",
+            "name": "Encyclopaedia Britannica — Генрих VI"
+          },
+          "verification": "verified"
+        }
+      ],
+      "tags": [
+        "XII век",
+        "Европа"
+      ],
+      "images": []
+    },
+    {
+      "name": "Герард Кремонский",
+      "type": "Человек",
+      "aliases": [
+        "Gerard of Cremona",
+        "Gherardo da Cremona"
+      ],
+      "externalIds": {},
+      "description": "Переводчик XII века, работавший в Толедо. Переводил научные труды с арабского на латынь, в том числе «Альмагест» Птолемея. Его работа помогла распространению математических, астрономических и медицинских знаний в латинской Европе. Конкретная дата перевода «Альмагеста» точно неизвестна.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "Леонин",
+      "type": "Человек",
+      "aliases": [
+        "Léonin",
+        "Leoninus",
+        "Magister Leoninus"
+      ],
+      "externalIds": {},
+      "description": "Композитор школы парижского Нотр-Дама, связанный с развитием записанного двухголосного органума во второй половине XII века. Его деятельность стала важным этапом истории европейской полифонии. Многоголосие существовало и раньше: Леонин не был единоличным «изобретателем» многоголосной музыки.",
+      "completeProperties": [],
+      "facts": [],
+      "tags": [
+        "XII век",
+        "Европа",
+        "Музыка",
+        "Культура и наука"
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Катване",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Каракитайское войско Елюй Даши разгромило силы сельджукского султана Санджара. Победа изменила соотношение сил в Мавераннахре и ослабила сельджукское влияние в регионе.",
+      "tags": [
+        "XII век",
+        "Всемирная история",
+        "Центральная Азия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1141,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Qatwan",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Qatwan"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Марракеша Альмохадами",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Альмохады захватили столицу Альморавидов и утвердили новую династию в Марокко. В дальнейшем их власть распространилась на значительную часть Магриба и мусульманской Испании.",
+      "tags": [
+        "XII век",
+        "Всемирная история",
+        "Северная Африка"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1147,
+          "source": {
+            "kind": "url",
+            "name": "Almohad Caliphate",
+            "url": "https://en.wikipedia.org/wiki/Almohad_Caliphate"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Падение Фатимидского халифата",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Саладин прекратил власть Фатимидов в Египте и признал духовный авторитет аббасидского халифа. Египет стал основой державы Айюбидов, сыгравшей важную роль на Ближнем Востоке.",
+      "tags": [
+        "XII век",
+        "Всемирная история",
+        "Египет"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1171,
+          "source": {
+            "kind": "url",
+            "name": "Fatimid Caliphate",
+            "url": "https://en.wikipedia.org/wiki/Fatimid_Caliphate"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Хаттине",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Саладин разгромил войско Иерусалимского королевства. Победа открыла путь к взятию Иерусалима и стала одним из главных поводов Третьего крестового похода.",
+      "tags": [
+        "XII век",
+        "Всемирная история",
+        "Ближний Восток"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1187,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Hattin",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Вторая битва при Тараине",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Мухаммад Гури победил войско Притхвираджа III. Результат открыл путь к расширению власти Гуридов в Северной Индии; Делийский султанат возник позднее, в 1206 году.",
+      "tags": [
+        "XII век",
+        "Всемирная история",
+        "Индия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1192,
+          "source": {
+            "kind": "url",
+            "name": "Second Battle of Tarain",
+            "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Tarain"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Воцарение Джаявармана VII",
+      "type": "Событие",
+      "aliases": [],
+      "description": "Новый кхмерский правитель восстановил власть после кризиса и войны с Чампой. Его эпоха связана с Ангкор-Тхомом, Байоном, дорожной сетью и буддийским покровительством.",
+      "tags": [
+        "XII век",
+        "Всемирная история",
+        "Камбоджа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1181,
+          "source": {
+            "kind": "url",
+            "name": "Jayavarman VII",
+            "url": "https://www.jstage.jst.go.jp/article/ibk1952/14/1/14_1_417/_pdf/-char/en"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "deck": {
+    "name": "XII век — Всемирная история",
+    "description": "Опорные знания XII века: даты и периоды, правители, важные произведения, яркие факты и короткие вопросы о технологиях. Дополнение: ключевые события Азии, Африки и Америки; европейская основа сохранена. Российский раздел не расширен.",
+    "members": [
+      {
+        "name": "Освящение хора аббатства Сен-Дени",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Лиссабона португальцами и крестоносцами",
+        "type": "Событие"
+      },
+      {
+        "name": "Брак Генриха Плантагенета с Алиенорой Аквитанской",
+        "type": "Событие"
+      },
+      {
+        "name": "Вступление Генриха II на английский престол",
+        "type": "Событие"
+      },
+      {
+        "name": "Формирование Ломбардской лиги",
+        "type": "Событие"
+      },
+      {
+        "name": "Убийство Томаса Бекета",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Леньяно",
+        "type": "Событие"
+      },
+      {
+        "name": "Констанцский мир",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Эдессы войсками Занги",
+        "type": "Событие"
+      },
+      {
+        "name": "Второй крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Неудачная осада Дамаска крестоносцами",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Иерусалима Саладином",
+        "type": "Событие"
+      },
+      {
+        "name": "Третий крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Акры крестоносцами",
+        "type": "Событие"
+      },
+      {
+        "name": "Яффское соглашение",
+        "type": "Событие"
+      },
+      {
+        "name": "Первое летописное упоминание Москвы",
+        "type": "Событие"
+      },
+      {
+        "name": "Дидгорская битва",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Тбилиси Давидом IV",
+        "type": "Событие"
+      },
+      {
+        "name": "Создание чжурчжэньской империи Цзинь",
+        "type": "Событие"
+      },
+      {
+        "name": "Падение империи Ляо",
+        "type": "Событие"
+      },
+      {
+        "name": "Падение Северной Сун и пленение императоров",
+        "type": "Событие"
+      },
+      {
+        "name": "Смута Хогэн",
+        "type": "Событие"
+      },
+      {
+        "name": "Война Гэмпэй",
+        "type": "Событие"
+      },
+      {
+        "name": "Морская битва при Данноура",
+        "type": "Событие"
+      },
+      {
+        "name": "Присвоение Ёритомо титула сёгуна",
+        "type": "Событие"
+      },
+      {
+        "name": "Генрих II Плантагенет",
+        "type": "Человек"
+      },
+      {
+        "name": "Томас Бекет",
+        "type": "Человек"
+      },
+      {
+        "name": "Сугерий",
+        "type": "Человек"
+      },
+      {
+        "name": "Стефан Блуаский",
+        "type": "Человек"
+      },
+      {
+        "name": "Ричард I Львиное Сердце",
+        "type": "Человек"
+      },
+      {
+        "name": "Филипп II Август",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих I Барбаросса",
+        "type": "Человек"
+      },
+      {
+        "name": "Саладин",
+        "type": "Человек"
+      },
+      {
+        "name": "Давид IV Строитель",
+        "type": "Человек"
+      },
+      {
+        "name": "Минамото-но Ёритомо",
+        "type": "Человек"
+      },
+      {
+        "name": "Хильдегарда Бингенская",
+        "type": "Человек"
+      },
+      {
+        "name": "Ангкор-Ват",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Базилика Сен-Дени (готический хор)",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Географ Рожера II, поместивший юг сверху карты",
+        "type": "Биографический эпизод"
+      },
+      {
+        "name": "Император, утонувший во время Третьего крестового похода",
+        "type": "Биографический эпизод"
+      },
+      {
+        "name": "Битва при Теншбре",
+        "type": "Событие"
+      },
+      {
+        "name": "Гибель «Белого корабля»",
+        "type": "Событие"
+      },
+      {
+        "name": "Начало строительства собора Парижской Богоматери",
+        "type": "Событие"
+      },
+      {
+        "name": "Кларендонские постановления",
+        "type": "Событие"
+      },
+      {
+        "name": "Разгром и разграбление Киева княжеской коалицией",
+        "type": "Событие"
+      },
+      {
+        "name": "Мятеж сыновей Генриха II",
+        "type": "Событие"
+      },
+      {
+        "name": "Третий Латеранский собор",
+        "type": "Событие"
+      },
+      {
+        "name": "Морис де Сюлли",
+        "type": "Человек"
+      },
+      {
+        "name": "Владимир Мономах",
+        "type": "Человек"
+      },
+      {
+        "name": "Андрей Боголюбский",
+        "type": "Человек"
+      },
+      {
+        "name": "Тамара Великая",
+        "type": "Человек"
+      },
+      {
+        "name": "Рожер II Сицилийский",
+        "type": "Человек"
+      },
+      {
+        "name": "Юрий Долгорукий",
+        "type": "Человек"
+      },
+      {
+        "name": "Афонсу I",
+        "type": "Человек"
+      },
+      {
+        "name": "Генрих I Английский",
+        "type": "Человек"
+      },
+      {
+        "name": "«История королей Британии»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Путеводитель растерянных»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Мишне Тора»",
+        "type": "Книга"
+      },
+      {
+        "name": "Собор Парижской Богоматери",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Андалусский философ — комментатор Аристотеля",
+        "type": "Биографический эпизод"
+      },
+      {
+        "name": "Философ — возлюбленный Элоизы, автор «Истории бедствий»",
+        "type": "Биографический эпизод"
+      },
+      {
+        "name": "Изгнание князя Всеволода из Новгорода",
+        "type": "Событие"
+      },
+      {
+        "name": "Неудачный поход Игоря Святославича против половцев",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Аларкосе",
+        "type": "Событие"
+      },
+      {
+        "name": "Заключение Шаосинского мира между Южной Сун и Цзинь",
+        "type": "Событие"
+      },
+      {
+        "name": "Уоллингфордское соглашение о наследовании английской короны",
+        "type": "Событие"
+      },
+      {
+        "name": "Разгром Милана войсками Фридриха Барбароссы",
+        "type": "Событие"
+      },
+      {
+        "name": "Мануил I Комнин",
+        "type": "Человек"
+      },
+      {
+        "name": "Александр III",
+        "type": "Человек"
+      },
+      {
+        "name": "Тайра-но Киёмори",
+        "type": "Человек"
+      },
+      {
+        "name": "Иннокентий III",
+        "type": "Человек"
+      },
+      {
+        "name": "«Алексиада»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Поликратик»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Декрет» (свод церковного права)",
+        "type": "Книга"
+      },
+      {
+        "name": "«Четыре книги сентенций»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Ланселот, или Рыцарь телеги»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Персеваль, или Повесть о Граале»",
+        "type": "Книга"
+      },
+      {
+        "name": "Шартрский собор",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "«Книга Рожера»",
+        "type": "Книга"
+      },
+      {
+        "name": "Иоанн Безземельный",
+        "type": "Человек"
+      },
+      {
+        "name": "Людовик VII",
+        "type": "Человек"
+      },
+      {
+        "name": "Игорь Святославич",
+        "type": "Человек"
+      },
+      {
+        "name": "Алексей I Комнин",
+        "type": "Человек"
+      },
+      {
+        "name": "Анархия в Англии: борьба за престол",
+        "type": "Событие"
+      },
+      {
+        "name": "Англо-нормандское вторжение и закрепление власти в Ирландии",
+        "type": "Событие"
+      },
+      {
+        "name": "Вормсский конкордат",
+        "type": "Событие"
+      },
+      {
+        "name": "Провозглашение Сицилийского королевства",
+        "type": "Событие"
+      },
+      {
+        "name": "Династическое объединение Арагона и Барселоны",
+        "type": "Событие"
+      },
+      {
+        "name": "Папское признание Португальского королевства",
+        "type": "Событие"
+      },
+      {
+        "name": "Ассиза Кларендона",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Мириокефале",
+        "type": "Событие"
+      },
+      {
+        "name": "Восстание Асеня и Петра",
+        "type": "Событие"
+      },
+      {
+        "name": "Свержение Андроника I и приход династии Ангелов",
+        "type": "Событие"
+      },
+      {
+        "name": "Завоевание Сицилии Генрихом VI",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Катване",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Марракеша Альмохадами",
+        "type": "Событие"
+      },
+      {
+        "name": "Падение Фатимидского халифата",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Хаттине",
+        "type": "Событие"
+      },
+      {
+        "name": "Вторая битва при Тараине",
+        "type": "Событие"
+      },
+      {
+        "name": "Воцарение Джаявармана VII",
+        "type": "Событие"
+      }
+    ],
+    "learning": {
+      "properties": [
+        "Год события",
+        "Период события",
+        "Государство правления",
+        "Церковная должность",
+        "Военно-политическая должность",
+        "Связанная личность",
+        "Автор произведения",
+        "Составитель произведения",
+        "Инициатор строительства",
+        "Инициатор перестройки",
+        "Правитель-покровитель строительства",
+        "Период правления",
+        "Период титулярного соправительства",
+        "Период понтификата",
+        "Историческая тема произведения"
+      ],
+      "imageRecognition": true
+    }
+  }
+}

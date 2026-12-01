@@ -14,12 +14,23 @@ import {parseV3} from '../src/lib/engi/import/schema-v3';
 import {buildImportPlan} from '../src/lib/engi/import/semantic-merge';
 import type {Bundle} from '../src/lib/engi/types';
 import {intervals} from './helpers-intervals';
+import {composeUnit} from '../src/lib/engi/session/composer';
+import {createStudyCoreService} from '../src/services/study-core-service';
 
 function fixture():Bundle{
  const entries=[['kennedy','presidency',1961,1963],['kennedy','senate',1953,1960],['ussr','existence',1922,1991],['vietnam','event',1955,1975],['ww2','event',1939,1945]] as const;
  return {entities:[['kennedy','Джон Кеннеди','person'],['ussr','СССР','country'],['vietnam','Война во Вьетнаме','event'],['ww2','Вторая мировая война','event']].map(([id,name,type])=>({id,name,type,aliases:[],externalIds:{}})),facts:entries.map(([entityId,key,start,end],n)=>({id:'fact'+n,entityId,key,valueKind:'date',dateStart:start+'-01-01',dateEnd:end+'-12-31',datePrecision:'range',source:{kind:'manual',name:'test'},verification:'verified'})),properties:[['presidency','Период президентских полномочий','Президентство'],['senate','Работа в Сенате','Работа в Сенате'],['existence','Период существования','Период существования'],['event','Даты события','Даты события']].map(([id,name,shortName])=>({id,name,shortName,valueKind:'date',cardinality:'one',learnable:true,learning:{recallReveal:'off'}})),media:[],tags:[],entityTags:[],missing:[],unresolved:[]};
 }
 function proposals(b:Bundle){const enabled=canonicalTargets(b).map(i=>triagedMemory(i,'red','s',0));return {enabled,ready:goalProposalPool(b,enabled,'all','choice').proposals};}
+
+test('preparing an ordinary period question cannot invalidate an unchanged bands quiz',async()=>{
+ const b=intervals(),{enabled,ready}=proposals(b),bands=buildIntervalGroup(b,ready,[],393)!,direct=composeUnit(b,enabled.find(m=>m.id===bands.items[0].targetId)!,'all','choice')!,a=compileTaskContract(b,bands),c=compileTaskContract(b,direct),key='property:'+b.properties![0].id;
+ assert.equal(a.contentRevisions[key],c.contentRevisions[key],'Content revision for the same property must not depend on task format');
+ const renamed=structuredClone(b);renamed.properties![0].shortName='New display label';assert.notDeepEqual(taskContentRevisions(renamed,bands,a),a.contentRevisions,'Bands still depend on the displayed period label');assert.deepEqual(taskContentRevisions(renamed,direct,c),c.contentRevisions,'A display-only label does not change a direct period answer');
+ const d=new EngiDB('band-revision-interleave-'+crypto.randomUUID());try{
+  const core=createStudyCoreService(d);await core.setContentRevisions(a.contentRevisions);await core.open(a,bands.id,new Date(0));await core.setContentRevisions(c.contentRevisions);await core.open(c,direct.id,new Date(1));assert.equal(a.response.kind,'mapping');if(a.response.kind!=='mapping')throw Error('Expected mapping');const first=a.response.bindings[0],answer=await core.submitPair(bands.id,first.responseKey,first.expected,'first',new Date(2));assert(answer.pair.correct);assert.equal(c.response.kind,'choice');if(c.response.kind!=='choice')throw Error('Expected choice');const result=await core.submit(direct.id,c.response.expected,new Date(3));assert.equal(result.phase,'submitted');assert(result.results?.every(r=>r.correct));
+ }finally{d.close();await d.delete();}
+});
 
 test('guided phone groups mix custom fields, keep five facts and distinguish two periods of one object',()=>{
  const b=fixture(),{ready}=proposals(b),t=buildIntervalGroup(b,ready,[],300)!;

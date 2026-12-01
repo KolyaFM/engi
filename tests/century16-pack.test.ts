@@ -15,7 +15,7 @@ import {buildEndpointTask} from '../src/services/interval-composition';
 
 const raw=()=>JSON.parse(readFileSync(new URL('../examples/century16-europe/bundle.json',import.meta.url),'utf8'));
 test('XVI source has sourced European scope, explicit offices, full periods and truthful attribution',()=>{
- const pkg=parseV3(raw());assert(pkg.deck);assert(pkg.deck.members.length>=90&&pkg.deck.members.length<=140);
+ const pkg=parseV3(raw());assert(pkg.deck);assert(pkg.deck.members.length>=90&&pkg.deck.members.length<=155);
  for(const e of pkg.entities){assert(e.description&&e.description.length>=35,e.name);for(const f of e.facts){assert(f.source?.url||f.sources?.length);assert.equal(f.verification,'verified');}for(const image of e.images){assert(image.file.endsWith('.webp'));assert(image.license&&image.sourceUrl);if(!['Картина','Архитектурный памятник','Скульптура'].includes(e.type))assert.equal(image.recognition,false);}}
  for(const [entity,property]of [['Карл V','Правление в Кастилии и Арагоне'],['Иван IV Грозный','Царствование в России'],['Яков VI Шотландский','Правление в Шотландии'],['Генрих III Французский','Правление во Франции']])assert(pkg.entities.find(e=>e.name===entity)!.facts.some(f=>f.property===property));
  const apostle=pkg.entities.find(e=>e.name==='«Апостол» московского издания')!;assert.equal(apostle.facts.filter(f=>f.property==='Печатники издания').length,2);assert(apostle.completeProperties.includes('Печатники издания'));

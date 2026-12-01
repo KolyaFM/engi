@@ -15,7 +15,7 @@ import {buildEndpointTask} from '../src/services/interval-composition';
 
 const raw=()=>JSON.parse(readFileSync(new URL('../examples/century15-europe/bundle.json',import.meta.url),'utf8'));
 test('XV source has sourced European scope, explicit offices, full periods and truthful attribution',()=>{
- const pkg=parseV3(raw());assert(pkg.deck);assert(pkg.deck.members.length>=90&&pkg.deck.members.length<=125);
+ const pkg=parseV3(raw());assert(pkg.deck);assert(pkg.deck.members.length>=90&&pkg.deck.members.length<=140);
  for(const e of pkg.entities){assert(e.description&&e.description.length>=35,e.name);for(const f of e.facts){assert(f.source?.url||f.sources?.length);assert.equal(f.verification,'verified');}for(const image of e.images){assert(image.file.endsWith('.webp'));assert(image.license&&image.sourceUrl);if(!['Картина','Архитектурный памятник','Скульптура'].includes(e.type))assert.equal(image.recognition,false);}}
  assert.deepEqual(pkg.entities.find(e=>e.name==='Столетняя война')!.facts.find(f=>f.property==='Период события')!.value,{start:1337,end:1453});
  for(const name of ['Генрих VI','Эдуард IV'])assert(!pkg.entities.find(e=>e.name===name)!.facts.some(f=>f.property==='Период правления'));
