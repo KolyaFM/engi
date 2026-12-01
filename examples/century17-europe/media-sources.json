@@ -1,0 +1,702 @@
+[
+  {
+    "entity": "«Дон Кихот»",
+    "file": "media/asset-1.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg",
+    "license": "Public domain; Juan de la Cuesta; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Title_page_first_edition_Don_Quijote.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Title_page_first_edition_Don_Quijote.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Juan de la Cuesta",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "See w:Juan de la Cuesta",
+    "dimensions": [
+      748,
+      1200
+    ],
+    "sha256": "2a4046220fcf871f1f853e240c03d30d19a4356f89ab3b569ca0a392babf5d43"
+  },
+  {
+    "entity": "«Рассуждение о методе»",
+    "file": "media/asset-2.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Descartes_Discours_de_la_Methode.jpg",
+    "license": "Public domain; Ian Maire; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Descartes_Discours_de_la_Methode.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Descartes_Discours_de_la_Methode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Ian Maire",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page of the first edition of René Descartes ' Discourse on Method",
+    "dimensions": [
+      429,
+      584
+    ],
+    "sha256": "a2f84bc9d2d249087cba20bcc693678d7170867abfb135f3f7b26d6073f02108"
+  },
+  {
+    "entity": "«Левиафан»",
+    "file": "media/asset-3.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg",
+    "license": "Public domain; Abraham Bosse; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Leviathan_frontispiece_cropped_British_Museum.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Leviathan_frontispiece_cropped_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Abraham Bosse",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "From the British Museum: Title-page to Hobbes's 'Leviathan' (London: Andrew Cooke, 1651): an allegory of governance and the nature of civil and ecclesiastical authority. A crowned man whose body is made of numerous human bodies, emerges from a mountain at the foot of which is a city, holding a sword in his right hand and a crozier in in left hand; below is the title inscribed on a tapestry and surrounded by ten framed allegories: castle, crown, cannon, military trophies, battle on the left, church, bishop mitre, thunder, inscribed trident and forks, and assembly of magistrates;. 1651",
+    "dimensions": [
+      778,
+      1200
+    ],
+    "sha256": "2b4e4e879aaf2e966d456e1bbd85e0e7be9879a06867ea5b71dd913343ca63e5"
+  },
+  {
+    "entity": "«Этика»",
+    "file": "media/asset-4.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spinoza_Ethica.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Spinoza_Ethica.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Spinoza_Ethica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Spinoza's Ethica .",
+    "dimensions": [
+      846,
+      1200
+    ],
+    "sha256": "1b83fa95549351860788fecdcf3d61f9d4d359e6901601473c2cc2fbfaba3dd0"
+  },
+  {
+    "entity": "«Опыт о человеческом разумении»",
+    "file": "media/asset-5.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Locke_Essay_1690.jpg",
+    "license": "Public domain; The original uploader was Olaf Simons at German Wikipedia .; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Locke_Essay_1690.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Locke_Essay_1690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "The original uploader was Olaf Simons at German Wikipedia .",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "An Essay concerning Humane Understanding in four books (1690) by John Locke (1632-1704)",
+    "dimensions": [
+      434,
+      775
+    ],
+    "sha256": "80b3d887deaed97c2c6e8a00ab51c2fb54a61b4e3a1ada3cc5e7f66e013d5316"
+  },
+  {
+    "entity": "«Мысли»",
+    "file": "media/asset-6.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pascal_-_Pens%C3%A9es,_2e_%C3%A9dition_G._Desprez,_1670.djvu",
+    "license": "Public domain; Blaise Pascal; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Pascal_-_Pensées,_2e_édition_G._Desprez,_1670.djvu",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Pascal_-_Pens%C3%A9es%2C_2e_%C3%A9dition_G._Desprez%2C_1670.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Blaise Pascal",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "edition with an error of page numbers",
+    "dimensions": [
+      500,
+      878
+    ],
+    "sha256": "e7980bc9b2964124abe60e85575da361cba99d5b29ddc135b7b830e1b12fd75e"
+  },
+  {
+    "entity": "«Математические начала натуральной философии»",
+    "file": "media/asset-7.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newton%27s_Principia_title_page.png",
+    "license": "Public domain; The original uploader was Zhaladshar at English Wikisource .; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Newton's_Principia_title_page.png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Newton%27s_Principia_title_page.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "The original uploader was Zhaladshar at English Wikisource .",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page of the 1687 first edition of Philosophiae Naturalis Principia Mathematica , by Isaac Newton . PHILOSOPHIÆ NATURALIS PRINCIPIA MATHEMATICA. Autore IS. NEWTON, Trin. Coll. Cantab. Soc. Matheseos Professore Lucasiano , & Societatis Regalis Sodali . IMPRIMATUR . S. PEPYS , Reg. Soc. PRÆSES. Julii 5. 1686. LONDINI , Jussu Societatis Regiæ ac Typis Josephi Streater. Prostat apud plures Bibliopolas . Anno MDCLXXXVII .",
+    "dimensions": [
+      866,
+      1200
+    ],
+    "sha256": "4441ce1e9141f65c31ad6e076bfd2d7a9b0746fb36405b1316d3b7f6c08a96d6"
+  },
+  {
+    "entity": "«Диалог о двух главнейших системах мира»",
+    "file": "media/asset-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileos_Dialogue_Title_Page.png",
+    "license": "Public domain; Giovanni Battista Landini; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Galileos_Dialogue_Title_Page.png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Galileos_Dialogue_Title_Page.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Giovanni Battista Landini",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Frontispiece (by Stefan Della Bella) and title page of Galileo Galilei's Dialogue Concerning the Two Chief World Systems , published by Giovanni Battista Landini in 1632 in Florence.",
+    "dimensions": [
+      1200,
+      875
+    ],
+    "sha256": "844a6ccbb35e3a2d90acf916567c5d7e8507a091c1c3311a05621a98fe708487"
+  },
+  {
+    "entity": "«Потерянный рай»",
+    "file": "media/asset-9.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houghton_EC65.M6427P.1667aa_-_Paradise_Lost,_1667.jpg",
+    "license": "Public domain; John Milton; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Houghton_EC65.M6427P.1667aa_-_Paradise_Lost,_1667.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Houghton_EC65.M6427P.1667aa_-_Paradise_Lost%2C_1667.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "John Milton",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page of Paradise Lost , London: 1667, by John Milton (1608-1674).",
+    "dimensions": [
+      763,
+      1200
+    ],
+    "sha256": "58171331df44f126abb3297964a91e61ba4f7a3ffb977745fdd8e4e53fe795d7"
+  },
+  {
+    "entity": "«Тартюф»",
+    "file": "media/asset-10.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tartuffe.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Tartuffe.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tartuffe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      512,
+      870
+    ],
+    "sha256": "15fb6c89895eeb71bf483462a49e16d25fe99a3f1aa158358aa0b704295ddfb1"
+  },
+  {
+    "entity": "«Логика Пор-Рояля»",
+    "file": "media/asset-11.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:17380000-Port_Royal-Logic-Title.jpg",
+    "license": "Public domain; published anonymously, Antoine Arnauld and Pierre Nicole have been identified as editors, it is; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "17380000-Port_Royal-Logic-Title.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/17380000-Port_Royal-Logic-Title.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "published anonymously, Antoine Arnauld and Pierre Nicole have been identified as editors, it is believed that Blaise Pascal has contributed parts of the text.",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Seventh, 1738, edition of Port-Royal Logic .",
+    "dimensions": [
+      691,
+      1200
+    ],
+    "sha256": "c70ad75cd3ca6d3fe6aea4988d0312e1b246db5e76e8035539fa39c207a168ca"
+  },
+  {
+    "entity": "Версальский дворец",
+    "file": "media/asset-12.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+    "license": "CC BY-SA 3.0; ToucanWings; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Versailles_Palace_(FRA)_–_Equestrian_Olympic_Venue.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "ToucanWings",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Aerial view of the Palace of Versailles , France",
+    "dimensions": [
+      1200,
+      628
+    ],
+    "sha256": "5291e9322311fb04ddc3d64f39e5d40fe378e69fdb2c586d94b32e9eb8d4366d"
+  },
+  {
+    "entity": "Дом инвалидов",
+    "file": "media/asset-13.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_des_Invalides_from_the_Eiffel_Tower,_23_July_2009.jpg",
+    "license": "CC BY 2.0; CaBLe27; https://creativecommons.org/licenses/by/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Hôtel_des_Invalides_from_the_Eiffel_Tower,_23_July_2009.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/H%C3%B4tel_des_Invalides_from_the_Eiffel_Tower%2C_23_July_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "CaBLe27",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Hôtel des Invalides from the Eiffel Tower",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "1c23df1649661c0bdc4add5cb91afe9e3700cbc6966c308b11a1cc28373f3c4b"
+  },
+  {
+    "entity": "Собор Святого Павла в Лондоне",
+    "file": "media/asset-14.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg",
+    "license": "CC BY 2.0; Mark Fosh; https://creativecommons.org/licenses/by/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "St_Pauls_aerial_(cropped).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Pauls_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Mark Fosh",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "An aerial view of St Paul's Cathedral .",
+    "dimensions": [
+      1200,
+      824
+    ],
+    "sha256": "99013961afdef313e83fb297c8735cc2681d50a53f07cb6ec314ceb7f3d22fb7"
+  },
+  {
+    "entity": "Площадь Святого Петра",
+    "file": "media/asset-15.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg",
+    "license": "CC BY-SA 3.0; Diliff; http://creativecommons.org/licenses/by-sa/3.0/",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "St_Peter's_Square,_Vatican_City_-_April_2007.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/St_Peter%27s_Square%2C_Vatican_City_-_April_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Diliff",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "A 5x6 segment panoramic image taken by myself with a Canon 5D and 70-200mm f/2.8L lens from the dome of St Peter's in Vatican City in Rome.",
+    "dimensions": [
+      1200,
+      674
+    ],
+    "sha256": "b83349bfbbca57fdca28d68e30ab28d65a5daa1f2766d97fc326151fdc2b008a"
+  },
+  {
+    "entity": "Сан-Карло-алле-Куатро-Фонтане",
+    "file": "media/asset-16.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg",
+    "license": "CC BY-SA 4.0; Architas; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "San_Carlo_alle_Quattro_Fontane_-_Front.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/San_Carlo_alle_Quattro_Fontane_-_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Architas",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Facciata della Chiesa di San Carlo alle Quattro fontane. Si può notare una trabeazione curvilinea con la scritta dedicatoria e la data che divide in due ordini, scanditi ognuno da 4 colonne.",
+    "dimensions": [
+      834,
+      1200
+    ],
+    "sha256": "688c925ae7895ad0e04226f97d384357c0d4a52468a4a24af82a1dd77954ce6f"
+  },
+  {
+    "entity": "Церковь Покрова в Филях",
+    "file": "media/asset-17.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Protection_of_the_Theotokos_in_Fili_05.jpg",
+    "license": "CC BY-SA 2.0; Sergey Rodovnichenko from Moscow, Russia; https://creativecommons.org/licenses/by-sa/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Church_of_the_Protection_of_the_Theotokos_in_Fili_05.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Church_of_the_Protection_of_the_Theotokos_in_Fili_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Sergey Rodovnichenko from Moscow, Russia",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Built in 1694",
+    "dimensions": [
+      803,
+      1200
+    ],
+    "sha256": "1555d9b8925d6a2ae89c90f492f79ac9766053f3baf0405d9ed7265e82855649"
+  },
+  {
+    "entity": "«Ночной дозор»",
+    "file": "media/asset-18.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
+    "license": "Public domain; Rembrandt; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Rembrandt",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      976
+    ],
+    "sha256": "55fc4b61d497a3eb2b9acb2f2fa55437c22250a0a54bccbbb2d0d6ecf6d43491"
+  },
+  {
+    "entity": "«Девушка с жемчужной серёжкой»",
+    "file": "media/asset-19.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+    "license": "Public domain; Johannes Vermeer; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "1665_Girl_with_a_Pearl_Earring.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Johannes Vermeer",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Megapixel Girl with a Pearl Earring by Johannes Vermeer.",
+    "dimensions": [
+      1013,
+      1200
+    ],
+    "sha256": "0772eea72772cce9894745b066bd6b026a742e1bd8cfdb830140ff4cb4f7c4f8"
+  },
+  {
+    "entity": "«Искусство живописи»",
+    "file": "media/asset-20.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
+    "license": "Public domain; Johannes Vermeer; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Johannes Vermeer",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1010,
+      1200
+    ],
+    "sha256": "b28d2d06cc59cee5086ac2783e6f7e69a0ec31e6da8d8e0ffbacc350a2be5937"
+  },
+  {
+    "entity": "«Менины»",
+    "file": "media/asset-21.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public domain; Diego Velázquez; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Diego Velázquez",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1043,
+      1200
+    ],
+    "sha256": "36f6767c3af54d91a6934b365c3a24cfe259bc512164b533dd96291730f7a1c2"
+  },
+  {
+    "entity": "«Сдача Бреды»",
+    "file": "media/asset-22.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg",
+    "license": "Public domain; Diego Velázquez; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Velazquez-The_Surrender_of_Breda.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Velazquez-The_Surrender_of_Breda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Diego Velázquez",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "La obra representa el momento en que Justino de Nassau rindió la ciudad de Breda , en 1625, a las tropas españolas al mando del general Ambrosio Spínola , que aparece recibiendo las llaves de la ciudad de manos de su enemigo.",
+    "dimensions": [
+      1200,
+      990
+    ],
+    "sha256": "b47b9afcbd9e4b1df7fe4178c25fa94237539c925b7ca3d4ebcb8356d73e24c5"
+  },
+  {
+    "entity": "«Ужин в Эммаусе» — лондонская версия",
+    "file": "media/asset-23.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg",
+    "license": "Public domain; Caravaggio; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Caravaggio",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Supper at Emmaus",
+    "dimensions": [
+      1200,
+      853
+    ],
+    "sha256": "1b711707b24f4d1e2980fcf2c99b34080d6af41429d59ab8ddea34b452935140"
+  },
+  {
+    "entity": "«Юдифь и Олоферн» — флорентийская версия",
+    "file": "media/asset-24.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg",
+    "license": "Public domain; Artemisia Gentileschi; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Judit_decapitando_a_Holofernes,_por_Artemisia_Gentileschi.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Judit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Artemisia Gentileschi",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Two women pin down a man on a bed. With one hand, Judith holds his head; with the other, she slices his throat with a long sword. The intensity of the scene is highlighted by the dripping blood soaking the white bed sheets and the man's eyes wide open — conscious, but helpless. Artemisia is more a champion of strong women rather than a woman obsessed with violence and revenge.",
+    "dimensions": [
+      987,
+      1200
+    ],
+    "sha256": "81c5f8ec02b8462f28703cca2f133325b3bd2f9b5668a441027163d3fe17705c"
+  },
+  {
+    "entity": "«Снятие с креста» в Антверпене",
+    "file": "media/asset-25.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Descent_from_the_Cross_(Rubens)_July_2015-1a.jpg",
+    "license": "Public domain; Peter Paul Rubens; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Descent from the Cross (Rubens) July 2015-1a.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Descent_from_the_Cross_%28Rubens%29_July_2015-1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Peter Paul Rubens",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "centre panel",
+    "dimensions": [
+      918,
+      1200
+    ],
+    "sha256": "43f87c65c15e2ee3fc20a813dd514e2577e3be50a5cc8dcf8f3d2f916a78f710"
+  },
+  {
+    "entity": "«Аркадские пастухи» — луврская версия",
+    "file": "media/asset-26.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg",
+    "license": "Public domain; Nicolas Poussin; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Nicolas Poussin - Et in Arcadia ego (deuxième version).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Nicolas_Poussin_-_Et_in_Arcadia_ego_%28deuxi%C3%A8me_version%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Nicolas Poussin",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      1200,
+      856
+    ],
+    "sha256": "2244cbeea1b71cbe1f350bfb71683d2d0f8d1d697f070c8311cd919c5f259f07"
+  },
+  {
+    "entity": "«Аполлон и Дафна»",
+    "file": "media/asset-27.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_and_Daphne_(Bernini)_(cropped).jpg",
+    "license": "CC BY-SA 4.0; Architas; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Apollo_and_Daphne_(Bernini)_(cropped).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Apollo_and_Daphne_%28Bernini%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Architas",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Apollo and Daphne (Bernini)",
+    "dimensions": [
+      714,
+      1200
+    ],
+    "sha256": "bf6f52a14f873a4241d322b8288c275af43a2fef583f6b988b4e53cacc5bbafd"
+  },
+  {
+    "entity": "«Милон Кротонский»",
+    "file": "media/asset-28.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louvre_statue_DSC00917.jpg",
+    "license": "CC BY-SA 3.0; Pierre Puget; http://creativecommons.org/licenses/by-sa/3.0/",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Louvre statue DSC00917.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Louvre_statue_DSC00917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Pierre Puget",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "",
+    "dimensions": [
+      802,
+      1200
+    ],
+    "sha256": "e66fd2ffd9e828c2ac90bc6996ae5295ad3f730ee8348eec25dec216054ce0e5"
+  },
+  {
+    "entity": "«Встреча Льва I с Аттилой»",
+    "file": "media/asset-29.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alessandro_Algardi_Meeting_of_Leo_I_and_Attila_01.jpg",
+    "license": "Public domain; Alessandro Algardi , (Italian, 1598–1654); ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Alessandro Algardi Meeting of Leo I and Attila 01.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alessandro_Algardi_Meeting_of_Leo_I_and_Attila_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Alessandro Algardi , (Italian, 1598–1654)",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The Meeting of Leo I and Attila , Marble, height: 750 cm Basilica di San Pietro, Vatican",
+    "dimensions": [
+      748,
+      1051
+    ],
+    "sha256": "e567822aaa7787e7addd1047728220c3a3a20ab64408c61c0c71e5082650de2b"
+  },
+  {
+    "entity": "Людовик XIV",
+    "file": "media/louis.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+    "license": "Public domain; Hyacinthe Rigaud; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Louis_XIV_of_France.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Louis_XIV_of_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Hyacinthe Rigaud",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      844,
+      1200
+    ],
+    "sha256": "e650434ae60207f9d57c54b9c4d64b9de6fc97740882a4a6641d332dba6230ac"
+  },
+  {
+    "entity": "Карл I Английский",
+    "file": "media/charles.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Charles_I_after_original_by_van_Dyck.jpg",
+    "license": "Public domain; Workshop of Anthony van Dyck; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "King_Charles_I_after_original_by_van_Dyck.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/King_Charles_I_after_original_by_van_Dyck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Workshop of Anthony van Dyck",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      695,
+      1200
+    ],
+    "sha256": "4b8e278626cba365ea1b9fe18b1c3519ce3c7a13e1d8a6e9f6711b05dcfd6991"
+  },
+  {
+    "entity": "Пётр I",
+    "file": "media/peter.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg",
+    "license": "Public domain; Attributed to Jean-Marc Nattier; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Inconnu_d'après_J.-M._Nattier,_Portrait_de_Pierre_Ier_(musée_de_l’Ermitage).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Inconnu_d%27apr%C3%A8s_J.-M._Nattier%2C_Portrait_de_Pierre_Ier_%28mus%C3%A9e_de_l%E2%80%99Ermitage%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Attributed to Jean-Marc Nattier",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      909,
+      1200
+    ],
+    "sha256": "1113c97379759219628918ddc726fcb1e1257a1982a14026ed34e7e1933c6eba"
+  },
+  {
+    "entity": "Галилео Галилей",
+    "file": "media/galileo.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+    "license": "Public domain; Justus Sustermans; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Justus Sustermans",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Galileo Galilei (1564-1642) A half-length portrait, in old age, of the Italian mathematician, philosopher and astronomer, who was appointed court mathematician to the Medici dukes of Tuscany at Florence in 1610. He is dressed in black, wears a white beard and is seated in a chair holding a telescope in his right hand. His left hand rests on the arm of the chair and he wears a ring with a clear stone on his fourth finger. He faces forward towards the viewer. Galileo, though not first inventor of the refracting telescope in 1609, enhanced its power, which enabled him to see that the Moon had mountains and that Jupiter had satellites. His championship of the Copernican (Sun-centred) planetary system brought him into serious conflict with the Roman Catholic church, which forced him to make a public recantation and put him under restriction in later life, as noted by the poet John Milton, who met him in Florence in 1638 and recorded in his 'Areopagitica': 'There it was I found the famous Galileo, grown old, a prisoner to the Inquisition for thinking in astronomy otherwise than the Franciscan and Dominican licensers thought.' The artist was a Flemish painter and draughtsman who worked in Florence as court painter to the Medici. He was considered the foremost portrait painter in Italy, with a strong interest in Venetian Renaissance art. This is one of the last portraits of Galileo and several versions and/or copies were made. This one, painted for the Florentine Pandolfini family, may be the original, though there are other contenders. The principal evidence is the inscription on the back of the original canvas: 'No 51. / Galileo / da Giusto Sustermans / della Casa Pandolfini / a Firenza', while an old English label on the stretcher adds that it is 'the best known' portrait and 'That in the Pitti Palace is without hands and has all the appearances of a copy'. The longstanding Pitti version (no. 2397), which is otherwise the best known and often assumed to be the original is cut down all round, just showing the rim of the telescope at the bottom. NMM inspection in 1971 also concluded it was more likely to be a copy. The present painting has a near-intact provenance since 1833. It was purchased in Florence on 26 April that year for 534 pauli (£12 10s) including its fine Florentine frame, from the Marchesa Nimini: its previous history is not known, or whether the Marchesa had a family connection with the Pandolfini. The buyer was a long-resident English collector, the Revd John Sanford (d. 1855). He returned with his large collection to England in 1837 and subsequently put much on the market. The Galileo appears as no.51 (as added above the Italian inscription) in an 1838 printed catalogue of Yates, the dealer, with a reserve of £200 but it did not sell. It was exhibited at the British Institution in 1849 and passed with Sanford's remaining collection to his only daughter, who in 1844 married Frederick Methuen (later second Lord Methuen) of Corsham Court, Wiltshire, the whole becoming part of the larger Methuen collection. It was sold from Corsham at Christie's on 14 May 1920 (lot 38, for 58 guineas), the buyer being the 'Art Collections Association' and probably quickly passed to George H. Gabb, though exactly how is unknown. His collection - mainly of scientific instruments - was purchased and presented to the Museum by Sir James Caird early in 1937. At another Christie’s sale in 1920 he also purchased directly, again for 58 guineas, a pear-wood bust of Galileo from the Sanford holdings at Corsham (SCU0023) and was the immediate source of both the Museum’s other two Galileo oil portraits (BHC2699 and BHC2701), and another bust of him in bronze (SCU0022). The good 19th-century catalogues of the Sanford and Methuen collections are still at Corsham and the Sustermans is no 18. in Sanford’s manuscript catalogue raisonnee of 1847. Like much of his collection it was also recorded in a watercolour copy, also still at Corsham, made in Florence about 1835 by Giovanni Gozzini. The oil features in all three printed catalogues of the Methuen collection (c.1876-1903) and hung near the bust in the lower corridor at Corsham for over 45 years preceding its sale. Waagen, who also saw it in the house, briefly described the Sanford collection origins and noted the painting as 'From the Pandolfini family, for whom it was painted. Of lively conception and broad treatment'. ('Galleries and Cabinets of Art in Great Britain', 1857, p. 397). A more complete account is Benedict Nicolson’s well-illustrated 'The Sanford Collection', in the ‘Burlington Magazine’ (vol. 97, no. 628, July 1955, pp. 207-14), though neither he nor Corsham then knew where the painting was and the image included is from the Gozzini watercolour. NMM notes made in Florence in 1971 mention the Pitti having recently acquired another version of BHC2700 from the Rosselli del Turco collection (only then seen as a photograph in the German Art Institute there), but no further mention of this has been found and it may be a misunderstanding: a third was also noted as existing in Frankfurt. A fourth (exhibited at the B.I. in 1854) was in the Lansdowne sale at Christie's on 7 March 1930 and may be the same as that recorded on the RKD database as again passing through Christie's on 7 May 1995 though, curiously, also from the 'Marquis of Lansdowne, Meikleour House'. The last appears to be early and good, with a fragmentary Latin inscription. Nicholson in 1955 also noted one in the Torre al Gallo, Florence, but the present status and relationship of all these is not yet known to the Museum. The Bodleian Library, Oxford, also has an early copy (omitting the left hand) presented by Galileo's disciple, Vincenzo Viviani, in 1661. Confusion is not helped by the fact that two separate Sustermans portraits of Galileo are sometimes treated as versions of each other, whereas they are somewhat different. The earlier one of 1636, in the Uffizi and of which BHC2701 is a copy, is more dynamic in pose, and probably shows him standing, compared to this later seated ‘Pandofini’ one. For the most modern Italian commentary see Federico Tognoni in 'Iconografia Galileiana' (Le Opere di Galileo Galilei': Appendice, vol 1, Florence, 2013) in which it is item D22, pp.70-71, as by 'Justus Suttermans(?)'. Galileo Galilei, 1564-1642",
+    "dimensions": [
+      945,
+      1200
+    ],
+    "sha256": "80466f549509bf267f5211f7bdde420a895cf447a2f205ae075cad78bf3a2ad8"
+  },
+  {
+    "entity": "Исаак Ньютон",
+    "file": "media/newton.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+    "license": "Public domain; Godfrey Kneller; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Godfrey Kneller",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      997,
+      1200
+    ],
+    "sha256": "677bfa47f7db44f0c98813dde5fd77bbaacf7c98f54f57e70523b77ac03d1148"
+  },
+  {
+    "entity": "Рембрандт",
+    "file": "media/rembrandt.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "license": "Public domain; Rembrandt; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Rembrandt",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      926,
+      1200
+    ],
+    "sha256": "2e7b3ba543e8faa91b1c78b6d169b86d219fcc8e879d8e843c7cae83e9399f4d"
+  }
+]
