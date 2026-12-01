@@ -1,0 +1,582 @@
+[
+  {
+    "entity": "Папский дворец в Авиньоне",
+    "file": "media/palais-avignon.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avignon_Palais_des_Papes_2013.jpg",
+    "license": "CC BY-SA 3.0; François de Dijon; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Avignon_Palais_des_Papes_2013.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Avignon_Palais_des_Papes_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "François de Dijon",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Palais des papes à Avignon",
+    "dimensions": [
+      1200,
+      508
+    ],
+    "sha256": "152550439aa4ecdf83e7cbe0a370d9bb49b6751b6d6e7510a7d4309e28ec9e78"
+  },
+  {
+    "entity": "Дворец дожей",
+    "file": "media/doge-palace.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg",
+    "license": "CC BY-SA 4.0; Didier Descouens; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "(Venice)_Doge's_Palace_and_campanile_of_St._Mark's_Basilica_facing_the_sea.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Didier Descouens",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Doge's Palace and campanile of St. Mark's Basilica facing the lagoon",
+    "dimensions": [
+      1200,
+      829
+    ],
+    "sha256": "d95c580f089e044ddfa7deee2ceea5c5033b7acefed87a6ce89dfbad65560d92"
+  },
+  {
+    "entity": "Собор Святого Вита",
+    "file": "media/st-vitus.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PragueCathedral03.jpg",
+    "license": "CC BY 2.5; M ath K night and Zachi Evenor; https://creativecommons.org/licenses/by/2.5",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "PragueCathedral03.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/PragueCathedral03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "M ath K night and Zachi Evenor",
+    "licenseName": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "description": "The Gothic\\Neo-Gothic St. Vitus cathedral within the Prague castle , Praha . This is a view from Petrin hill with optical zoom.",
+    "dimensions": [
+      1200,
+      893
+    ],
+    "sha256": "7e45cf5362b000f300c3d31b456e432c43fe7f82a399c5a94f51d5e71577ea96"
+  },
+  {
+    "entity": "Карлов мост",
+    "file": "media/charles-bridge.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "license": "FAL; A.Savin; http://artlibre.org/licence/lal/en",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "A.Savin",
+    "licenseName": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "description": "View from the Lesser Town tower of Charles Bridge in Prague (Czech Republic)",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "a3ca8663f8da5ceb17307f8135ec824fdbfb298cf688aa917cdc278aeed1a92f"
+  },
+  {
+    "entity": "Севильский Алькасар",
+    "file": "media/seville-alcazar.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sevilla-2-2_(48040287512)-edit.jpg",
+    "license": "CC BY 2.0; Ajay Suresh from New York, NY, USA. Edited by MenkinAlRire; https://creativecommons.org/licenses/by/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Sevilla-2-2_(48040287512)-edit.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sevilla-2-2_%2848040287512%29-edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Ajay Suresh from New York, NY, USA. Edited by MenkinAlRire",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "Alcázar of Seville, the Hunting Courtyard",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "8c447a8cdbd778595c10f98f5a04ab7e5f6f9c2e4b798ec79551d7b93b2aac4a"
+  },
+  {
+    "entity": "Колокольня Джотто",
+    "file": "media/campanile.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg",
+    "license": "CC BY-SA 2.5; Thermos; https://creativecommons.org/licenses/by-sa/2.5",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "CampanileGiotto-01.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/CampanileGiotto-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Thermos",
+    "licenseName": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "description": "Giotto's belltower (campanile) in Florence , Italy .",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "sha256": "8d2702d10250f3d3511cb3bee58fcf553b1d9cd74ba9ff8d3e6edecfc84be390"
+  },
+  {
+    "entity": "«Оплакивание Христа» в капелле Скровеньи",
+    "file": "media/giotto-lamentation.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compianto_sul_Cristo_morto.jpg",
+    "license": "Public domain; Gennadii Saus i Segura; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Compianto_sul_Cristo_morto.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Compianto_sul_Cristo_morto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Gennadii Saus i Segura",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Reproducción de alta calidad de la Lamentación sobre Cristo muerto de Giotto di Bondone de la Capilla Scrovegni",
+    "dimensions": [
+      1200,
+      1129
+    ],
+    "sha256": "f9b5a996edb40074e5de91b768fc8ffdf7685a4498508d1570937b46eb89701f"
+  },
+  {
+    "entity": "«Маэста Сиенского собора»",
+    "file": "media/duccio-maesta.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duccio_maesta1021.jpg",
+    "license": "Public domain; Duccio di Buoninsegna; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Duccio_maesta1021.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Duccio_maesta1021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Duccio di Buoninsegna",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Altarretabel des Sieneser Doms, Vorderseite, Haupttafel, Szene: Thronende Maria mit Kind, Engeln, Heiligen und Apostelfiguren in Arkaden",
+    "dimensions": [
+      1200,
+      592
+    ],
+    "sha256": "e0778e87235ec75b4b3525eb77ebfd19fddd9ed4ab4467a5393aaef34fdb9c58"
+  },
+  {
+    "entity": "«Благовещение» (сиенский алтарь)",
+    "file": "media/annunciation.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg",
+    "license": "CC0; Gleb Simonov; http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Simone_Martini_—_Annunciation_with_St._Margaret_and_St._Ansanus.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Gleb Simonov",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Simone Martini — Annunciation with St. Margaret and St. Ansanus",
+    "dimensions": [
+      1200,
+      1042
+    ],
+    "sha256": "7158320b2e9958adefe00444a2278af7f83e25b696e61435836be3c7ff2f1223"
+  },
+  {
+    "entity": "«Аллегория доброго и дурного правления»",
+    "file": "media/lorenzetti-government.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Allegory_of_the_Good_Government_(detail)_-_WGA13487.jpg",
+    "license": "Public domain; Ambrogio Lorenzetti; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Ambrogio_Lorenzetti_-_Allegory_of_the_Good_Government_(detail)_-_WGA13487.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ambrogio_Lorenzetti_-_Allegory_of_the_Good_Government_%28detail%29_-_WGA13487.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Ambrogio Lorenzetti",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "detail",
+    "dimensions": [
+      1074,
+      838
+    ],
+    "sha256": "9f841b5fe31c37bd4cfd0a52b3e3abba124e176f1e54c77c2deed9adf057a9c1"
+  },
+  {
+    "entity": "«Божественная комедия»",
+    "file": "media/divine-comedy.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dante_Domenico_di_Michelino.jpg",
+    "license": "Public domain; Domenico di Michelino / After Alesso Baldovinetti; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Dante_Domenico_di_Michelino.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dante_Domenico_di_Michelino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Domenico di Michelino / After Alesso Baldovinetti",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Dante and His Poem by Domenico di Michelino",
+    "dimensions": [
+      1200,
+      967
+    ],
+    "sha256": "dbee03f7793b409ebb6073d166f903d9682917cb04f55b128839312ecd2189a0"
+  },
+  {
+    "entity": "«Канцоньере»",
+    "file": "media/canzoniere.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canzoniere7.JPG",
+    "license": "Public domain; Francesco Petrarca and unknown illustrator; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Canzoniere7.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Canzoniere7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Francesco Petrarca and unknown illustrator",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Hand-illustrated page from early printed edition of Petrarch's Canzoniere",
+    "dimensions": [
+      473,
+      394
+    ],
+    "sha256": "ef5c51b82cc392b7fe4e3de230d9241c24a921db3ed610318289aa78fa4de1a7"
+  },
+  {
+    "entity": "«Декамерон»",
+    "file": "media/decameron.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boccaccio_-_Decameron,_MCCCCLXXXXII_ad_di_XX_de_giugno_-_3852856_Scan00015.tif",
+    "license": "Public domain; Boccaccio, Giovanni; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Boccaccio_-_Decameron,_MCCCCLXXXXII_ad_di_XX_de_giugno_-_3852856_Scan00015.tif",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Boccaccio_-_Decameron%2C_MCCCCLXXXXII_ad_di_XX_de_giugno_-_3852856_Scan00015.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Boccaccio, Giovanni",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Decamerone. Precede: Girolamo Squarzafico: Vita di Boccaccio. - Impresso in Venetia : per Giovanni & Gregorio de Gregorii fratelli, MCCCCLXXXXII ad di XX de giugno. - 144 c. ; [*]⁶-1, a⁸, b-y⁶, z⁴ ; fol. - Marca tipografica nell'explicit .",
+    "dimensions": [
+      793,
+      1200
+    ],
+    "sha256": "aa1c595e1c471efc91a94bfa392e2741a3fc776215e577a60567201a623c6b96"
+  },
+  {
+    "entity": "«Кентерберийские рассказы»",
+    "file": "media/canterbury-tales.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canterbury_Tales_characters_around_table_%E2%80%94_traced.svg",
+    "license": "Public domain; DemonDays64; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Canterbury_Tales_characters_around_table_—_traced.svg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Canterbury_Tales_characters_around_table_%E2%80%94_traced.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "DemonDays64",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "A drawing from the 1491/2 Pynson edition of w:The Canterbury Tales , autotraced in Inkscape from a unskewed and manually cleaned part of a scan, and then cleaned up more.",
+    "dimensions": [
+      1200,
+      929
+    ],
+    "sha256": "671d35250b4c1990eccd9a2407a2466d197c31da5a314437403ac4d8771ba630"
+  },
+  {
+    "entity": "«Защитник мира»",
+    "file": "media/defensor-pacis.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsilius,_Defensor_pacis,_Basel_1522.jpg",
+    "license": "Public domain; Marsilius of Padua; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Marsilius,_Defensor_pacis,_Basel_1522.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Marsilius of Padua",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The title page of the first edition of the Defensor pacis printed at Basel.",
+    "dimensions": [
+      854,
+      1200
+    ],
+    "sha256": "1f59ae1888f56631cf47c6b73c902dba3e4a4d89904a1c3c8357390952ffb2e6"
+  },
+  {
+    "entity": "«Хроники» (о Столетней войне)",
+    "file": "media/froissart.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BNMsFr2643FroissartFol97vExecHughDespenser.jpg",
+    "license": "Public domain; Loyset Liédet; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "BNMsFr2643FroissartFol97vExecHughDespenser.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/BNMsFr2643FroissartFol97vExecHughDespenser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Loyset Liédet",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Illustration of the execution of Hugh the Younger Despenser, from a manuscript of Froissart (Bibliotheque Nationale MS Fr. 2643, folio 11r)",
+    "dimensions": [
+      1200,
+      1171
+    ],
+    "sha256": "700f8bd84ad47a55b381b6ec91d4401afd38af37229cf5851af5eb6f69eb6294"
+  },
+  {
+    "entity": "«Книга благой любви»",
+    "file": "media/buen-amor.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lba-codice.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Lba-codice.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lba-codice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      405,
+      583
+    ],
+    "sha256": "b2155b33e857abc96cf470e0ec5b812aa3e35c4376127328adb9eef23936bbc7"
+  },
+  {
+    "entity": "«Диалог о Божественном Провидении»",
+    "file": "media/catherine-dialogue.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caterina_da_Siena_%E2%80%93_Libro_della_divina_dottrina,_1912_%E2%80%93_BEIC_1785736.djvu",
+    "license": "Public domain; Catherine of Siena; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Caterina da Siena – Libro della divina dottrina, 1912 – BEIC 1785736.djvu",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Caterina_da_Siena_%E2%80%93_Libro_della_divina_dottrina%2C_1912_%E2%80%93_BEIC_1785736.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Catherine of Siena",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      769,
+      1200
+    ],
+    "sha256": "48901a163296be28a5c437e6fd63e64897ef72cd3e691ba67014f0d305216d60"
+  },
+  {
+    "entity": "«Месса Нотр-Дам»",
+    "file": "media/machaut-mass.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guillaume_de_Machaut_-_Kyrie_da_Missa_de_Notre-Dame.jpg",
+    "license": "Public domain; manuscrito sob a supervisão do autor; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Guillaume_de_Machaut_-_Kyrie_da_Missa_de_Notre-Dame.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Guillaume_de_Machaut_-_Kyrie_da_Missa_de_Notre-Dame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "manuscrito sob a supervisão do autor",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Kyrie da Missa de Notre Dame nas obras completas de Guillaume de Machaut",
+    "dimensions": [
+      895,
+      1200
+    ],
+    "sha256": "b347f16fedd59b8111cdfa8a4d2c7c8351bec5a55b6eb5d2deed13c6f02dc898"
+  },
+  {
+    "entity": "Данте Алигьери",
+    "file": "media/dante.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bargello_-_Kapelle_Fresko_2a.jpg",
+    "license": "CC BY-SA 3.0; Wolfgang Sauber; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Bargello_-_Kapelle_Fresko_2a.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Wolfgang Sauber",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Museo del Bargello ( Florence ). Saint Mary Magdalene chapel: Fresco of Paradise ( 14th century ) by Giotto - Detail with oldest portrait of Dante Alighieri.",
+    "dimensions": [
+      361,
+      542
+    ],
+    "sha256": "301131f246c77afc107249cefb13f83687af80171c7c6070248d412dd9293434"
+  },
+  {
+    "entity": "Франческо Петрарка",
+    "file": "media/petrarch.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Petrarca_(called_Petrarch)_-_French_school,_17th_century.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Portrait_of_Francesco_Petrarca_(called_Petrarch)_-_French_school,_17th_century.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Portrait_of_Francesco_Petrarca_%28called_Petrarch%29_-_French_school%2C_17th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Portrait of the poet Francesco Petraca dit Petrarque (1304-1374) Painting of the French School of the 17th century. Dim. 0,73 x 0,57 m Versailles. Musee Du Chateau",
+    "dimensions": [
+      555,
+      700
+    ],
+    "sha256": "d2ae0181d9cbc78f2fe9cab393ffb7f3370f36afa85491af37d93b86cdbce9a7"
+  },
+  {
+    "entity": "Джованни Боккаччо",
+    "file": "media/boccaccio.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg",
+    "license": "Public domain; Andrea del Castagno; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Andrea del Castagno",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      766,
+      1200
+    ],
+    "sha256": "8122b8dc577a7eb22948f8a6a826ce6cf80a90af9eb2a3767e17337dde67bbdb"
+  },
+  {
+    "entity": "Джеффри Чосер",
+    "file": "media/chaucer.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaucer_manuscrit_portrait_(d%C3%A9tail).jpeg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Chaucer_manuscrit_portrait_(détail).jpeg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chaucer_manuscrit_portrait_%28d%C3%A9tail%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Portrait of Chaucer by Thomas Hoccleve in the Regiment of Princes (1412). Hoccleve claimed to have personally known Chaucer. Although this claim cannot be proven, the fact that many of Hoccleve's intended audience of courtly patrons would have seen Chaucer argues for Hoccleve's intention to provide an accurate portrait. From London, British Library, Harley 4866, f.88.",
+    "dimensions": [
+      495,
+      677
+    ],
+    "sha256": "9923c9313a273162951d730f5d934fbca62ac2894d4afb262c9355005c41a92b"
+  },
+  {
+    "entity": "Карл IV Люксембургский",
+    "file": "media/charles-iv.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_IV-John_Ocko_votive_picture-fragment.jpg",
+    "license": "Public domain; Circle of Theodoric of Prague; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Charles_IV-John_Ocko_votive_picture-fragment.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Charles_IV-John_Ocko_votive_picture-fragment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Circle of Theodoric of Prague",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      806,
+      1200
+    ],
+    "sha256": "7ec20d34ead2be8f581a7ccd592bbe4dbf829f86c54a13eed3203211ec9e3d7a"
+  },
+  {
+    "entity": "Маргарита I Датская",
+    "file": "media/margaret.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margaret_of_Denmark,_Norway_%26_Sweden_(1389)_effigy_2010_(2).jpg",
+    "license": "Public domain; Jacob Truedson Demitz assisted by Emil Eikner for Ristesson; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Margaret_of_Denmark,_Norway_&_Sweden_(1389)_effigy_2010_(2).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Margaret_of_Denmark%2C_Norway_%26_Sweden_%281389%29_effigy_2010_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jacob Truedson Demitz assisted by Emil Eikner for Ristesson",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Portrait detail of tomb of Queen Margaret the Great of Denmark, Norway and Sweden in Roskilde Cathedral, as released by image creator Ristesson; Place: Roskilde, Denmark",
+    "dimensions": [
+      604,
+      837
+    ],
+    "sha256": "61f5691a8dca092b612a71cdf2895967c933c7fc609c1a85ee1cd06e311b4e3d"
+  },
+  {
+    "entity": "Эдуард III",
+    "file": "media/edward-iii.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_III_of_England_(Order_of_the_Garter).jpg",
+    "license": "Public domain; William Bruges; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Edward_III_of_England_(Order_of_the_Garter).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Edward_III_of_England_%28Order_of_the_Garter%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "William Bruges",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "An illuminated manuscript miniature ,c.1430-1440, of Edward III of England (1327-1377). The king is wearing a blue mantle, decorated with the Order of the Garter , over his plate armour . From the 1430 Bruges Garter Book made by William Bruges (1375–1450), first Garter King of Arms , British Library, Stowe 594 ff. 7v",
+    "dimensions": [
+      648,
+      880
+    ],
+    "sha256": "49c802aa0f0fc2d9694260993aa8f2b7129fa28d8534c54ef8c95ae1f763aac1"
+  },
+  {
+    "entity": "Ричард II",
+    "file": "media/richard-ii.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Westminster_Portrait_of_Richard_II_of_England_(1390s).jpg",
+    "license": "Public domain; anonymous / Possibly André Beauneveu; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "The_Westminster_Portrait_of_Richard_II_of_England_(1390s).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Westminster_Portrait_of_Richard_II_of_England_%281390s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "anonymous / Possibly André Beauneveu",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      600,
+      1200
+    ],
+    "sha256": "c073df3efebe020803b47d560de4f6379c48fab0df0e67562a14dd83338d0a81"
+  },
+  {
+    "entity": "Роберт I Брюс",
+    "file": "media/robert-bruce.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medieval_coin,_Penny_of_Robert_the_Bruce_(FindID_961323-1097387)_Cropped.jpg",
+    "license": "CC BY-SA 4.0; National Museums Liverpool , Heather Beeton, 2020-03-24 09:13:46; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Medieval_coin,_Penny_of_Robert_the_Bruce_(FindID_961323-1097387)_Cropped.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Medieval_coin%2C_Penny_of_Robert_the_Bruce_%28FindID_961323-1097387%29_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "National Museums Liverpool , Heather Beeton, 2020-03-24 09:13:46",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "A type 1 penny of Robert the Bruce, probably minted in the early 1320s after the capture of Berwick in 1318, when Scotland became stable enough to start producing its own coinage. Obverse:- Profile image of Robert facing left with fleur-de-lis topped sceptre. Legend '+ROBERTVS: DEI: GRA'",
+    "dimensions": [
+      559,
+      572
+    ],
+    "sha256": "56fd24edbbfd818fde315a3b53e3852cb822806a9aad35133b2f5dd5c79ddf58"
+  },
+  {
+    "entity": "Дмитрий Донской",
+    "file": "media/dmitry.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dmitri_Donskoy.jpg",
+    "license": "Public domain; Unknown. Died over 100 years ago; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Dmitri_Donskoy.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Dmitri_Donskoy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown. Died over 100 years ago",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      640,
+      850
+    ],
+    "sha256": "98326b2688f5c0b579e7cf44bd63eccbf0b14db4ab216efbd41fc7dc183c09cf"
+  }
+]

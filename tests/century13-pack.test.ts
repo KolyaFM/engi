@@ -63,7 +63,7 @@ test('XIII actual source produces valid choices, author sets, 3–5 chronology i
  assert(targets.filter(i=>i.entityId===conventional.id).every(i=>defs.get(b.facts.find(f=>f.id===i.factId)?.key??'')?.valueKind!=='date'));
  const ready=[];const formats=new Set<string>();let composed=0;
  for(const item of targets){
-  const memory=triagedMemory(item,'red','xiii',0),q=composeUnit(b,memory,plan.deckId!,'choice')??composeUnit(b,memory,plan.deckId!,'mixed');
+  const memory=triagedMemory(item,'red','xiii',0),q=composeUnit(b,memory,plan.deckId!,'choice')??composeUnit(b,memory,plan.deckId!,'multi_choice')??composeUnit(b,memory,plan.deckId!,'recall_reveal');
   if(!q)continue;
   const contract=compileTaskContract(b,q);assert(contract.primaryGoals.length>0);formats.add(q.recipe.format);composed++;
   ready.push({recipe:q.recipe,items:q.items,goals:contract.primaryGoals});
