@@ -42,7 +42,10 @@ try{
     if(drain&&!(await svc.getDayPlan('all','mixed',deckIds)).workload?.mistakes)return;
     mock.timers.setTime(at+offset+(n+1)*stepMs);stats.steps++;assert(!s.exhausted,`Stopped with remaining selected content at ${stats.steps}`);
     if(s.intro){assert(s.intro.unitIds.every(id=>targets.has(id)),'Disabled property reintroduced');let selections:Record<string,'red'|'green'>|undefined;
-     if(profile==='partial'){const units=[...new Set(s.intro.unitIds.map(id=>id.replace(/:(forward|reverse)$/,'')))];selections=Object.fromEntries(s.intro.unitIds.map(id=>{const familiar=units.indexOf(id.replace(/:(forward|reverse)$/,''))%3===0;if(familiar)known.add(id);return[id,familiar?'green':'red'];}));stats.declaredKnown+=Object.values(selections).filter(v=>v==='green').length;}
+     // Intro has one switch for a period and its implicit start. Give that pair
+     // a consistent decision, as the UI does; contradictory inputs are normalized
+     // by completeIntro and must not be recorded here as an accepted green choice.
+     if(profile==='partial'){const units=[...new Set(s.intro.unitIds.map(id=>id.replace(/:(?:start:)?(forward|reverse)$/,'')))];selections=Object.fromEntries(s.intro.unitIds.map(id=>{const familiar=units.indexOf(id.replace(/:(?:start:)?(forward|reverse)$/,''))%3===0;if(familiar)known.add(id);return[id,familiar?'green':'red'];}));stats.declaredKnown+=Object.values(selections).filter(v=>v==='green').length;}
      s=await svc.completeIntro(s.id,selections?{entityId:s.intro.entityId,introId:s.intro.introId,selections}:undefined);continue;
     }
     const q=s.tasks[0];assert(q);const family=presentationFamily(q);stats.formats[family]=(stats.formats[family]??0)+1;stats.byProperty[q.recipe.label??q.recipe.answerKey]=(stats.byProperty[q.recipe.label??q.recipe.answerKey]??0)+1;question++;

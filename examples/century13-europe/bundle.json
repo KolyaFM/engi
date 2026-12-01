@@ -1,0 +1,4370 @@
+{
+  "schemaVersion": 3,
+  "name": "XIII век — Европа",
+  "description": "Ключевые события, правители, книги и памятники Европы XIII века. Справочные описания открываются по ⓘ. Правления и войны сохраняют полные периоды, даже если выходят за границы столетия; условные датировки не проверяются как точные. Исторические изображения людей служат иллюстрациями, а узнавание включено для памятников и произведений искусства.",
+  "properties": [
+    {
+      "name": "Год события",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "В каком году?",
+        "sort": "По порядку: от ранних к поздним."
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "on",
+        "timeline": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период события",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "Годы события?",
+        "rangeStart": "Когда началось?",
+        "rangeEnd": "Когда закончилось?"
+      },
+      "shortName": "Период события",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало события",
+          "question": "В каком году началось это событие?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Государство правления",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Где правил?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Период правления",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления?",
+        "rangeStart": "Начало правления?",
+        "rangeEnd": "Конец правления?"
+      },
+      "shortName": "Правление",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления",
+          "question": "В каком году началось правление?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Императорская власть",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы императорской власти?",
+        "rangeStart": "Начало императорской власти?",
+        "rangeEnd": "Конец императорской власти?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало императорской власти",
+          "question": "Начало императорской власти?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Кастилии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Кастилии?",
+        "rangeStart": "Начало правления в Кастилии?",
+        "rangeEnd": "Конец правления в Кастилии?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Кастилии",
+          "question": "Начало правления в Кастилии?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Правление в Германии",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы правления в Германии?",
+        "rangeStart": "Начало правления в Германии?",
+        "rangeEnd": "Конец правления в Германии?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало правления в Германии",
+          "question": "Начало правления в Германии?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Великое княжение Владимирское",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы великого княжения во Владимире?",
+        "rangeStart": "Начало великого княжения во Владимире?",
+        "rangeEnd": "Конец великого княжения во Владимире?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало великого княжения во Владимире",
+          "question": "Начало великого княжения во Владимире?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Период понтификата",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Годы понтификата?"
+      },
+      "shortName": "Понтификат",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "off",
+        "timeline": "off",
+        "missing": "off",
+        "rangeBands": "on",
+        "rangeBoundary": "on",
+        "periodStart": {
+          "name": "Начало понтификата",
+          "question": "В каком году начался понтификат?",
+          "sort": "on"
+        }
+      }
+    },
+    {
+      "name": "Церковная должность",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Какой сан?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "off",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Династия",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Династия?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Историческая роль",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Человек"
+      ],
+      "promptTemplates": {
+        "forward": "Чем известен?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Историческое значение",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Событие"
+      ],
+      "promptTemplates": {
+        "forward": "В чём суть?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off"
+      }
+    },
+    {
+      "name": "Авторы произведения",
+      "valueType": "entity",
+      "multiple": true,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга",
+        "Картина"
+      ],
+      "promptTemplates": {
+        "forward": "Кто автор?",
+        "reverse": "Какое произведение?"
+      },
+      "targetTypes": [
+        "Человек"
+      ],
+      "shortName": "Автор",
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    },
+    {
+      "name": "Заказчик произведения",
+      "valueType": "entity",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "promptTemplates": {
+        "forward": "При чьём дворе создано?"
+      },
+      "targetTypes": [
+        "Человек"
+      ],
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on"
+      }
+    },
+    {
+      "name": "Тема произведения",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "promptTemplates": {
+        "forward": "О чём?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off"
+      }
+    },
+    {
+      "name": "Год первой редакции",
+      "valueType": "date",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Книга"
+      ],
+      "promptTemplates": {
+        "forward": "Год первой редакции?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "sort": "on",
+        "timeline": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Город памятника",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "promptTemplates": {
+        "forward": "В каком городе?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    },
+    {
+      "name": "Архитектурная традиция",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Архитектурный памятник"
+      ],
+      "promptTemplates": {
+        "forward": "Какой стиль?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": false,
+        "choice": "off",
+        "recallReveal": "on",
+        "match": "off",
+        "categorize": "off"
+      }
+    },
+    {
+      "name": "Краткое определение",
+      "valueType": "text",
+      "multiple": false,
+      "learnable": true,
+      "subjectTypes": [
+        "Понятие"
+      ],
+      "promptTemplates": {
+        "forward": "Что это?",
+        "reverse": "Какое понятие?"
+      },
+      "learning": {
+        "forward": true,
+        "reverse": true,
+        "choice": "on",
+        "recallReveal": "on",
+        "match": "on",
+        "categorize": "on",
+        "sort": "off",
+        "missing": "off"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "name": "Потеря Нормандии Иоанном Безземельным",
+      "type": "Событие",
+      "aliases": [
+        "French invasion of Normandy (1202–1204)"
+      ],
+      "description": "Филипп II Август завоевал большую часть Нормандии, принадлежавшей английскому королю Иоанну. Потеря резко ослабила континентальные владения Плантагенетов; попытка вернуть их привела к новой войне.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция и Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1204,
+          "source": {
+            "kind": "url",
+            "name": "French invasion of Normandy (1202–1204)",
+            "url": "https://en.wikipedia.org/wiki/French_invasion_of_Normandy_(1202%E2%80%931204)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Бувине",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Bouvines"
+      ],
+      "description": "Филипп II Август победил коалиционную армию во главе с императором Оттоном IV. Победа укрепила французскую корону, а поражение союзников ухудшило положение Иоанна Безземельного в Англии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция и Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1214,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Bouvines",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Bouvines"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Великая хартия вольностей",
+      "type": "Событие",
+      "aliases": [
+        "Magna Carta"
+      ],
+      "description": "Под давлением мятежных баронов Иоанн Безземельный скрепил печатью хартию, ограничивавшую королевский произвол. Она защищала прежде всего права привилегированных групп, а не вводила современную демократию. В дальнейшем документ неоднократно переиздавался.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1215,
+          "source": {
+            "kind": "url",
+            "name": "Великая хартия вольностей",
+            "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Оксфордские провизии",
+      "type": "Событие",
+      "aliases": [
+        "Provisions of Oxford"
+      ],
+      "description": "Бароны навязали Генриху III программу преобразований: управление должно было осуществляться при участии совета, а парламент — собираться регулярно. Конфликт вокруг этих ограничений привёл к гражданской войне.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1258,
+          "source": {
+            "kind": "url",
+            "name": "Provisions of Oxford",
+            "url": "https://en.wikipedia.org/wiki/Provisions_of_Oxford"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Вторая баронская война",
+      "type": "Событие",
+      "aliases": [
+        "Second Barons' War"
+      ],
+      "description": "Сторонники Генриха III воевали с баронской оппозицией во главе с Симоном де Монфором. После первоначальных успехов оппозиция потерпела поражение; урегулирование завершилось в 1267 году.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1264,
+            "end": 1267
+          },
+          "source": {
+            "kind": "url",
+            "name": "Second Barons' War",
+            "url": "https://en.wikipedia.org/wiki/Second_Barons%27_War"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Парламент Симона де Монфора",
+      "type": "Событие",
+      "aliases": [
+        "Simon de Montfort's Parliament"
+      ],
+      "description": "Симон де Монфор созвал собрание с участием рыцарей графств и представителей городов. Его значение — в составе представительства, а не в том, что до него в Англии не существовало парламентов.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1265,
+          "source": {
+            "kind": "url",
+            "name": "Парламент Симона де Монфора",
+            "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/simondemontfort/demontfortparliament/"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Последняя кампания Эдуарда I в Уэльсе",
+      "type": "Событие",
+      "aliases": [
+        "Conquest of Wales by Edward I"
+      ],
+      "description": "Последняя завоевательная кампания Эдуарда I сломила власть независимых князей Гвинеда. Погиб Лливелин ап Грифид, а его брат Давид был захвачен и казнён. Ранее состоялась кампания 1277 года; период карточки относится только к заключительному завоеванию, а не ко всей борьбе.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Британские острова"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1282,
+            "end": 1283
+          },
+          "source": {
+            "kind": "url",
+            "name": "Conquest of Wales by Edward I",
+            "url": "https://en.wikipedia.org/wiki/Conquest_of_Wales_by_Edward_I"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Изгнание евреев из Англии",
+      "type": "Событие",
+      "aliases": [
+        "Edict of Expulsion"
+      ],
+      "description": "Эдуард I приказал евреям покинуть Англию. Решение стало итогом длительных ограничений, преследований и финансового давления. Открытое возвращение еврейских общин стало возможным только много столетий спустя.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1290,
+          "source": {
+            "kind": "url",
+            "name": "Изгнание евреев из Англии",
+            "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/jews-in-england-in-1290/"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "«Образцовый парламент»",
+      "type": "Событие",
+      "aliases": [
+        "Model Parliament"
+      ],
+      "description": "Эдуард I созвал парламент с духовными и светскими магнатами, рыцарями графств и представителями городов. Название «Образцовый» появилось позднее: состав собрания рассматривался как образец для дальнейшей практики.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1295,
+          "source": {
+            "kind": "url",
+            "name": "Model Parliament",
+            "url": "https://en.wikipedia.org/wiki/Model_Parliament"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Первая война за независимость Шотландии",
+      "type": "Событие",
+      "aliases": [
+        "First War of Scottish Independence"
+      ],
+      "description": "Война началась с вторжения Эдуарда I в Шотландию. Сопротивление связано с Уильямом Уоллесом и позднее Робертом Брюсом. Война продолжилась в XIV веке и завершилась договором, признавшим независимость Шотландии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Британские острова"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1296,
+            "end": 1328
+          },
+          "source": {
+            "kind": "url",
+            "name": "First War of Scottish Independence",
+            "url": "https://en.wikipedia.org/wiki/First_War_of_Scottish_Independence"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Стерлингском мосту",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Stirling Bridge"
+      ],
+      "description": "Шотландцы под руководством Эндрю Морея и Уильяма Уоллеса разбили английскую армию при переправе через реку Форт. Уоллес был одним из двух предводителей, а не единственным командующим победителей.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Британские острова"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1297,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Stirling Bridge",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Золотая Сицилийская булла",
+      "type": "Событие",
+      "aliases": [
+        "Golden Bull of Sicily"
+      ],
+      "description": "Фридрих II подтвердил наследственный королевский титул Пржемысла Отакара I и привилегии чешских правителей. Название связано с использованной сицилийской печатью; сам документ касается положения Чехии в Империи.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1212,
+          "source": {
+            "kind": "url",
+            "name": "Золотая Сицилийская булла",
+            "url": "https://www.nacr.cz/labyrint/labyrintem-dejin-ceskych-zemi/pod-kralovskou-korunou/rok-1212"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Мельфийские конституции",
+      "type": "Событие",
+      "aliases": [
+        "Constitutions of Melfi"
+      ],
+      "description": "Фридрих II издал свод законов Сицилийского королевства, укреплявший королевское управление и суд. Его действие не следует переносить на всю Священную Римскую империю.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Империя и Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1231,
+          "source": {
+            "kind": "url",
+            "name": "Мельфийские конституции",
+            "url": "https://www.rm.unina.it/didattica/fonti/anto_bme/cap_XIV/XIV_4.htm"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Великое междуцарствие",
+      "type": "Событие",
+      "aliases": [
+        "Interregnum (Holy Roman Empire)"
+      ],
+      "description": "Период раздробленности и соперничества претендентов на германскую корону после упадка Штауфенов. В этой колоде показана распространённая рамка 1254–1273; встречается и начало с 1250 года. Поэтому границы справочные и не проверяются как единственно точные.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Империя и Италия"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1254,
+            "end": 1273,
+            "approximate": true
+          },
+          "source": {
+            "kind": "url",
+            "name": "Interregnum (Holy Roman Empire)",
+            "url": "https://en.wikipedia.org/wiki/Interregnum_(Holy_Roman_Empire)"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Историческое значение",
+          "value": "Соперничество за германскую корону после упадка Штауфенов",
+          "source": {
+            "kind": "url",
+            "name": "Interregnum (Holy Roman Empire)",
+            "url": "https://en.wikipedia.org/wiki/Interregnum_(Holy_Roman_Empire)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Беневенто",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Benevento"
+      ],
+      "description": "Карл Анжуйский разгромил войска сицилийского короля Манфреда, который погиб в бою. Победа закрепила переход Южной Италии и Сицилии под анжуйскую власть.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Империя и Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1266,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Benevento",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Benevento"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Дюрнкруте",
+      "type": "Событие",
+      "aliases": [
+        "Battle on the Marchfeld"
+      ],
+      "description": "Рудольф I Габсбург и его союзники победили Пржемысла Отакара II, погибшего в сражении. Победа открыла Габсбургам путь к закреплению в австрийских землях. Другое название — битва на Моравском поле.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1278,
+          "source": {
+            "kind": "url",
+            "name": "Battle on the Marchfeld",
+            "url": "https://en.wikipedia.org/wiki/Battle_on_the_Marchfeld"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Сицилийская вечерня",
+      "type": "Событие",
+      "aliases": [
+        "Sicilian Vespers"
+      ],
+      "description": "На Сицилии вспыхнуло восстание против анжуйского господства, сопровождавшееся убийствами французов. В конфликт вмешался Педро III Арагонский. Остров отделился от материковых владений Карла Анжуйского.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Империя и Италия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1282,
+          "source": {
+            "kind": "url",
+            "name": "Sicilian Vespers",
+            "url": "https://en.wikipedia.org/wiki/Sicilian_Vespers"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Передача Австрии и Штирии Габсбургам",
+      "type": "Событие",
+      "aliases": [
+        "Rudolf I of Germany"
+      ],
+      "description": "Рудольф I передал австрийские и штирийские владения своим сыновьям Альбрехту и Рудольфу. Это стало основой длительного господства Габсбургов в дунайских землях.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1282,
+          "source": {
+            "kind": "url",
+            "name": "Передача Австрии и Штирии Габсбургам",
+            "url": "https://www.habsburger.net/de/kapitel/die-habsburger-uebernehmen-die-herrschaft-oesterreich"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Четвёртый крестовый поход",
+      "type": "Событие",
+      "aliases": [
+        "Fourth Crusade"
+      ],
+      "description": "Поход, первоначально направленный против мусульманских владений, оказался втянут в венецианские интересы и борьбу за византийский престол. Он завершился захватом и разграблением христианского Константинополя.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Крестовые походы"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1202,
+            "end": 1204
+          },
+          "source": {
+            "kind": "url",
+            "name": "Fourth Crusade",
+            "url": "https://en.wikipedia.org/wiki/Fourth_Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Разграбление Константинополя крестоносцами",
+      "type": "Событие",
+      "aliases": [
+        "Sack of Constantinople"
+      ],
+      "description": "Крестоносцы и венецианцы захватили византийскую столицу и разграбили её. На части византийских земель возникла Латинская империя. Византийские государства-преемники продолжили существовать вне столицы.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Византия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1204,
+          "source": {
+            "kind": "url",
+            "name": "Sack of Constantinople",
+            "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Альбигойский крестовый поход",
+      "type": "Событие",
+      "aliases": [
+        "Albigensian Crusade"
+      ],
+      "description": "Поход против катаров на юге Франции сочетал религиозное преследование с борьбой за земли и власть. Война усилила влияние французской короны в Лангедоке; преследования катаров продолжались и после её окончания.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1209,
+            "end": 1229
+          },
+          "source": {
+            "kind": "url",
+            "name": "Albigensian Crusade",
+            "url": "https://en.wikipedia.org/wiki/Albigensian_Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Четвёртый Латеранский собор",
+      "type": "Событие",
+      "aliases": [
+        "Fourth Council of the Lateran"
+      ],
+      "description": "Созванный Иннокентием III собор принял важные решения о церковной дисциплине, вероучении и подготовке нового крестового похода. Среди постановлений были обязательные ежегодные исповедь и причащение для верующих.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1215,
+          "source": {
+            "kind": "url",
+            "name": "Fourth Council of the Lateran",
+            "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Утверждение ордена доминиканцев",
+      "type": "Событие",
+      "aliases": [
+        "Dominican Order"
+      ],
+      "description": "Папа Гонорий III официально утвердил основанный Домиником орден проповедников. Доминиканцы уделяли особое внимание проповеди и учёности и стали заметной силой университетской жизни.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1216,
+          "source": {
+            "kind": "url",
+            "name": "Dominican Order",
+            "url": "https://en.wikipedia.org/wiki/Dominican_Order"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Утверждение устава францисканцев",
+      "type": "Событие",
+      "aliases": [
+        "Regula bullata"
+      ],
+      "description": "Гонорий III утвердил окончательную редакцию устава братьев меньших Франциска Ассизского. Речь именно о письменном утверждении этого устава, а не о единственной возможной дате возникновения францисканского движения.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1223,
+          "source": {
+            "kind": "url",
+            "name": "Утверждение устава францисканцев",
+            "url": "https://ofm.org/en/honorius-iii-the-friars-minor-and-the-rule-of-1223.html"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Шестой крестовый поход",
+      "type": "Событие",
+      "aliases": [
+        "Sixth Crusade"
+      ],
+      "description": "Фридрих II добился по соглашению с султаном аль-Камилем передачи Иерусалима и ряда других мест под христианский контроль. Город был получен дипломатическим путём, а не взят штурмом.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Крестовые походы"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1228,
+            "end": 1229
+          },
+          "source": {
+            "kind": "url",
+            "name": "Sixth Crusade",
+            "url": "https://en.wikipedia.org/wiki/Sixth_Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Седьмой крестовый поход",
+      "type": "Событие",
+      "aliases": [
+        "Seventh Crusade"
+      ],
+      "description": "Людовик IX возглавил поход в Египет, но его армия потерпела поражение, а сам король попал в плен. После освобождения он оставался в Святой земле до 1254 года, поэтому период включает не только египетскую кампанию.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Крестовые походы"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1248,
+            "end": 1254
+          },
+          "source": {
+            "kind": "url",
+            "name": "Seventh Crusade",
+            "url": "https://en.wikipedia.org/wiki/Seventh_Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Восьмой крестовый поход",
+      "type": "Событие",
+      "aliases": [
+        "Eighth Crusade"
+      ],
+      "description": "Людовик IX отправился в поход к Тунису, где умер во время эпидемии в лагере. Экспедиция не достигла своей основной цели и вскоре завершилась соглашением.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Крестовые походы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1270,
+          "source": {
+            "kind": "url",
+            "name": "Eighth Crusade",
+            "url": "https://en.wikipedia.org/wiki/Eighth_Crusade"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Падение Акры",
+      "type": "Событие",
+      "aliases": [
+        "Siege of Acre (1291)"
+      ],
+      "description": "Мамлюкские войска захватили Акру — главный оставшийся центр крестоносцев на побережье Святой земли. Вслед за этим были оставлены и другие материковые опорные пункты. Крестоносные государства на островах продолжили существовать.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Крестовые походы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1291,
+          "source": {
+            "kind": "url",
+            "name": "Siege of Acre (1291)",
+            "url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Лас-Навас-де-Толоса",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Las Navas de Tolosa"
+      ],
+      "description": "Коалиция христианских королевств разгромила войска Альмохадов. Победа ускорила изменение соотношения сил на полуострове, но не означала немедленного завершения Реконкисты.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1212,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Las Navas de Tolosa",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Кордовы Фердинандом III",
+      "type": "Событие",
+      "aliases": [
+        "Siege of Córdoba (1236)"
+      ],
+      "description": "Фердинанд III Кастильский захватил Кордову — бывшую столицу Кордовского халифата. Это был один из главных успехов кастильской экспансии в Андалусии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1236,
+          "source": {
+            "kind": "url",
+            "name": "Siege of Córdoba (1236)",
+            "url": "https://en.wikipedia.org/wiki/Siege_of_C%C3%B3rdoba_(1236)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Валенсии Хайме I",
+      "type": "Событие",
+      "aliases": [
+        "Conquest of Valencia"
+      ],
+      "description": "Хайме I Арагонский добился сдачи Валенсии. На завоёванных землях возникло отдельное королевство Валенсия в составе Арагонской короны, а не единого испанского государства.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1238,
+          "source": {
+            "kind": "url",
+            "name": "Conquest of Valencia",
+            "url": "https://en.wikipedia.org/wiki/Conquest_of_Valencia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Утверждение Насридов в Гранаде",
+      "type": "Событие",
+      "aliases": [
+        "Muhammad I of Granada"
+      ],
+      "description": "Мухаммад I ибн Наср утвердился в Гранаде и сделал её своим центром. Начало его самостоятельной власти обычно относят к более раннему 1232 году; карточка проверяет именно утверждение в Гранаде, а не спорное «основание государства».",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1238,
+          "source": {
+            "kind": "url",
+            "name": "Утверждение Насридов в Гранаде",
+            "url": "https://www.alhambra-patronato.es/descubrir/alhambra-y-generalife/historia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Севильи Фердинандом III",
+      "type": "Событие",
+      "aliases": [
+        "Siege of Seville"
+      ],
+      "description": "После длительной осады Фердинанд III овладел Севильей. Вместе со взятием Кордовы это закрепило господство Кастилии над значительной частью долины Гвадалквивира.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Пиренейский полуостров"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1248,
+          "source": {
+            "kind": "url",
+            "name": "Siege of Seville",
+            "url": "https://en.wikipedia.org/wiki/Siege_of_Seville"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Адрианополе",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Adrianople (1205)"
+      ],
+      "description": "Болгарский царь Калоян и его союзники разгромили войско Латинской империи. Император Балдуин I попал в плен. Победа остановила продвижение латинян на Балканах.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Балканы"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1205,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Adrianople (1205)",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople_(1205)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Золотая булла Андраша II",
+      "type": "Событие",
+      "aliases": [
+        "Golden Bull of 1222"
+      ],
+      "description": "Венгерский король Андраш II издал грамоту, закреплявшую привилегии королевских служилых людей и ограничивавшую ряд злоупотреблений власти. Документ стал важным основанием сословных прав в Венгрии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1222,
+          "source": {
+            "kind": "url",
+            "name": "Golden Bull of 1222",
+            "url": "https://en.wikipedia.org/wiki/Golden_Bull_of_1222"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва на Калке",
+      "type": "Событие",
+      "aliases": [
+        "Battle of the Kalka River"
+      ],
+      "description": "Объединённые русско-половецкие силы потерпели поражение от монгольской армии. Это было крупное раннее столкновение, отдельное от нашествия Батыя, начавшегося более десятилетия спустя.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1223,
+          "source": {
+            "kind": "url",
+            "name": "Battle of the Kalka River",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Монгольское нашествие на Русь",
+      "type": "Событие",
+      "aliases": [
+        "Mongol invasion of Kievan Rus'"
+      ],
+      "description": "Войска Батыя разорили многие княжества Руси: от Рязани и Северо-Востока до южных земель и Киева. Здесь показана рамка нашествия на Русь, а не всего западного похода монголов, продолжившегося в Центральной Европе.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Период события",
+          "value": {
+            "start": 1237,
+            "end": 1240
+          },
+          "source": {
+            "kind": "url",
+            "name": "Mongol invasion of Kievan Rus'",
+            "url": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Kievan_Rus%27"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Взятие Киева монголами",
+      "type": "Событие",
+      "aliases": [
+        "Siege of Kiev (1240)"
+      ],
+      "description": "Войска Батыя захватили и разорили Киев. Падение города стало одним из самых значимых эпизодов монгольского нашествия и тяжёлым ударом по южным землям Руси.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1240,
+          "source": {
+            "kind": "url",
+            "name": "Siege of Kiev (1240)",
+            "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Невская битва",
+      "type": "Событие",
+      "aliases": [
+        "Battle of the Neva"
+      ],
+      "description": "Новгородский князь Александр Ярославич разбил шведский отряд у Невы. Масштаб столкновения и отдельные подробности известны ограниченно; позднейшие рассказы не следует принимать за точный отчёт очевидца.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1240,
+          "source": {
+            "kind": "url",
+            "name": "Battle of the Neva",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_the_Neva"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва при Легнице",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Legnica"
+      ],
+      "description": "Монгольская армия разгромила силы под руководством силезского князя Генриха II Благочестивого, погибшего в сражении. Битва была частью монгольского вторжения в польские земли.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1241,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Legnica",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Legnica"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Битва на реке Шайо",
+      "type": "Событие",
+      "aliases": [
+        "Battle of Mohi"
+      ],
+      "description": "Монголы разгромили венгерскую армию Белы IV. Король спасся, но значительная часть страны подверглась разорению. Другое распространённое название — битва при Мохи.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Центральная Европа"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1241,
+          "source": {
+            "kind": "url",
+            "name": "Battle of Mohi",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ледовое побоище",
+      "type": "Событие",
+      "aliases": [
+        "Battle on the Ice"
+      ],
+      "description": "Войско Александра Ярославича победило силы Ливонского отделения Тевтонского ордена и их союзников у Чудского озера. Популярный сюжет о массовом провале рыцарей под лёд не подтверждён ранними источниками.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1242,
+          "source": {
+            "kind": "url",
+            "name": "Battle on the Ice",
+            "url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Коронация Миндовга",
+      "type": "Событие",
+      "aliases": [
+        "Mindaugas"
+      ],
+      "description": "Миндовг принял королевскую корону с одобрения папства после обращения в католичество. Коронация стала важным этапом международного признания Литовского государства; она не означает, что объединение земель началось только тогда.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литва"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1253,
+          "source": {
+            "kind": "url",
+            "name": "Mindaugas",
+            "url": "https://en.wikipedia.org/wiki/Mindaugas"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Возвращение Константинополя византийцами",
+      "type": "Событие",
+      "aliases": [
+        "Reconquest of Constantinople"
+      ],
+      "description": "Войска Никейской империи под командованием Алексея Стратигопула вернули Константинополь. Михаил VIII Палеолог вошёл в восстановленную столицу, а Латинская империя в городе прекратила существование.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Византия"
+      ],
+      "facts": [
+        {
+          "property": "Год события",
+          "value": 1261,
+          "source": {
+            "kind": "url",
+            "name": "Reconquest of Constantinople",
+            "url": "https://en.wikipedia.org/wiki/Reconquest_of_Constantinople"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Филипп II Август",
+      "type": "Человек",
+      "aliases": [
+        "Philip II of France"
+      ],
+      "description": "Укрепил французскую корону, отнял Нормандию у Иоанна Безземельного и победил при Бувине. Период — самостоятельное правление; коронация как соправителя отца состоялась раньше, в 1179 году. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "name": "Philip II of France",
+            "url": "https://en.wikipedia.org/wiki/Philip_II_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1180,
+            "end": 1223
+          },
+          "source": {
+            "kind": "url",
+            "name": "Philip II of France",
+            "url": "https://en.wikipedia.org/wiki/Philip_II_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Капетинги",
+          "source": {
+            "kind": "url",
+            "name": "Philip II of France",
+            "url": "https://en.wikipedia.org/wiki/Philip_II_of_France"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/philip-ii.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+          "license": "Public domain; автор скана или снимка не указан в метаданных Commons",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Людовик IX Святой",
+      "type": "Человек",
+      "aliases": [
+        "Louis IX of France"
+      ],
+      "description": "Король Франции, связанный с укреплением королевского суда и строительством Сент-Шапель. Возглавил Седьмой и Восьмой крестовые походы. В начале его правления регентом была Бланка Кастильская. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "name": "Louis IX of France",
+            "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1226,
+            "end": 1270
+          },
+          "source": {
+            "kind": "url",
+            "name": "Louis IX of France",
+            "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Капетинги",
+          "source": {
+            "kind": "url",
+            "name": "Louis IX of France",
+            "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/louis-ix.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
+          "license": "Public domain; Anonymous Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Филипп IV Красивый",
+      "type": "Человек",
+      "aliases": [
+        "Philip IV of France"
+      ],
+      "description": "Французский король, усиливавший королевское управление и финансовые требования. Самые известные его конфликты с папством и тамплиерами относятся уже к XIV веку; период правления не обрезан границей столетия.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Франция",
+          "source": {
+            "kind": "url",
+            "name": "Philip IV of France",
+            "url": "https://en.wikipedia.org/wiki/Philip_IV_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1285,
+            "end": 1314
+          },
+          "source": {
+            "kind": "url",
+            "name": "Philip IV of France",
+            "url": "https://en.wikipedia.org/wiki/Philip_IV_of_France"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Капетинги",
+          "source": {
+            "kind": "url",
+            "name": "Philip IV of France",
+            "url": "https://en.wikipedia.org/wiki/Philip_IV_of_France"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Иоанн Безземельный",
+      "type": "Человек",
+      "aliases": [
+        "John, King of England"
+      ],
+      "description": "Английский король, потерявший Нормандию и столкнувшийся с восстанием баронов. Скрепил печатью Великую хартию вольностей. Его правление началось в XII веке и продолжилось в XIII. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "John, King of England",
+            "url": "https://en.wikipedia.org/wiki/John,_King_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1199,
+            "end": 1216
+          },
+          "source": {
+            "kind": "url",
+            "name": "John, King of England",
+            "url": "https://en.wikipedia.org/wiki/John,_King_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Плантагенеты",
+          "source": {
+            "kind": "url",
+            "name": "John, King of England",
+            "url": "https://en.wikipedia.org/wiki/John,_King_of_England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/john.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_tomb.jpg",
+          "license": "Public domain; HISTORY OF ENGLAND by SAMUEL R. GARDINER; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Генрих III",
+      "type": "Человек",
+      "aliases": [
+        "Henry III of England"
+      ],
+      "description": "Сын Иоанна Безземельного, ставший королём ребёнком. Его долгое правление включало конфликт вокруг Оксфордских провизий, Вторую баронскую войну и парламент Симона де Монфора. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "Henry III of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_III_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1216,
+            "end": 1272
+          },
+          "source": {
+            "kind": "url",
+            "name": "Henry III of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_III_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Плантагенеты",
+          "source": {
+            "kind": "url",
+            "name": "Henry III of England",
+            "url": "https://en.wikipedia.org/wiki/Henry_III_of_England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/henry-iii.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HenryIII.jpg",
+          "license": "Public domain; Anonymous Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Эдуард I",
+      "type": "Человек",
+      "aliases": [
+        "Edward I of England"
+      ],
+      "description": "Английский король, подчинивший Уэльс и начавший завоевательную войну в Шотландии. При нём был созван «Образцовый парламент». Годы — от вступления на престол, а не от более поздней коронации. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Англия",
+          "source": {
+            "kind": "url",
+            "name": "Edward I of England",
+            "url": "https://en.wikipedia.org/wiki/Edward_I_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1272,
+            "end": 1307
+          },
+          "source": {
+            "kind": "url",
+            "name": "Edward I of England",
+            "url": "https://en.wikipedia.org/wiki/Edward_I_of_England"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Плантагенеты",
+          "source": {
+            "kind": "url",
+            "name": "Edward I of England",
+            "url": "https://en.wikipedia.org/wiki/Edward_I_of_England"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/edward-i.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_I_-_Westminster_Abbey_Sedilia.jpg",
+          "license": "Public domain; Unknown author Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фридрих II",
+      "type": "Человек",
+      "aliases": [
+        "Frederick II, Holy Roman Emperor"
+      ],
+      "description": "Император из династии Штауфенов, также король Сицилии. Издал Мельфийские конституции и добился возвращения Иерусалима по соглашению. Учебный период здесь относится только к императорскому титулу; Сицилией он правил с 1198 года. Изображение, если показано, служит иллюстрацией и не проверяется как достоверный портрет. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Священная Римская империя"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Священная Римская империя",
+          "source": {
+            "kind": "url",
+            "name": "Frederick II, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Императорская власть",
+          "value": {
+            "start": 1220,
+            "end": 1250
+          },
+          "source": {
+            "kind": "url",
+            "name": "Frederick II, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Гогенштауфены",
+          "source": {
+            "kind": "url",
+            "name": "Frederick II, Holy Roman Emperor",
+            "url": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/frederick-ii.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_II_and_eagle.jpg",
+          "license": "Public domain; Unknown author Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Рудольф I Габсбург",
+      "type": "Человек",
+      "aliases": [
+        "Rudolf I of Germany"
+      ],
+      "description": "Первый римско-германский король из династии Габсбургов. Победил Пржемысла Отакара II и закрепил австрийские владения за своей семьёй. Императорской коронации не проходил: называть его коронованным императором неверно. Изображение, если показано, служит иллюстрацией и не проверяется как достоверный портрет. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Германское королевство"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Германское королевство",
+          "source": {
+            "kind": "url",
+            "name": "Rudolf I of Germany",
+            "url": "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Правление в Германии",
+          "value": {
+            "start": 1273,
+            "end": 1291
+          },
+          "source": {
+            "kind": "url",
+            "name": "Rudolf I of Germany",
+            "url": "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Габсбурги",
+          "source": {
+            "kind": "url",
+            "name": "Rudolf I of Germany",
+            "url": "https://en.wikipedia.org/wiki/Rudolf_I_of_Germany"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/rudolf.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaiser_Rudolf_I._1275.jpg",
+          "license": "Public domain; Wolfgang Sauber; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Пржемысл Отакар II",
+      "type": "Человек",
+      "aliases": [
+        "Ottokar II of Bohemia"
+      ],
+      "description": "Чешский король, распространивший власть на австрийские земли. Отказался признать притязания Рудольфа Габсбурга и погиб в битве при Дюрнкруте. Период относится к чешскому престолу.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Чехия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Чехия",
+          "source": {
+            "kind": "url",
+            "name": "Ottokar II of Bohemia",
+            "url": "https://en.wikipedia.org/wiki/Ottokar_II_of_Bohemia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1253,
+            "end": 1278
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ottokar II of Bohemia",
+            "url": "https://en.wikipedia.org/wiki/Ottokar_II_of_Bohemia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Пржемысловичи",
+          "source": {
+            "kind": "url",
+            "name": "Ottokar II of Bohemia",
+            "url": "https://en.wikipedia.org/wiki/Ottokar_II_of_Bohemia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Фердинанд III",
+      "type": "Человек",
+      "aliases": [
+        "Ferdinand III of Castile"
+      ],
+      "description": "Король Кастилии, с 1230 года также король Леона. Завоевал Кордову и Севилью. В учебном периоде указано правление в Кастилии, а не начало его власти в Леоне. Изображение, если показано, служит иллюстрацией и не проверяется как достоверный портрет.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Кастилия и Леон"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Кастилия и Леон",
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand III of Castile",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_III_of_Castile"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Правление в Кастилии",
+          "value": {
+            "start": 1217,
+            "end": 1252
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand III of Castile",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_III_of_Castile"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Бургундская династия",
+          "source": {
+            "kind": "url",
+            "name": "Ferdinand III of Castile",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_III_of_Castile"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Хайме I",
+      "type": "Человек",
+      "aliases": [
+        "James I of Aragon"
+      ],
+      "description": "Арагонский король, прозванный Завоевателем. Подчинил Майорку и Валенсию, расширив владения Арагонской короны. Объединения всех испанских королевств при нём не произошло.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Арагонская корона"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Арагонская корона",
+          "source": {
+            "kind": "url",
+            "name": "James I of Aragon",
+            "url": "https://en.wikipedia.org/wiki/James_I_of_Aragon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1213,
+            "end": 1276
+          },
+          "source": {
+            "kind": "url",
+            "name": "James I of Aragon",
+            "url": "https://en.wikipedia.org/wiki/James_I_of_Aragon"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Барселонский дом",
+          "source": {
+            "kind": "url",
+            "name": "James I of Aragon",
+            "url": "https://en.wikipedia.org/wiki/James_I_of_Aragon"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Альфонсо X Мудрый",
+      "type": "Человек",
+      "aliases": [
+        "Alfonso X of Castile"
+      ],
+      "description": "Король Кастилии и Леона, покровитель учёных, переводчиков и составителей правовых сводов. С его двором связано создание «Кантиг Святой Марии». Не следует считать его единоличным автором всех произведений, созданных при дворе.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Кастилия и Леон"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Кастилия и Леон",
+          "source": {
+            "kind": "url",
+            "name": "Alfonso X of Castile",
+            "url": "https://en.wikipedia.org/wiki/Alfonso_X_of_Castile"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1252,
+            "end": 1284
+          },
+          "source": {
+            "kind": "url",
+            "name": "Alfonso X of Castile",
+            "url": "https://en.wikipedia.org/wiki/Alfonso_X_of_Castile"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Бургундская династия",
+          "source": {
+            "kind": "url",
+            "name": "Alfonso X of Castile",
+            "url": "https://en.wikipedia.org/wiki/Alfonso_X_of_Castile"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Михаил VIII Палеолог",
+      "type": "Человек",
+      "aliases": [
+        "Michael VIII Palaiologos"
+      ],
+      "description": "Пришёл к императорской власти в Никее в 1259 году, первоначально как соправитель Иоанна IV. После возвращения Константинополя в 1261 году правил восстановленной империей из столицы. Учебный период включает никейский этап. Изображение, если показано, служит иллюстрацией и не проверяется как достоверный портрет.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Византийская империя"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Византийская империя",
+          "source": {
+            "kind": "url",
+            "name": "Michael VIII Palaiologos",
+            "url": "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Императорская власть",
+          "value": {
+            "start": 1259,
+            "end": 1282
+          },
+          "source": {
+            "kind": "url",
+            "name": "Michael VIII Palaiologos",
+            "url": "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Палеологи",
+          "source": {
+            "kind": "url",
+            "name": "Michael VIII Palaiologos",
+            "url": "https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Иван Асень II",
+      "type": "Человек",
+      "aliases": [
+        "Ivan Asen II"
+      ],
+      "description": "Болгарский царь, при котором Второе Болгарское царство достигло большого влияния на Балканах. Его важнейшая военная победа — при Клокотнице в 1230 году.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Болгарское царство"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Болгарское царство",
+          "source": {
+            "kind": "url",
+            "name": "Ivan Asen II",
+            "url": "https://en.wikipedia.org/wiki/Ivan_Asen_II"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1218,
+            "end": 1241
+          },
+          "source": {
+            "kind": "url",
+            "name": "Ivan Asen II",
+            "url": "https://en.wikipedia.org/wiki/Ivan_Asen_II"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Асени",
+          "source": {
+            "kind": "url",
+            "name": "Ivan Asen II",
+            "url": "https://en.wikipedia.org/wiki/Ivan_Asen_II"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Бела IV",
+      "type": "Человек",
+      "aliases": [
+        "Béla IV of Hungary"
+      ],
+      "description": "Венгерский король, переживший разгром своей армии монголами на реке Шайо. После ухода захватчиков организовывал восстановление страны и укрепление обороны.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Венгрия"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Венгрия",
+          "source": {
+            "kind": "url",
+            "name": "Béla IV of Hungary",
+            "url": "https://en.wikipedia.org/wiki/B%C3%A9la_IV_of_Hungary"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период правления",
+          "value": {
+            "start": 1235,
+            "end": 1270
+          },
+          "source": {
+            "kind": "url",
+            "name": "Béla IV of Hungary",
+            "url": "https://en.wikipedia.org/wiki/B%C3%A9la_IV_of_Hungary"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Арпады",
+          "source": {
+            "kind": "url",
+            "name": "Béla IV of Hungary",
+            "url": "https://en.wikipedia.org/wiki/B%C3%A9la_IV_of_Hungary"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Александр Невский",
+      "type": "Человек",
+      "aliases": [
+        "Alexander Nevsky"
+      ],
+      "description": "Князь, связанный с Невской битвой и Ледовым побоищем. На владимирском престоле взаимодействовал с ордынской властью. Учебный период относится к великому княжению Владимирскому, а не к его неоднократному княжению в Новгороде. Изображение, если показано, служит иллюстрацией и не проверяется как достоверный портрет.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Владимиро-Суздальская земля"
+      ],
+      "facts": [
+        {
+          "property": "Государство правления",
+          "value": "Владимиро-Суздальская земля",
+          "source": {
+            "kind": "url",
+            "name": "Alexander Nevsky",
+            "url": "https://en.wikipedia.org/wiki/Alexander_Nevsky"
+          },
+          "verification": "verified",
+          "learnable": false
+        },
+        {
+          "property": "Великое княжение Владимирское",
+          "value": {
+            "start": 1252,
+            "end": 1263
+          },
+          "source": {
+            "kind": "url",
+            "name": "Alexander Nevsky",
+            "url": "https://en.wikipedia.org/wiki/Alexander_Nevsky"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Династия",
+          "value": "Рюриковичи",
+          "source": {
+            "kind": "url",
+            "name": "Alexander Nevsky",
+            "url": "https://en.wikipedia.org/wiki/Alexander_Nevsky"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Симон де Монфор",
+      "type": "Человек",
+      "aliases": [
+        "Simon de Montfort, 6th Earl of Leicester"
+      ],
+      "description": "Граф Лестер возглавил борьбу баронов против Генриха III и созвал парламент 1265 года. Погиб при Ившеме. Его не следует путать с одноимённым отцом — участником Альбигойского похода.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Англия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Лидер баронской оппозиции Генриху III",
+          "source": {
+            "kind": "url",
+            "name": "Simon de Montfort, 6th Earl of Leicester",
+            "url": "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Уильям Уоллес",
+      "type": "Человек",
+      "aliases": [
+        "William Wallace"
+      ],
+      "description": "Шотландский предводитель, совместно с Эндрю Мореем победивший при Стерлингском мосту. Действовал до возвышения Роберта Брюса. Не был королём Шотландии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Британские острова"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Один из предводителей шотландского сопротивления Англии",
+          "source": {
+            "kind": "url",
+            "name": "William Wallace",
+            "url": "https://en.wikipedia.org/wiki/William_Wallace"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Бланка Кастильская",
+      "type": "Человек",
+      "aliases": [
+        "Blanche of Castile"
+      ],
+      "description": "Мать Людовика IX, управлявшая Францией во время его несовершеннолетия и позднее в период его отсутствия в крестовом походе. Сохранила власть Капетингов в условиях баронского сопротивления. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Франция"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Регент Франции при Людовике IX",
+          "source": {
+            "kind": "url",
+            "name": "Blanche of Castile",
+            "url": "https://en.wikipedia.org/wiki/Blanche_of_Castile"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/blanche.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blancheofcastile.jpg",
+          "license": "Public domain; Anonymous Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Карл I Анжуйский",
+      "type": "Человек",
+      "aliases": [
+        "Charles I of Anjou"
+      ],
+      "description": "Брат Людовика IX, получивший сицилийскую корону и победивший Манфреда при Беневенто. После Сицилийской вечерни потерял остров, сохранив материковые владения. Из-за разделения королевства его власть не сведена к одному простому периоду.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Империя и Италия"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Основатель анжуйской власти в Южной Италии",
+          "source": {
+            "kind": "url",
+            "name": "Charles I of Anjou",
+            "url": "https://en.wikipedia.org/wiki/Charles_I_of_Anjou"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Даниил Романович",
+      "type": "Человек",
+      "aliases": [
+        "Daniel of Galicia"
+      ],
+      "description": "Правитель Галицко-Волынской земли, пытавшийся укрепить свои владения после монгольского нашествия. Получил королевскую корону через папского легата. Его сложная борьба за отдельные престолы не сведена к одному периоду; точный год коронации здесь не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Русь"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Правитель Галицко-Волынской земли, получивший королевскую корону",
+          "source": {
+            "kind": "url",
+            "name": "Daniel of Galicia",
+            "url": "https://en.wikipedia.org/wiki/Daniel_of_Galicia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Миндовг",
+      "type": "Человек",
+      "aliases": [
+        "Mindaugas"
+      ],
+      "description": "Один из главных объединителей литовских земель. Принял католичество и был коронован в 1253 году. Начало его фактической власти датируется условно, поэтому полный период не предлагается как точное знание.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литва"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Первый коронованный король Литвы",
+          "source": {
+            "kind": "url",
+            "name": "Mindaugas",
+            "url": "https://en.wikipedia.org/wiki/Mindaugas"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Батый",
+      "type": "Человек",
+      "aliases": [
+        "Batu Khan"
+      ],
+      "description": "Внук Чингисхана, возглавивший западный поход монголов, включавший нашествие на Русь и вторжение в Центральную Европу. В этой колоде изучается его роль в европейской истории, а не подробности всей монгольской династии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Монгольские походы"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Руководитель западного похода монголов",
+          "source": {
+            "kind": "url",
+            "name": "Batu Khan",
+            "url": "https://en.wikipedia.org/wiki/Batu_Khan"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Иннокентий III",
+      "type": "Человек",
+      "aliases": [
+        "Pope Innocent III"
+      ],
+      "description": "Один из наиболее влиятельных пап Средневековья. При нём начались Четвёртый и Альбигойский походы и состоялся Четвёртый Латеранский собор. Его понтификат начался ещё в XII веке. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Церковная должность",
+          "value": "папа римский",
+          "source": {
+            "kind": "url",
+            "name": "Pope Innocent III",
+            "url": "https://en.wikipedia.org/wiki/Pope_Innocent_III"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Период понтификата",
+          "value": {
+            "start": 1198,
+            "end": 1216
+          },
+          "source": {
+            "kind": "url",
+            "name": "Pope Innocent III",
+            "url": "https://en.wikipedia.org/wiki/Pope_Innocent_III"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/innocent.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Innocent_III_(Monastery_of_Subiaco).jpg",
+          "license": "Public domain; Carlo Raso; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Франциск Ассизский",
+      "type": "Человек",
+      "aliases": [
+        "Francis of Assisi"
+      ],
+      "description": "Итальянский проповедник, связавший религиозную жизнь с добровольной бедностью и служением. Его последователи образовали орден братьев меньших. Окончательная редакция устава получила папское утверждение в 1223 году. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Основатель францисканского движения",
+          "source": {
+            "kind": "url",
+            "name": "Francis of Assisi",
+            "url": "https://en.wikipedia.org/wiki/Francis_of_Assisi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/francis.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+          "license": "Public domain; Parzi; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Доминик",
+      "type": "Человек",
+      "aliases": [
+        "Saint Dominic"
+      ],
+      "description": "Кастильский священнослужитель, основатель доминиканского ордена. Его движение делало упор на проповедь, образование и борьбу с ересями. Орден был официально утверждён в 1216 году. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Церковь"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Основатель ордена проповедников",
+          "source": {
+            "kind": "url",
+            "name": "Saint Dominic",
+            "url": "https://en.wikipedia.org/wiki/Saint_Dominic"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/dominic.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SaintDominic.jpg",
+          "license": "Public domain; Claudio Coello; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фома Аквинский",
+      "type": "Человек",
+      "aliases": [
+        "Thomas Aquinas"
+      ],
+      "description": "Доминиканский мыслитель, связавший христианское богословие с философией Аристотеля. Автор «Суммы теологии». Пытался согласовать рациональное рассуждение и истины веры. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Богослов-схоласт, автор «Суммы теологии»",
+          "source": {
+            "kind": "url",
+            "name": "Thomas Aquinas",
+            "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/aquinas.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg",
+          "license": "Public domain; Carlo Crivelli; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Фибоначчи",
+      "type": "Человек",
+      "aliases": [
+        "Fibonacci"
+      ],
+      "description": "Леонардо Пизанский, известный как Фибоначчи, описал индийско-арабскую запись чисел и практические способы вычислений для европейских читателей. Он не изобрёл эти цифры; его книга помогала их распространению. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Математик, автор «Книги абака»",
+          "source": {
+            "kind": "url",
+            "name": "Fibonacci",
+            "url": "https://en.wikipedia.org/wiki/Fibonacci"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/fibonacci.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_Fibonacci.JPG",
+          "license": "CC BY-SA 4.0; Taty2007; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Роджер Бэкон",
+      "type": "Человек",
+      "aliases": [
+        "Roger Bacon"
+      ],
+      "description": "Английский учёный и францисканец, подчёркивавший роль математики, языков и опыта в познании. Его идеи не стоит отождествлять с уже сложившейся современной экспериментальной наукой.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Францисканский мыслитель, автор «Большого сочинения»",
+          "source": {
+            "kind": "url",
+            "name": "Roger Bacon",
+            "url": "https://en.wikipedia.org/wiki/Roger_Bacon"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Снорри Стурлусон",
+      "type": "Человек",
+      "aliases": [
+        "Snorri Sturluson"
+      ],
+      "description": "Исландский политический деятель и писатель. Ему традиционно приписывается «Младшая Эдда» — руководство по поэтике, сохраняющее рассказы о скандинавских богах и героях.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Исландский автор, связанный с «Младшей Эддой»",
+          "source": {
+            "kind": "url",
+            "name": "Snorri Sturluson",
+            "url": "https://en.wikipedia.org/wiki/Snorri_Sturluson"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Марко Поло",
+      "type": "Человек",
+      "aliases": [
+        "Marco Polo"
+      ],
+      "description": "Венецианский путешественник, чьи рассказы об Азии были записаны при участии Рустикелло Пизанского. Его книга повлияла на европейские представления о дальних странах; не все её детали можно принимать буквально. Изображение служит исторической иллюстрацией; достоверность внешности не проверяется.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Венецианский путешественник, рассказчик «Книги о разнообразии мира»",
+          "source": {
+            "kind": "url",
+            "name": "Marco Polo",
+            "url": "https://en.wikipedia.org/wiki/Marco_Polo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/marco.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png",
+          "license": "Public domain; Unknown author Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ]
+    },
+    {
+      "name": "Иаков Ворагинский",
+      "type": "Человек",
+      "aliases": [
+        "Jacobus de Voragine"
+      ],
+      "description": "Доминиканский проповедник и позднее архиепископ Генуи. Составил влиятельное собрание житий святых «Золотая легенда», широко читавшееся и использовавшееся художниками.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Составитель «Золотой легенды»",
+          "source": {
+            "kind": "url",
+            "name": "Jacobus de Voragine",
+            "url": "https://en.wikipedia.org/wiki/Jacobus_de_Voragine"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "«Книга абака»",
+      "type": "Книга",
+      "aliases": [
+        "Liber Abaci"
+      ],
+      "description": "Первая редакция книги Леонардо Пизанского появилась в 1202 году, переработанная — в 1228-м. В ней рассматриваются вычисления, торговые задачи и алгебра. Книга не является изобретением десятичной записи чисел. На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Фибоначчи",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Liber Abaci",
+            "url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Индийско-арабская запись чисел и практическая арифметика",
+          "source": {
+            "kind": "url",
+            "name": "Liber Abaci",
+            "url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Год первой редакции",
+          "value": 1202,
+          "source": {
+            "kind": "url",
+            "name": "Fibonacci’s Liber Abaci",
+            "url": "https://old.maa.org/press/periodicals/convergence/fibonaccis-liber-abaci"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/liber-abaci.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liber_abbaci_magliab_f124r.jpg",
+          "license": "Public domain; автор скана или снимка не указан в метаданных Commons",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Сумма теологии»",
+      "type": "Книга",
+      "aliases": [
+        "Summa Theologica"
+      ],
+      "description": "Незавершённое сочинение Фомы Аквинского, организованное как последовательность вопросов и возражений. Создавалось в последние годы его жизни; разные справочники несколько по-разному датируют начало работы. Точный год здесь не проверяется. На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Фома Аквинский",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Summa Theologica",
+            "url": "https://en.wikipedia.org/wiki/Summa_Theologica"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Систематическое изложение христианского богословия",
+          "source": {
+            "kind": "url",
+            "name": "Summa Theologica",
+            "url": "https://en.wikipedia.org/wiki/Summa_Theologica"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/summa.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SummaTheologiae.jpg",
+          "license": "Public domain; автор скана или снимка не указан в метаданных Commons",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Большое сочинение»",
+      "type": "Книга",
+      "aliases": [
+        "Opus Majus"
+      ],
+      "description": "Роджер Бэкон подготовил сочинение для папы Климента IV в 1267 году. Оно охватывает философию, языки, математику, оптику и другие области знания. Дата дана в описании, основное знание — автор и тема. На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Роджер Бэкон",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Opus Majus",
+            "url": "https://en.wikipedia.org/wiki/Opus_Majus"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Программа изучения наук, языков и опыта",
+          "source": {
+            "kind": "url",
+            "name": "Opus Majus",
+            "url": "https://en.wikipedia.org/wiki/Opus_Majus"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/opus-majus.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacon_-_Opus_maius,_1750_-_4325246.tif",
+          "license": "Public domain; Bacon, Roger; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Золотая легенда»",
+      "type": "Книга",
+      "aliases": [
+        "Golden Legend"
+      ],
+      "description": "Собрание житий, составленное Иаковом Ворагинским примерно в 1260-е годы. Сочинение стало одним из самых распространённых текстов позднесредневековой Европы и важным источником сюжетов для искусства. На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Иаков Ворагинский",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Golden Legend",
+            "url": "https://en.wikipedia.org/wiki/Golden_Legend"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Жития святых и церковные праздники",
+          "source": {
+            "kind": "url",
+            "name": "Golden Legend",
+            "url": "https://en.wikipedia.org/wiki/Golden_Legend"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/golden-legend.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbria,_jacopo_da_varazze,_leggenda_aurea,_1290_ca._01.jpg",
+          "license": "CC BY 3.0; Sailko; https://creativecommons.org/licenses/by/3.0",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Роман о Розе»",
+      "type": "Книга",
+      "aliases": [
+        "Roman de la Rose"
+      ],
+      "description": "Гийом де Лоррис создал первую часть примерно в 1230-е годы. Жан де Мён написал значительно более длинное продолжение позднее в XIII веке. У произведения два автора; вопрос с единственным правильным именем был бы неверным. На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Гийом де Лоррис",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Roman de la Rose",
+            "url": "https://en.wikipedia.org/wiki/Roman_de_la_Rose"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Жан де Мён",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Roman de la Rose",
+            "url": "https://en.wikipedia.org/wiki/Roman_de_la_Rose"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Аллегорическое повествование о любви",
+          "source": {
+            "kind": "url",
+            "name": "Roman de la Rose",
+            "url": "https://en.wikipedia.org/wiki/Roman_de_la_Rose"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/roman-rose.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Roman_de_la_Rose.jpg",
+          "license": "Public domain; Guillaume de Lorris, Jean de Meun (Meung); ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Младшая Эдда»",
+      "type": "Книга",
+      "aliases": [
+        "Prose Edda"
+      ],
+      "description": "Прозаическое руководство по поэтике, традиционно приписываемое Снорри Стурлусону. Создано примерно в 1220-е годы и сохраняет многие мифологические сюжеты. Это не то же произведение, что анонимная «Старшая Эдда». На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Снорри Стурлусон",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Prose Edda",
+            "url": "https://en.wikipedia.org/wiki/Prose_Edda"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Скандинавская мифология и искусство скальдической поэзии",
+          "source": {
+            "kind": "url",
+            "name": "Prose Edda",
+            "url": "https://en.wikipedia.org/wiki/Prose_Edda"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/prose-edda.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edda.jpg",
+          "license": "Public domain; Unknown author Unknown author; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Книга о разнообразии мира»",
+      "type": "Книга",
+      "aliases": [
+        "The Travels of Marco Polo"
+      ],
+      "description": "Книга основана на рассказах Марко Поло и записана при участии Рустикелло Пизанского, вероятно в генуэзском заключении около 1298 года. Существуют многочисленные версии текста и названия, включая «Миллион» и «Книгу чудес мира». На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Марко Поло",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Travels of Marco Polo",
+            "url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Рустикелло Пизанский",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "The Travels of Marco Polo",
+            "url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Путешествия и страны Азии",
+          "source": {
+            "kind": "url",
+            "name": "The Travels of Marco Polo",
+            "url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/marco-book.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marco_Polo_-_Battle_of_the_King_of_Burma_against_the_Mongols.jpg",
+          "license": "Public domain; Maître de la Mazarine et al. .; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": [
+        "Авторы произведения"
+      ]
+    },
+    {
+      "name": "«Кантиги Святой Марии»",
+      "type": "Книга",
+      "aliases": [
+        "Cantigas de Santa Maria"
+      ],
+      "description": "Собрание религиозных песен на галисийско-португальском языке, созданное при дворе Альфонсо X во второй половине XIII века. Участие короля и его мастерской не означает, что он единолично сочинил все тексты и мелодии. На иллюстрации — страница или издание произведения, не обязательно авторская рукопись.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Наука и культура"
+      ],
+      "facts": [
+        {
+          "property": "Заказчик произведения",
+          "value": {
+            "name": "Альфонсо X Мудрый",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Cantigas de Santa Maria",
+            "url": "https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Тема произведения",
+          "value": "Песни о чудесах Девы Марии",
+          "source": {
+            "kind": "url",
+            "name": "Cantigas de Santa Maria",
+            "url": "https://en.wikipedia.org/wiki/Cantigas_de_Santa_Maria"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/cantigas.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anafil_players,_Cantigas_de_Santa_Maria,_Bl-2_286R_cropped_with_music.jpg",
+          "license": "Public domain; The court of Alfonso X (1251-1284) From the Patrimonio Nacional website:\" we can affirm that it; ",
+          "primary": true,
+          "recognition": false
+        }
+      ],
+      "completeProperties": []
+    },
+    {
+      "name": "Гийом де Лоррис",
+      "type": "Человек",
+      "aliases": [
+        "Guillaume de Lorris"
+      ],
+      "description": "Французский поэт, автор первой части «Романа о Розе». Его текст был продолжен Жаном де Мёном спустя несколько десятилетий.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Жан де Мён",
+      "type": "Человек",
+      "aliases": [
+        "Jean de Meun"
+      ],
+      "description": "Французский поэт, автор большого продолжения «Романа о Розе». Развил и существенно изменил начатое Гийомом де Лоррисом произведение.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Рустикелло Пизанский",
+      "type": "Человек",
+      "aliases": [
+        "Rustichello da Pisa"
+      ],
+      "description": "Писатель из Пизы, участвовавший в записи рассказов Марко Поло. Объявлен справочной сущностью при книге и не добавлен как отдельная обязательная карточка.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Литература"
+      ],
+      "facts": [],
+      "images": []
+    },
+    {
+      "name": "Сент-Шапель",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Sainte-Chapelle"
+      ],
+      "description": "Дворцовая капелла Людовика IX в Париже, освящённая в 1248 году для хранения реликвий Страстей Христовых. Особенно известна высокими витражами верхней капеллы. Год освящения не означает завершения всех позднейших переделок.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Париж",
+          "source": {
+            "kind": "url",
+            "name": "Sainte-Chapelle",
+            "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Лучистая готика",
+          "source": {
+            "kind": "url",
+            "name": "Sainte-Chapelle",
+            "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/sainte-chapelle.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+          "license": "CC BY-SA 2.5; Didier B ( Sam67fr ); https://creativecommons.org/licenses/by-sa/2.5",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Амьенский собор",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Amiens Cathedral"
+      ],
+      "description": "Один из наиболее целостных соборов зрелой французской готики, начатый в 1220 году. Отличается высоким нефом и богатой скульптурой. Вопросы об изображении проверяют узнавание здания, а не дату каждого этапа строительства.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Амьен",
+          "source": {
+            "kind": "url",
+            "name": "Amiens Cathedral",
+            "url": "https://en.wikipedia.org/wiki/Amiens_Cathedral"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Готика",
+          "source": {
+            "kind": "url",
+            "name": "Amiens Cathedral",
+            "url": "https://en.wikipedia.org/wiki/Amiens_Cathedral"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/amiens.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Amiens_-_Cath%C3%A9drale_Notre-Dame_(1).JPG",
+          "license": "CC BY 3.0; Jean-Pol GRANDMONT; https://creativecommons.org/licenses/by/3.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Собор Солсбери",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Salisbury Cathedral"
+      ],
+      "description": "Основной объём собора построен в XIII веке и освящён в 1258 году. Знаменитая высокая башня со шпилем появилась позднее, в XIV веке. На современном фото видны элементы разных строительных этапов.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Солсбери",
+          "source": {
+            "kind": "url",
+            "name": "Salisbury Cathedral",
+            "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Английская готика",
+          "source": {
+            "kind": "url",
+            "name": "Salisbury Cathedral",
+            "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/salisbury.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SalisburyCathedral-wyrdlight-EastExt.jpg",
+          "license": "CC BY-SA 4.0; Antony McCallum: Who is the uploader, photographer, full copyright owner and proprietor of Wyrd; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Базилика Святого Франциска в Ассизи",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Basilica of Saint Francis of Assisi"
+      ],
+      "description": "Двухуровневая базилика, строительство которой началось после смерти и канонизации Франциска Ассизского в 1228 году. Известна росписями; атрибуция отдельных циклов обсуждается, поэтому единый автор всех фресок не задаётся.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Ассизи",
+          "source": {
+            "kind": "url",
+            "name": "Basilica of Saint Francis of Assisi",
+            "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Francis_of_Assisi"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Готика",
+          "source": {
+            "kind": "url",
+            "name": "Basilica of Saint Francis of Assisi",
+            "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Francis_of_Assisi"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/assisi.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_2.JPG",
+          "license": "Public domain; Berthold Werner; ",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Кастель-дель-Монте",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Castel del Monte, Apulia"
+      ],
+      "description": "Замок Фридриха II в Апулии с восьмиугольным планом и восемью восьмиугольными башнями. Документ о строительных работах относится к 1240 году; точный момент завершения и исходное назначение не сводятся к бесспорной одной дате.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Андрия",
+          "source": {
+            "kind": "url",
+            "name": "Castel del Monte, Apulia",
+            "url": "https://en.wikipedia.org/wiki/Castel_del_Monte,_Apulia"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Средневековая архитектура эпохи Фридриха II",
+          "source": {
+            "kind": "url",
+            "name": "Castel del Monte, Apulia",
+            "url": "https://en.wikipedia.org/wiki/Castel_del_Monte,_Apulia"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/castel-del-monte.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castel_del_Monte_-_Andria.jpg",
+          "license": "CC BY-SA 4.0; ParisTaras; https://creativecommons.org/licenses/by-sa/4.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Альгамбра",
+      "type": "Архитектурный памятник",
+      "aliases": [
+        "Alhambra"
+      ],
+      "description": "Дворцово-крепостной комплекс Гранады, превращавшийся в резиденцию Насридов с XIII века. Многие самые известные дворцы и дворы созданы в XIV веке. Современный вид комплекса не означает, что все показанные постройки уже стояли в XIII столетии.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Архитектура"
+      ],
+      "facts": [
+        {
+          "property": "Город памятника",
+          "value": "Гранада",
+          "source": {
+            "kind": "url",
+            "name": "Alhambra",
+            "url": "https://en.wikipedia.org/wiki/Alhambra"
+          },
+          "verification": "verified"
+        },
+        {
+          "property": "Архитектурная традиция",
+          "value": "Насридская архитектура",
+          "source": {
+            "kind": "url",
+            "name": "Alhambra",
+            "url": "https://en.wikipedia.org/wiki/Alhambra"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/alhambra.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patio_de_los_Arrayanes_Alhambra_2014.jpg",
+          "license": "CC BY-SA 3.0; Tuxyso; https://creativecommons.org/licenses/by-sa/3.0",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Чимабуэ",
+      "type": "Человек",
+      "aliases": [
+        "Cimabue"
+      ],
+      "description": "Флорентийский живописец конца XIII века, автор «Маэсты Санта-Тринита». Его произведения соединяют византийскую традицию с поисками большей объёмности и выразительности. Не все приписывавшиеся ему работы имеют бесспорную атрибуцию.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Историческая роль",
+          "value": "Флорентийский живописец, автор «Маэсты Санта-Тринита»",
+          "source": {
+            "kind": "url",
+            "name": "Cimabue",
+            "url": "https://en.wikipedia.org/wiki/Cimabue"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "«Маэста Санта-Тринита»",
+      "type": "Картина",
+      "aliases": [
+        "Santa Trinita Maestà"
+      ],
+      "description": "Большой алтарный образ Чимабуэ с Богоматерью на троне, ангелами и пророками. Создан примерно в 1290–1300 годах для церкви Санта-Тринита во Флоренции; хранится в Уффици. Приблизительная датировка не проверяется как точный год.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Искусство"
+      ],
+      "facts": [
+        {
+          "property": "Авторы произведения",
+          "value": {
+            "name": "Чимабуэ",
+            "type": "Человек"
+          },
+          "source": {
+            "kind": "url",
+            "name": "Уффици: Маэста Санта-Тринита",
+            "url": "https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-and-prophets-santa-trinita-maesta"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": [
+        {
+          "file": "media/cimabue-maesta.webp",
+          "role": "image",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg",
+          "license": "Public domain; Cimabue; ",
+          "primary": true,
+          "recognition": true
+        }
+      ]
+    },
+    {
+      "name": "Гвельфы и гибеллины",
+      "type": "Понятие",
+      "aliases": [
+        "Guelphs and Ghibellines"
+      ],
+      "description": "Названия политических группировок средневековой Италии. Гвельфов обычно связывают с папством, гибеллинов — с императором, но городские и семейные интересы часто были важнее простой общей схемы.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Итальянские группировки, связанные с папской и имперской сторонами",
+          "source": {
+            "kind": "url",
+            "name": "Guelphs and Ghibellines",
+            "url": "https://en.wikipedia.org/wiki/Guelphs_and_Ghibellines"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Нищенствующие ордена",
+      "type": "Понятие",
+      "aliases": [
+        "Mendicant orders"
+      ],
+      "description": "Новый тип религиозных объединений, особенно заметный в XIII веке. Наиболее известны францисканцы и доминиканцы. Их деятельность была тесно связана с городами и университетами.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Ордена с идеалом бедности, городской проповедью и учёностью",
+          "source": {
+            "kind": "url",
+            "name": "Mendicant orders",
+            "url": "https://en.wikipedia.org/wiki/Mendicant_orders"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Схоластика",
+      "type": "Понятие",
+      "aliases": [
+        "Scholasticism"
+      ],
+      "description": "Метод интеллектуальной работы с авторитетными текстами, вопросами и возражениями. Схоластика возникла раньше XIII века, но в этом столетии достигла расцвета, в частности в трудах Фомы Аквинского. Единственного года её «основания» нет.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Школьная и университетская мысль, основанная на логическом разборе вопросов",
+          "source": {
+            "kind": "url",
+            "name": "Scholasticism",
+            "url": "https://en.wikipedia.org/wiki/Scholasticism"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    },
+    {
+      "name": "Ганза",
+      "type": "Понятие",
+      "aliases": [
+        "Hanseatic League"
+      ],
+      "description": "Сеть торговых связей и союзов купцов и городов Балтийского и Северного морей, развивавшаяся постепенно. В XIII веке связи укреплялись, но единственного общепринятого дня или года основания Ганзы нет.",
+      "tags": [
+        "XIII век",
+        "История Европы",
+        "Общество и культура"
+      ],
+      "facts": [
+        {
+          "property": "Краткое определение",
+          "value": "Торговое объединение купцов и городов Северной Европы",
+          "source": {
+            "kind": "url",
+            "name": "Hanseatic League",
+            "url": "https://en.wikipedia.org/wiki/Hanseatic_League"
+          },
+          "verification": "verified"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "deck": {
+    "name": "XIII век — Европа",
+    "description": "Европейская история: события, правители, книги, архитектура и искусство.",
+    "members": [
+      {
+        "name": "Потеря Нормандии Иоанном Безземельным",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Бувине",
+        "type": "Событие"
+      },
+      {
+        "name": "Великая хартия вольностей",
+        "type": "Событие"
+      },
+      {
+        "name": "Оксфордские провизии",
+        "type": "Событие"
+      },
+      {
+        "name": "Вторая баронская война",
+        "type": "Событие"
+      },
+      {
+        "name": "Парламент Симона де Монфора",
+        "type": "Событие"
+      },
+      {
+        "name": "Последняя кампания Эдуарда I в Уэльсе",
+        "type": "Событие"
+      },
+      {
+        "name": "Изгнание евреев из Англии",
+        "type": "Событие"
+      },
+      {
+        "name": "«Образцовый парламент»",
+        "type": "Событие"
+      },
+      {
+        "name": "Первая война за независимость Шотландии",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Стерлингском мосту",
+        "type": "Событие"
+      },
+      {
+        "name": "Золотая Сицилийская булла",
+        "type": "Событие"
+      },
+      {
+        "name": "Мельфийские конституции",
+        "type": "Событие"
+      },
+      {
+        "name": "Великое междуцарствие",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Беневенто",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Дюрнкруте",
+        "type": "Событие"
+      },
+      {
+        "name": "Сицилийская вечерня",
+        "type": "Событие"
+      },
+      {
+        "name": "Передача Австрии и Штирии Габсбургам",
+        "type": "Событие"
+      },
+      {
+        "name": "Четвёртый крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Разграбление Константинополя крестоносцами",
+        "type": "Событие"
+      },
+      {
+        "name": "Альбигойский крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Четвёртый Латеранский собор",
+        "type": "Событие"
+      },
+      {
+        "name": "Утверждение ордена доминиканцев",
+        "type": "Событие"
+      },
+      {
+        "name": "Утверждение устава францисканцев",
+        "type": "Событие"
+      },
+      {
+        "name": "Шестой крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Седьмой крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Восьмой крестовый поход",
+        "type": "Событие"
+      },
+      {
+        "name": "Падение Акры",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Лас-Навас-де-Толоса",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Кордовы Фердинандом III",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Валенсии Хайме I",
+        "type": "Событие"
+      },
+      {
+        "name": "Утверждение Насридов в Гранаде",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Севильи Фердинандом III",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Адрианополе",
+        "type": "Событие"
+      },
+      {
+        "name": "Золотая булла Андраша II",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва на Калке",
+        "type": "Событие"
+      },
+      {
+        "name": "Монгольское нашествие на Русь",
+        "type": "Событие"
+      },
+      {
+        "name": "Взятие Киева монголами",
+        "type": "Событие"
+      },
+      {
+        "name": "Невская битва",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва при Легнице",
+        "type": "Событие"
+      },
+      {
+        "name": "Битва на реке Шайо",
+        "type": "Событие"
+      },
+      {
+        "name": "Ледовое побоище",
+        "type": "Событие"
+      },
+      {
+        "name": "Коронация Миндовга",
+        "type": "Событие"
+      },
+      {
+        "name": "Возвращение Константинополя византийцами",
+        "type": "Событие"
+      },
+      {
+        "name": "Филипп II Август",
+        "type": "Человек"
+      },
+      {
+        "name": "Людовик IX Святой",
+        "type": "Человек"
+      },
+      {
+        "name": "Филипп IV Красивый",
+        "type": "Человек"
+      },
+      {
+        "name": "Иоанн Безземельный",
+        "type": "Человек"
+      },
+      {
+        "name": "Генрих III",
+        "type": "Человек"
+      },
+      {
+        "name": "Эдуард I",
+        "type": "Человек"
+      },
+      {
+        "name": "Фридрих II",
+        "type": "Человек"
+      },
+      {
+        "name": "Рудольф I Габсбург",
+        "type": "Человек"
+      },
+      {
+        "name": "Пржемысл Отакар II",
+        "type": "Человек"
+      },
+      {
+        "name": "Фердинанд III",
+        "type": "Человек"
+      },
+      {
+        "name": "Хайме I",
+        "type": "Человек"
+      },
+      {
+        "name": "Альфонсо X Мудрый",
+        "type": "Человек"
+      },
+      {
+        "name": "Михаил VIII Палеолог",
+        "type": "Человек"
+      },
+      {
+        "name": "Иван Асень II",
+        "type": "Человек"
+      },
+      {
+        "name": "Бела IV",
+        "type": "Человек"
+      },
+      {
+        "name": "Александр Невский",
+        "type": "Человек"
+      },
+      {
+        "name": "Симон де Монфор",
+        "type": "Человек"
+      },
+      {
+        "name": "Уильям Уоллес",
+        "type": "Человек"
+      },
+      {
+        "name": "Бланка Кастильская",
+        "type": "Человек"
+      },
+      {
+        "name": "Карл I Анжуйский",
+        "type": "Человек"
+      },
+      {
+        "name": "Даниил Романович",
+        "type": "Человек"
+      },
+      {
+        "name": "Миндовг",
+        "type": "Человек"
+      },
+      {
+        "name": "Батый",
+        "type": "Человек"
+      },
+      {
+        "name": "Иннокентий III",
+        "type": "Человек"
+      },
+      {
+        "name": "Франциск Ассизский",
+        "type": "Человек"
+      },
+      {
+        "name": "Доминик",
+        "type": "Человек"
+      },
+      {
+        "name": "Фома Аквинский",
+        "type": "Человек"
+      },
+      {
+        "name": "Фибоначчи",
+        "type": "Человек"
+      },
+      {
+        "name": "Роджер Бэкон",
+        "type": "Человек"
+      },
+      {
+        "name": "Снорри Стурлусон",
+        "type": "Человек"
+      },
+      {
+        "name": "Марко Поло",
+        "type": "Человек"
+      },
+      {
+        "name": "Иаков Ворагинский",
+        "type": "Человек"
+      },
+      {
+        "name": "«Книга абака»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Сумма теологии»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Большое сочинение»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Золотая легенда»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Роман о Розе»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Младшая Эдда»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Книга о разнообразии мира»",
+        "type": "Книга"
+      },
+      {
+        "name": "«Кантиги Святой Марии»",
+        "type": "Книга"
+      },
+      {
+        "name": "Сент-Шапель",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Амьенский собор",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Собор Солсбери",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Базилика Святого Франциска в Ассизи",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Кастель-дель-Монте",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Альгамбра",
+        "type": "Архитектурный памятник"
+      },
+      {
+        "name": "Чимабуэ",
+        "type": "Человек"
+      },
+      {
+        "name": "«Маэста Санта-Тринита»",
+        "type": "Картина"
+      },
+      {
+        "name": "Гвельфы и гибеллины",
+        "type": "Понятие"
+      },
+      {
+        "name": "Нищенствующие ордена",
+        "type": "Понятие"
+      },
+      {
+        "name": "Схоластика",
+        "type": "Понятие"
+      },
+      {
+        "name": "Ганза",
+        "type": "Понятие"
+      }
+    ],
+    "learning": {
+      "properties": [
+        "Год события",
+        "Период события",
+        "Государство правления",
+        "Период правления",
+        "Императорская власть",
+        "Правление в Кастилии",
+        "Правление в Германии",
+        "Великое княжение Владимирское",
+        "Период понтификата",
+        "Церковная должность",
+        "Династия",
+        "Историческая роль",
+        "Историческое значение",
+        "Авторы произведения",
+        "Заказчик произведения",
+        "Тема произведения",
+        "Год первой редакции",
+        "Город памятника",
+        "Архитектурная традиция",
+        "Краткое определение"
+      ],
+      "imageRecognition": true
+    },
+    "cover": {
+      "file": "media/sainte-chapelle.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+      "license": "CC BY-SA 2.5; Didier B ( Sam67fr ); https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  }
+}

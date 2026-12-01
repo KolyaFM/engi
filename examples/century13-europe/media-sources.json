@@ -1,0 +1,582 @@
+[
+  {
+    "entity": "Сент-Шапель",
+    "file": "media/sainte-chapelle.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+    "license": "CC BY-SA 2.5; Didier B ( Sam67fr ); https://creativecommons.org/licenses/by-sa/2.5",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Sainte_Chapelle_-_Upper_level_1.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sainte_Chapelle_-_Upper_level_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Didier B ( Sam67fr )",
+    "licenseName": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "description": "Sainte Chapelle - Upper Chapel, Paris, France",
+    "dimensions": [
+      605,
+      1200
+    ],
+    "sha256": "56ba1c066ffa31d694fe5623e030569863234be4ca7f1c19362a7ad8993d37da"
+  },
+  {
+    "entity": "Амьенский собор",
+    "file": "media/amiens.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Amiens_-_Cath%C3%A9drale_Notre-Dame_(1).JPG",
+    "license": "CC BY 3.0; Jean-Pol GRANDMONT; https://creativecommons.org/licenses/by/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "0_Amiens_-_Cathédrale_Notre-Dame_(1).JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jean-Pol GRANDMONT",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Amiens ( Somme - France ), facade of the Cathedral of Our Lady of Amiens (1220-1269).",
+    "dimensions": [
+      782,
+      1200
+    ],
+    "sha256": "fc03e7a53e89b7360aebd651a8c4d5e40c3532b6f757f9772595bc6abf92f681"
+  },
+  {
+    "entity": "Собор Солсбери",
+    "file": "media/salisbury.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SalisburyCathedral-wyrdlight-EastExt.jpg",
+    "license": "CC BY-SA 4.0; Antony McCallum: Who is the uploader, photographer, full copyright owner and proprietor of Wyrd; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "SalisburyCathedral-wyrdlight-EastExt.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/SalisburyCathedral-wyrdlight-EastExt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Antony McCallum: Who is the uploader, photographer, full copyright owner and proprietor of WyrdLight.com",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Salisbury Cathedral from the East",
+    "dimensions": [
+      1100,
+      908
+    ],
+    "sha256": "f9401e3026d30fdeaf9bdc1581c123e4c843ff2e3eb5a41e34765c1a66f630b2"
+  },
+  {
+    "entity": "Базилика Святого Франциска в Ассизи",
+    "file": "media/assisi.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_2.JPG",
+    "license": "Public domain; Berthold Werner; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Assisi_San_Francesco_BW_2.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Assisi_San_Francesco_BW_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Berthold Werner",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Assisi, San Francesco",
+    "dimensions": [
+      1200,
+      801
+    ],
+    "sha256": "06f03e38bd4e2fe89a401b4fcb6ed69c1e4505ddd50eae1b9a967c85616e071f"
+  },
+  {
+    "entity": "Кастель-дель-Монте",
+    "file": "media/castel-del-monte.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castel_del_Monte_-_Andria.jpg",
+    "license": "CC BY-SA 4.0; ParisTaras; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Castel_del_Monte_-_Andria.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Castel_del_Monte_-_Andria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "ParisTaras",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Castel del Monte - Andria",
+    "dimensions": [
+      1200,
+      863
+    ],
+    "sha256": "2062467e8a715a569a75db323ec209dbf689a21a7e54205bfe4d90f79b18a6e5"
+  },
+  {
+    "entity": "Альгамбра",
+    "file": "media/alhambra.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patio_de_los_Arrayanes_Alhambra_2014.jpg",
+    "license": "CC BY-SA 3.0; Tuxyso; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Patio de los Arrayanes Alhambra 2014.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Patio_de_los_Arrayanes_Alhambra_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Tuxyso",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Alhambra Patio de los Arrayanes",
+    "dimensions": [
+      855,
+      1200
+    ],
+    "sha256": "aced59b10bae41e76a6cb1460a87656b73c3262f94332aa5f76ba35cde0cf528"
+  },
+  {
+    "entity": "«Маэста Санта-Тринита»",
+    "file": "media/cimabue-maesta.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg",
+    "license": "Public domain; Cimabue; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Cimabue_-_Maestà_di_Santa_Trinita_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Cimabue",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Madonna and Child",
+    "dimensions": [
+      670,
+      1200
+    ],
+    "sha256": "4f3293d92ccb374b71d3693ce1a2caa42a0660771ef44f6c38eabd4e0ceb2135"
+  },
+  {
+    "entity": "«Книга абака»",
+    "file": "media/liber-abaci.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liber_abbaci_magliab_f124r.jpg",
+    "license": "Public domain; автор скана или снимка не указан в метаданных Commons",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Liber_abbaci_magliab_f124r.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Liber_abbaci_magliab_f124r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор скана или снимка не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      744,
+      1137
+    ],
+    "sha256": "2493e7ec220612d79cc9c55b5642c8b40882d92da2f3d04c8c705ff8df37e00b"
+  },
+  {
+    "entity": "«Сумма теологии»",
+    "file": "media/summa.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SummaTheologiae.jpg",
+    "license": "Public domain; автор скана или снимка не указан в метаданных Commons",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "SummaTheologiae.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/SummaTheologiae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор скана или снимка не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Page from Summa theologica, pars secunda, primus liber , printed in Mainz by Peter Schöffer, 1471.",
+    "dimensions": [
+      625,
+      800
+    ],
+    "sha256": "a5f028bdf2c1e6924cccbde3ff71ae1a1c3eb2f6e13a8960f9c29f087f3ab8b9"
+  },
+  {
+    "entity": "«Большое сочинение»",
+    "file": "media/opus-majus.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacon_-_Opus_maius,_1750_-_4325246.tif",
+    "license": "Public domain; Bacon, Roger; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Bacon_-_Opus_maius,_1750_-_4325246.tif",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bacon_-_Opus_maius%2C_1750_-_4325246.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Bacon, Roger",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Fratris Rogeri Bacon ... Opus majus ad Clementem 4. pontificem maximum. Primum a Samuele Jebb M.D. Londini editum 1733. Nunc vero diligenter recusum. Accedit Prologus Galeatus in reliqua opera ejusdem autoris. - Venetiis : apud Franciscum Pitteri, 1750. - XL, 367, [1] p., 2 c. di tav. ripiegate, [1] c. di tav. ripiegata : ill. ; 4°. - Segn.: a-e4 A-Z8 .",
+    "dimensions": [
+      815,
+      1200
+    ],
+    "sha256": "7d168d1885339ac27b258870098e8c3937a6f14536c40abd0dd8219886082328"
+  },
+  {
+    "entity": "«Золотая легенда»",
+    "file": "media/golden-legend.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbria,_jacopo_da_varazze,_leggenda_aurea,_1290_ca._01.jpg",
+    "license": "CC BY 3.0; Sailko; https://creativecommons.org/licenses/by/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Umbria,_jacopo_da_varazze,_leggenda_aurea,_1290_ca._01.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Umbria%2C_jacopo_da_varazze%2C_leggenda_aurea%2C_1290_ca._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Sailko",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "description": "Biblioteca Medicea Laurenziana manuscripts",
+    "dimensions": [
+      1200,
+      854
+    ],
+    "sha256": "9b4c2229488e2ea9235db5d26e984f9ef8d88bafda822292883a334c358126c9"
+  },
+  {
+    "entity": "«Роман о Розе»",
+    "file": "media/roman-rose.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Roman_de_la_Rose.jpg",
+    "license": "Public domain; Guillaume de Lorris, Jean de Meun (Meung); ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Le_Roman_de_la_Rose.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Le_Roman_de_la_Rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Guillaume de Lorris, Jean de Meun (Meung)",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      867,
+      1200
+    ],
+    "sha256": "93020559fbfa8e8780fb3dce59daf53daca70b22619028171e29fb9e81cc726b"
+  },
+  {
+    "entity": "«Младшая Эдда»",
+    "file": "media/prose-edda.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edda.jpg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Edda.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Edda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page of a manuscript of the Prose Edda, showing Odin, Heimdallr, Sleipnir and other figures from Norse mythology",
+    "dimensions": [
+      887,
+      1200
+    ],
+    "sha256": "c7846d66835f72b3be995af1730ebefbf328f53f211a6f205017e858a4290877"
+  },
+  {
+    "entity": "«Книга о разнообразии мира»",
+    "file": "media/marco-book.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marco_Polo_-_Battle_of_the_King_of_Burma_against_the_Mongols.jpg",
+    "license": "Public domain; Maître de la Mazarine et al. .; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Marco_Polo_-_Battle_of_the_King_of_Burma_against_the_Mongols.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Marco_Polo_-_Battle_of_the_King_of_Burma_against_the_Mongols.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Maître de la Mazarine et al. .",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      830,
+      1200
+    ],
+    "sha256": "a4ad5df05e835f3f7781f03a15c8b349eefb92bb10a6bbaba5fbef27230fbd91"
+  },
+  {
+    "entity": "«Кантиги Святой Марии»",
+    "file": "media/cantigas.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anafil_players,_Cantigas_de_Santa_Maria,_Bl-2_286R_cropped_with_music.jpg",
+    "license": "Public domain; The court of Alfonso X (1251-1284) From the Patrimonio Nacional website:\" we can affirm that it; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Anafil_players,_Cantigas_de_Santa_Maria,_Bl-2_286R_cropped_with_music.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Anafil_players%2C_Cantigas_de_Santa_Maria%2C_Bl-2_286R_cropped_with_music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "The court of Alfonso X (1251-1284) From the Patrimonio Nacional website:\" we can affirm that it is a collective creation in which several musicians and authors of the court participated, among whom the monarch himself stands out. We also do not know the identity of its material creators, but copyists and illuminators in the service of the royal desk participated in a fully coordinated manner\"...\"",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Anafil players, Cantigas de Santa Maria, Bl-2 286R cropped with music",
+    "dimensions": [
+      576,
+      1200
+    ],
+    "sha256": "ce1dd3772f6827505f369448ae3dfb5d84f7c7eaac11d1414edd1554450cff8c"
+  },
+  {
+    "entity": "Иоанн Безземельный",
+    "file": "media/john.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_tomb.jpg",
+    "license": "Public domain; HISTORY OF ENGLAND by SAMUEL R. GARDINER; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Jan_tomb.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Jan_tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "HISTORY OF ENGLAND by SAMUEL R. GARDINER",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Effigy of King John on his monument in Worcester Cathedral",
+    "dimensions": [
+      300,
+      705
+    ],
+    "sha256": "5ef1ee74315c8e15686342f88fb1815fcfd554fb53f0f1d3ec30a23ef10a856f"
+  },
+  {
+    "entity": "Генрих III",
+    "file": "media/henry-iii.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HenryIII.jpg",
+    "license": "Public domain; Anonymous Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "HenryIII.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/HenryIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Anonymous Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Coronation of King Henry III.",
+    "dimensions": [
+      710,
+      800
+    ],
+    "sha256": "ba959156de3e64329b9cbec0bb58170604e3b5b0f2f004fe36b1e3a0403f2495"
+  },
+  {
+    "entity": "Эдуард I",
+    "file": "media/edward-i.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_I_-_Westminster_Abbey_Sedilia.jpg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Edward_I_-_Westminster_Abbey_Sedilia.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Edward_I_-_Westminster_Abbey_Sedilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Erected at Westminster Abbey sometime during reign of Edward I, thought to be an image of the King.",
+    "dimensions": [
+      900,
+      1200
+    ],
+    "sha256": "328a327fec909ae8c734d7a55c320935be32e556ea9e54a067c738733a5e8cbf"
+  },
+  {
+    "entity": "Филипп II Август",
+    "file": "media/philip-ii.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+    "license": "Public domain; автор скана или снимка не указан в метаданных Commons",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор скана или снимка не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      511,
+      512
+    ],
+    "sha256": "d78db340d005fff041083e3e66474dd0ccd454481016376f5e4503d2d0ae2032"
+  },
+  {
+    "entity": "Людовик IX Святой",
+    "file": "media/louis-ix.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
+    "license": "Public domain; Anonymous Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Saintlouis_(cropped).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Saintlouis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Anonymous Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Saint Louis",
+    "dimensions": [
+      826,
+      1200
+    ],
+    "sha256": "dfc14c127cd4d96be244cc34605ab9a0d3337703f15b5f6fb626f23283787cf8"
+  },
+  {
+    "entity": "Фридрих II",
+    "file": "media/frederick-ii.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederick_II_and_eagle.jpg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Frederick_II_and_eagle.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Frederick_II_and_eagle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Frederick II and his falcon. From his book De arte venandi cum avibus (The art of hunting with birds). From a manuscript in Biblioteca Vaticana, Pal. lat 1071, fol. 1), late 13th century",
+    "dimensions": [
+      593,
+      818
+    ],
+    "sha256": "4183cac1f3beddef12a3de2e5044bf454ab2001fd0385df59a7beca0819ac5b2"
+  },
+  {
+    "entity": "Рудольф I Габсбург",
+    "file": "media/rudolf.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaiser_Rudolf_I._1275.jpg",
+    "license": "Public domain; Wolfgang Sauber; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Kaiser_Rudolf_I._1275.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kaiser_Rudolf_I._1275.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Wolfgang Sauber",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Siegel Kaiser Rudolfs I. von Habsburg. Inscribed: RUDOLFUS DEI GRACIA ROMANORUM REX SEMPER AUGUSTUS (\"Rudolf by the grace of God King of the Romans, ever majestic\")",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "c25b2555b0aa7b5deca33e6efd0f3f92772297fa23f4cf1fcc3569f7fc66b4d5"
+  },
+  {
+    "entity": "Иннокентий III",
+    "file": "media/innocent.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Innocent_III_(Monastery_of_Subiaco).jpg",
+    "license": "Public domain; Carlo Raso; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Pope_Innocent_III_(Monastery_of_Subiaco).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Pope_Innocent_III_%28Monastery_of_Subiaco%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Carlo Raso",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "\"The Pope Innocent III\" - fresco mid 13th century - Monastery of Sacro Speco of Saint Benedict - Subiaco (Rome)",
+    "dimensions": [
+      972,
+      1200
+    ],
+    "sha256": "8d54df2ba8ca303df6cbfcdc76daa7c4bcb507b7a111891e89d22ba0d9538569"
+  },
+  {
+    "entity": "Франциск Ассизский",
+    "file": "media/francis.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+    "license": "Public domain; Parzi; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "StFrancis_part.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/StFrancis_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Parzi",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Top part of the oldest portrait of St. Francis , a mural painting in the sacred grotto “ St. Benedict's Cave ” in Subiaco .",
+    "dimensions": [
+      735,
+      1024
+    ],
+    "sha256": "88d33264d04e9603f93da2562c31eb6184a46b1dc1a8ef49c5f22cc726013af3"
+  },
+  {
+    "entity": "Доминик",
+    "file": "media/dominic.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SaintDominic.jpg",
+    "license": "Public domain; Claudio Coello; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "SaintDominic.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/SaintDominic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Claudio Coello",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "El lienzo representa al religioso español Santo Domingo de Guzmán , fundador de la Orden de los dominicos .",
+    "dimensions": [
+      793,
+      1200
+    ],
+    "sha256": "1d733e15222ed06c06a16831cc8e64d0fd6a0e0237f606d2257100b15f91ea5d"
+  },
+  {
+    "entity": "Фома Аквинский",
+    "file": "media/aquinas.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg",
+    "license": "Public domain; Carlo Crivelli; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "St-thomas-aquinasFXD.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/St-thomas-aquinasFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Carlo Crivelli",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "During the 13th century, Saint Thomas Aquinas sought to reconcile Aristotelian philosophy with Augustinian theology. Aquinas employed both reason and faith in the study of metaphysics, moral philosophy, and religion. While Aquinas accepted the existence of God on faith, he offered five proofs of God’s existence to support such a belief.",
+    "dimensions": [
+      801,
+      1200
+    ],
+    "sha256": "cfd54b2a54e8f54df014c47e939e1f3d51eb66a80305ab58bc2b454c4e5e5deb"
+  },
+  {
+    "entity": "Фибоначчи",
+    "file": "media/fibonacci.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_Fibonacci.JPG",
+    "license": "CC BY-SA 4.0; Taty2007; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Leonardo_Fibonacci.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Leonardo_Fibonacci.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Taty2007",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Monument of Leonardo da Pisa (Fibonacci), made by Giovanni Paganucci, completed in 1863, in the Camposanto di Pisa.",
+    "dimensions": [
+      900,
+      1200
+    ],
+    "sha256": "935da9b4dbcb3b51d920a19eb1cd2287f5e29ec0bda7fb537d3dd55305ba8bc7"
+  },
+  {
+    "entity": "Марко Поло",
+    "file": "media/marco.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Frontispice_édition_de_Nuremberg_1477_(cropped).png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Frontispice_%C3%A9dition_de_Nuremberg_1477_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Sketch of Marco Polo, frontispiece of the 1 st german edition of the Book of Marco Polo (Nuremberg, 1477) .",
+    "dimensions": [
+      363,
+      623
+    ],
+    "sha256": "9bbcbd04801190b481aec4bddb4a5d80d72d7ae91dbaab8c073fcdcb5b5f2dc3"
+  },
+  {
+    "entity": "Бланка Кастильская",
+    "file": "media/blanche.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blancheofcastile.jpg",
+    "license": "Public domain; Anonymous Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Blancheofcastile.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Blancheofcastile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Anonymous Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Blanche of Castile",
+    "dimensions": [
+      1026,
+      1200
+    ],
+    "sha256": "73171e008427bf305ecf79d157664743ebc46ef07a39cdc45a38c6a673c956b1"
+  }
+]
