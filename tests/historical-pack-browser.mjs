@@ -30,7 +30,12 @@ try{
   const {buildLearningChronology}=await import('/engi/src/services/learning-chronology.ts'),{buildIntervalGroup}=await import('/engi/src/services/interval-group-composition.ts'),{buildEndpointTask}=await import('/engi/src/services/interval-composition.ts');
   const {groupCandidates}=await import('/engi/src/services/group-candidates.ts'),{goalCandidates}=await import('/engi/src/services/goal-candidates.ts'),{buildSelfCheck}=await import('/engi/src/services/self-check-composition.ts');
   const range=atomic((r,i)=>r.format==='choice'&&!i.dateEdge&&b.facts.find(f=>f.id===i.factId)?.datePrecision==='range');range.reason='context';
-  const order=buildLearningChronology(b,pool,[],[],0),boundary=buildLearningChronology(b,pool,[],[order],0);
+  const order=buildLearningChronology(b,pool,[],[],0);
+  // Derived period starts support ordering, not before/after categorization.
+  // A deck beginning with reigns must not make this fixture assume that a
+  // second ordering proposal automatically becomes a conveyor.
+  const dated=pool.filter(p=>!p.items[0]?.dateEdge&&b.facts.find(f=>f.id===p.items[0]?.factId)?.datePrecision==='year');
+  const boundaryOrder=buildLearningChronology(b,dated,[],[],0),boundary=buildLearningChronology(b,dated,[],boundaryOrder?[boundaryOrder]:[],0);
   const author=b.properties.find(p=>p.name==='Авторы произведения').id;
   const book=b.entityTypes.find(t=>t.name==='Книга').id;
   const tasks={choice:atomic((r,i)=>r.format==='choice'&&!r.answerPresentation&&b.facts.find(f=>f.id===i.factId)?.datePrecision==='year'),image:atomic(r=>r.format==='choice'&&r.answerPresentation==='image'),multi:atomic(r=>r.format==='multi_choice'),recall:atomic(r=>r.format==='recall_reveal'),sort:order,bands:buildIntervalGroup(b,pool,[],320),endpoint:buildEndpointTask(b,range,undefined,[]),match:groupCandidates(b,goalCandidates(b,enabled,plan.deckId,'match').filter(t=>t.recipe.answerKey===author&&t.recipe.subjectType===book),new Set(),3)[0],conveyor:boundary,selfcheck:buildSelfCheck(b,pool)};

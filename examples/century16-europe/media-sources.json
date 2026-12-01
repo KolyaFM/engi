@@ -1,0 +1,662 @@
+[
+  {
+    "entity": "«Государь»",
+    "file": "media/asset-1.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolo_Machiavelli,_Il_Principe,_1550,_title_page.jpg",
+    "license": "Public domain; Niccolò Machiavelli; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Nicolo_Machiavelli,_Il_Principe,_1550,_title_page.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Nicolo_Machiavelli%2C_Il_Principe%2C_1550%2C_title_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Niccolò Machiavelli",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title page of 1550 edition of Machiavelli's Il Principe and La vita di Castruccio Castracani da Lucca .",
+    "dimensions": [
+      601,
+      847
+    ],
+    "sha256": "15b2c6f89c41ad9b856e1cc559efcafaf09703522de9e5263bce1b7aaa2a6891"
+  },
+  {
+    "entity": "«Утопия»",
+    "file": "media/asset-2.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isola_di_Utopia_Moro.jpg",
+    "license": "Public domain; Original uploader was Marcok at it.wikipedia; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Isola_di_Utopia_Moro.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Isola_di_Utopia_Moro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Original uploader was Marcok at it.wikipedia",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Title woodcut for Utopia written by Thomas More .",
+    "dimensions": [
+      372,
+      524
+    ],
+    "sha256": "3fe77d525dde66945340820c35db750f28daa7ed2a06b18a601fe7956501eaa6"
+  },
+  {
+    "entity": "«Похвала глупости»",
+    "file": "media/asset-3.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marginal_Drawings_for_The_Praise_of_Folly_(1),_by_Hans_Holbein_the_Younger.jpg",
+    "license": "Public domain; Hans Holbein the Younger; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Marginal Drawings for The Praise of Folly (1), by Hans Holbein the Younger.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Marginal_Drawings_for_The_Praise_of_Folly_%281%29%2C_by_Hans_Holbein_the_Younger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Hans Holbein the Younger",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Three Marginal Drawings in a copy of \"The Praise of Folly\" by Erasmus of Rotterdam. Pen and black ink oxidised to brown, subsequent additions in red, Kunstmuseum Basel . Folly in the Pulpit (no. 1) A Scholar Treads on a Market Woman's Basket of Eggs (no. 3) Sertorius and the Example of the Horses (no. 15) Hans Holbein and his brother, Ambrosius , drew 82 marginal sketches in the copy of The Praise of Folly owned by classical scholar Oswald Myconius , who planned to show the result to the author, his friend Desiderius Erasmus . They include the first works by Hans Holbein to survive intact. Most of the sketches are by Hans Holbein, whose style and left-handed hatching identify him from Ambrosius. References Buck, Stephanie, Hans Holbein , Cologne: Könemann, 1999, ISBN 3829025831 , p. 10. Müller, Christian; Stephan Kemperdick; Maryan Ainsworth; et al , Hans Holbein the Younger: The Basel Years, 1515–1532, Munich: Prestel, 2006, ISBN 9783791335803 , pp. 146–57.",
+    "dimensions": [
+      808,
+      1200
+    ],
+    "sha256": "5726ad236c7c935cf1db60f1ce7b42babc9c0906cd26cdc5a4a79d8ad318552c"
+  },
+  {
+    "entity": "«Наставление в христианской вере»",
+    "file": "media/asset-4.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CalvinInstitutio.jpg",
+    "license": "Public domain; John Calvin (1509-1564); ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "CalvinInstitutio.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/CalvinInstitutio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "John Calvin (1509-1564)",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Institutio Christianae religionis (Institutes of Christian religion). Geneva: Robert Estienne, 1559. \"This is the definitive and fourth edition of Calvin's compendium of reformed theology; the first edition was published in 1536. Calvin wrote the Institutes as an introductory textbook on the Protestant religion, revising the work several times over his lifetime.\"",
+    "dimensions": [
+      759,
+      1200
+    ],
+    "sha256": "a109edf60a37a5920ecf2c3591ad077657b604241bbbf0960e52e5eb9224589c"
+  },
+  {
+    "entity": "«Опыты»",
+    "file": "media/asset-5.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png",
+    "license": "Public domain; Michel de Montaigne († 1592); ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Essais_Titelblatt_(1588).png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Essais_Titelblatt_%281588%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Michel de Montaigne († 1592)",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Titelblatt der Essais mit Notizen",
+    "dimensions": [
+      922,
+      1200
+    ],
+    "sha256": "c2b0e07051eb811545746fcab3b98d757b50608192e0fa7c9d7622df72aa8112"
+  },
+  {
+    "entity": "«О вращениях небесных сфер»",
+    "file": "media/asset-6.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_revolutionibus_1543.png",
+    "license": "Public domain; derivative work of Johannes Petreius 1543 edition of File:Nicolai_Copernici_torinensis_De_revol; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "De_revolutionibus_1543.png",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/De_revolutionibus_1543.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "derivative work of Johannes Petreius 1543 edition of File:Nicolai_Copernici_torinensis_De_revolutionibus_orbium_coelestium.djvu",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Cropped version of title page",
+    "dimensions": [
+      750,
+      1000
+    ],
+    "sha256": "f1f5e03b73798433098f3dbf2ddc98fee00bc6983c0abe2472f42e944f4362bd"
+  },
+  {
+    "entity": "«О строении человеческого тела»",
+    "file": "media/asset-7.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vesalius_Fabrica_fronticepiece.jpg",
+    "license": "Public domain; Автор снимка или скана не указан в метаданных Commons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Vesalius_Fabrica_fronticepiece.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Vesalius_Fabrica_fronticepiece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Автор снимка или скана не указан в метаданных Commons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      846,
+      1200
+    ],
+    "sha256": "03d090ad7a2cabca9fe61905d555157f8dd2be358666852729791d9921acef5d"
+  },
+  {
+    "entity": "«Сон в летнюю ночь»",
+    "file": "media/asset-8.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Simmons_-_Titania_sleeping_in_the_moonlight_protected_by_her_fairies.jpg",
+    "license": "Public domain; John Simmons; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "John_Simmons_-_Titania_sleeping_in_the_moonlight_protected_by_her_fairies.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/John_Simmons_-_Titania_sleeping_in_the_moonlight_protected_by_her_fairies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "John Simmons",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "See source for more info.",
+    "dimensions": [
+      1070,
+      1200
+    ],
+    "sha256": "00d84832d5e471caeeafb9209643d14940304f5413cdde3a762c5fefc00bd48b"
+  },
+  {
+    "entity": "«Апостол» московского издания",
+    "file": "media/asset-9.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apostol_1564_Frontispis.jpg",
+    "license": "Public domain; Иван Фёдоров, Пётр Мстиславец; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Apostol 1564 Frontispis.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Apostol_1564_Frontispis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Иван Фёдоров, Пётр Мстиславец",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Page-spread from \"Apostol\" printed by Ivan Fyodorov and Pyotr Mstislavets in 1564/1564 at Moscow. Copy of the Siberian Department of Russian Academy of Sciences.",
+    "dimensions": [
+      1200,
+      881
+    ],
+    "sha256": "eb2e1ebc838d11b7720b7c63292434f1ade68cf66eeb29c968f5556a0227033f"
+  },
+  {
+    "entity": "Вилла Ротонда",
+    "file": "media/asset-10.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larotonda2009.JPG",
+    "license": "CC BY-SA 3.0; Marco Bagarella; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Larotonda2009.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Larotonda2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Marco Bagarella",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Picture of Villa La Rotonda in Vicenza",
+    "dimensions": [
+      640,
+      480
+    ],
+    "sha256": "1d96759e2299dc25d9224056967153063381aac6e4ca1746af4d17fc50f07c35"
+  },
+  {
+    "entity": "Эскориал",
+    "file": "media/asset-11.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg",
+    "license": "CC BY-SA 4.0; Zvonimir Stamenov; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Monasterio_de_El_Escorial_en_Madrid.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Monasterio_de_El_Escorial_en_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Zvonimir Stamenov",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Historical residence of the King of Spain, in the town of San Lorenzo de El Escorial, about 45 kilometres (28 miles) north-west of the capital, Madrid, in Spain.",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "sha256": "d55c8e7e99b226653697df7be7e3c65fb6a4654bc8fa85225fca44cb17cc5957"
+  },
+  {
+    "entity": "Замок Шамбор",
+    "file": "media/asset-12.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Ch%C3%A2teau_de_Chambord_(view_from_the_southeast).jpg",
+    "license": "CC BY-SA 4.0; Carsten Steger; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Aerial_image_of_Château_de_Chambord_(view_from_the_southeast).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Carsten Steger",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Aerial image of Château de Chambord (view from the southeast)",
+    "dimensions": [
+      1200,
+      900
+    ],
+    "sha256": "c186944b70d18e4e90ca41bb9b4b8e6f085db520dd3491ccde338b526f1ddcf6"
+  },
+  {
+    "entity": "Замок Шенонсо",
+    "file": "media/asset-13.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_of_Chenonceau_15.jpg",
+    "license": "CC BY-SA 4.0; Krzysztof Golik; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Castle of Chenonceau 15.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Castle_of_Chenonceau_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Krzysztof Golik",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Castle of Chenonceau, Indre-et-Loire, France This building is classé au titre des monuments historiques de la France . It is indexed in the base Mérimée , a database of architectural heritage maintained by the French Ministry of Culture , under the reference PA00097654 . brezhoneg ∙ català ∙ Deutsch ∙ English ∙ español ∙ Esperanto ∙ euskara ∙ français ∙ italiano ∙ magyar ∙ Nederlands ∙ português do Brasil ∙ português ∙ română ∙ sicilianu ∙ slovenščina ∙ suomi ∙ svenska ∙ Ελληνικά ∙ беларуская (тарашкевіца) ∙ кыргызча ∙ македонски ∙ русский ∙ українська ∙ ไทย ∙ বাংলা ∙ 中文 ∙ +/−",
+    "dimensions": [
+      1200,
+      725
+    ],
+    "sha256": "7a455b348fbdfd80b8254f3dbc7730e63506c0ab13c6cc9a29cba530d749bb5d"
+  },
+  {
+    "entity": "Покровский собор на Рву",
+    "file": "media/asset-14.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+    "license": "CC BY-SA 4.0; Tsy1980; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Saint_Basil's_Cathedral_in_Moscow.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Saint_Basil%27s_Cathedral_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Tsy1980",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Покровский собор на рву (собор Василия Блаженного): Красная площадь, б/н, Тверской, Центральный округ, Москва",
+    "dimensions": [
+      1082,
+      1200
+    ],
+    "sha256": "1cacf4254c07df8a975510182afb6869809f585affddcf62c184a39c178fdd02"
+  },
+  {
+    "entity": "Вилла Фарнезина",
+    "file": "media/asset-15.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_villa_Farnesina_(Rome)_(34029492720).jpg",
+    "license": "CC BY 2.0; Jean-Pierre Dalbéra from Paris, France; https://creativecommons.org/licenses/by/2.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "La_villa_Farnesina_(Rome)_(34029492720).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/La_villa_Farnesina_%28Rome%29_%2834029492720%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Jean-Pierre Dalbéra from Paris, France",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "La facade coté jardin de la villa Farnesina La Farnesina est une des plus belles villas romaines de la Renaissance. La fusion entre l'architecture et la décoration picturale y est particulièrement réussie. Site officiel de la Farnesina www.villafarnesina.it/?lang=en",
+    "dimensions": [
+      1200,
+      861
+    ],
+    "sha256": "4baf9ccc290c7892c6ec8b454db6196fb55509da6d52b852f1b4055cdbe5bce9"
+  },
+  {
+    "entity": "«Афинская школа»",
+    "file": "media/asset-16.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "license": "Public domain; Raphael; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "\"The_School_of_Athens\"_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Raphael",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Italian: Scuola di Atene The School of Athens title QS:P1476,it:\"Scuola di Atene\" label QS:Lit,\"Scuola di Atene\" label QS:Les,\" La escuela de Atenas \" label QS:Lfr,\" L'École d'Athènes \" label QS:Lar,\" مدرسة أثينا \" label QS:Len,\" The School of Athens \" label QS:Lel,\" Η Σχολή των Αθηνών \"",
+    "dimensions": [
+      1200,
+      931
+    ],
+    "sha256": "eda1d7b5b59eb11aa9b46fd5480ed9ebc5572355f0817cb87a674c071ce19af7"
+  },
+  {
+    "entity": "«Сикстинская мадонна»",
+    "file": "media/asset-17.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_(Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm).jpg",
+    "license": "Public domain; Raphael; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "RAFAEL_-_Madonna_Sixtina_(Gemäldegalerie_Alter_Meister,_Dresden,_1513-14._Óleo_sobre_lienzo,_265_x_196_cm).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Raphael",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Madonna and Child",
+    "dimensions": [
+      875,
+      1200
+    ],
+    "sha256": "d0c09115ea82d7ed5f3afa5fd4f33eaf874a12fc81908a508c4b49933f5f48d2"
+  },
+  {
+    "entity": "«Мона Лиза»",
+    "file": "media/asset-18.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+    "license": "Public domain; Leonardo da Vinci; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Leonardo da Vinci",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      805,
+      1200
+    ],
+    "sha256": "e61ab42b8fe66ad964c6e39236ee1cb985f4771b0c1b26489a60072353db0555"
+  },
+  {
+    "entity": "«Венера Урбинская»",
+    "file": "media/asset-19.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg",
+    "license": "Public domain; Titian; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Titian",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Toilet of Venus",
+    "dimensions": [
+      1200,
+      844
+    ],
+    "sha256": "670b4edb7d53f2122c5e64680ef5541118e349605f482f8ea6caf655b35b0220"
+  },
+  {
+    "entity": "«Послы»",
+    "file": "media/asset-20.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+    "license": "Public domain; Hans Holbein the Younger; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Hans Holbein the Younger",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Jean de Dinteville , French Ambassador to the court of Henry VIII of England , and Georges de Selve , Bishop of Lavaur. The painting is famous for containing, in the foreground, at the bottom, a spectacular anamorphic, which, from an oblique point of view, is revealed to be a human skull. An Armenian carpet, a vishapagorg rug from Central Anatolia, is on the table.",
+    "dimensions": [
+      1200,
+      1182
+    ],
+    "sha256": "07276fce1e67ee796edac63b941475df011bb0240d7af5922d6171925556cec5"
+  },
+  {
+    "entity": "«Охотники на снегу»",
+    "file": "media/asset-21.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+    "license": "Public domain; Pieter Bruegel the Elder; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Pieter Bruegel the Elder",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "\" The Hunters in the Snow \" by Pieter Bruegel the Elder . 1565. oil on panel , 117 cm × 162 cm. Kunsthistorisches Museum , Vienna",
+    "dimensions": [
+      1200,
+      854
+    ],
+    "sha256": "c641a9b8258519b6a4c7a65b33e9dcec1efe1b8d9df71bcefc9e3f20cecbcda6"
+  },
+  {
+    "entity": "«Погребение графа Оргаса»",
+    "file": "media/asset-22.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG",
+    "license": "Public domain; El Greco; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "El Greco",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The Burial of the Lord of Orgaz ( El entierro del señor de Orgaz ), better known as The Burial of the Count of Orgaz ( El entierro del conde de Orgaz ) is an oil painting on canvas in the Mannerist style by El Greco , painted between 1586 and 1588. It was commissioned for the Church of Santo Tomé in Toledo , Spain, where it remains today, and is considered one of the painter's greatest masterpieces. The painting depicts the miracle in which, according to tradition, Saint Stephen and Saint Augustine of Hippo descended from heaven to personally bury Gonzalo Ruiz de Toledo , lord of the town of Orgaz , who died in 1323 (or, according to other sources, in 1312), in the Church of Santo Tomé, as a reward for his exemplary life of devotion, humility, and charitable works. El Greco accepted the commission to paint the work in 1586, more than two and a half centuries after the events it depicts.",
+    "dimensions": [
+      980,
+      1200
+    ],
+    "sha256": "c93ef16e1e1f5a2784eb1bae828ced349301f95c3ed90433c91ad828a736d72b"
+  },
+  {
+    "entity": "«Страшный суд» Сикстинской капеллы",
+    "file": "media/asset-23.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg",
+    "license": "Public domain; Michelangelo; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Last_Judgement_(Michelangelo).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Last_Judgement_%28Michelangelo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Michelangelo",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Day of Judgment",
+    "dimensions": [
+      1089,
+      1200
+    ],
+    "sha256": "d0e6d2c52db2cde2ec4ec24260c1075a2ed411bd144d5a9e6af8666c20383bd8"
+  },
+  {
+    "entity": "«Четыре апостола»",
+    "file": "media/asset-24.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vier_Apostel_(Albrecht_Duerer).jpg",
+    "license": "Public domain; Albrecht Dürer; ",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Vier Apostel (Albrecht Duerer).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Vier_Apostel_%28Albrecht_Duerer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Albrecht Dürer",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Die vier Apostel, ein Diptychon Albrecht Dürers. Linke Tafel: Johannes und Petrus; rechte Tafel: Markus und Paulus",
+    "dimensions": [
+      1056,
+      1200
+    ],
+    "sha256": "8bf1bc86cb44bf437e4c6aa0ca7f81d684c50abe9af70b9b22ced112bb56f054"
+  },
+  {
+    "entity": "Мраморный «Давид»",
+    "file": "media/asset-25.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_David_-_right_view_2.jpg",
+    "license": "CC BY-SA 4.0; Commonists; https://creativecommons.org/licenses/by-sa/4.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Michelangelo's_David_-_right_view_2.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Michelangelo%27s_David_-_right_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Commonists",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Michelangelo's David - right view",
+    "dimensions": [
+      819,
+      1200
+    ],
+    "sha256": "1906072832f7ece55192f8268e08c56ae6acbf2080d4326a02040feff037ef5d"
+  },
+  {
+    "entity": "«Персей с головой Медузы»",
+    "file": "media/asset-26.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perseus_(Benvenuto_Cellini)_2013_February.jpg",
+    "license": "CC BY-SA 3.0; Morio; https://creativecommons.org/licenses/by-sa/3.0",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Perseus_(Benvenuto_Cellini)_2013_February.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Perseus_%28Benvenuto_Cellini%29_2013_February.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Morio",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Perseus by Benvenuto Cellini",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "sha256": "85801b9f13e5d28f4b3d54685a6201dc7e55109e473a6ae00b4d1de9885c3a26"
+  },
+  {
+    "entity": "«Похищение сабинянок»",
+    "file": "media/asset-27.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giambologna_sabine.jpg",
+    "license": "CC BY-SA 2.5; No machine-readable author provided. Thermos assumed (based on copyright claims).; https://creativecommons.org/licenses/by-sa/2.5",
+    "role": "image",
+    "primary": true,
+    "recognition": true,
+    "originalFile": "Giambologna_sabine.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Giambologna_sabine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "No machine-readable author provided. Thermos assumed (based on copyright claims).",
+    "licenseName": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "description": "The rape of the Sabine Women by Giambologna. Photo by Thermos.",
+    "dimensions": [
+      800,
+      1200
+    ],
+    "sha256": "b31d473d6259f59d2cc1c9b42258ac28ec01743673fd1cc8950c20cb496e9565"
+  },
+  {
+    "entity": "Мартин Лютер",
+    "file": "media/luther.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+    "license": "Public domain; Lucas Cranach the Elder; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Lucas Cranach the Elder",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      758,
+      1200
+    ],
+    "sha256": "92b578bbaa5d41b8b27de15683d88b6335ee3d350ea88b7f500047bf0dffe33d"
+  },
+  {
+    "entity": "Елизавета I",
+    "file": "media/elizabeth.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg",
+    "license": "Public domain; Unidentified painter; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Darnley_stage_3.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Darnley_stage_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unidentified painter",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "The \"Darnley Portrait\" of Elizabeth I of England . It was named after a previous owner. Probably painted from life, this portrait is the source of the face pattern called \"The Mask of Youth\" which would be used for authorized portraits of Elizabeth for decades to come. Recent research has shown the colours have faded. The oranges and browns would have been crimson red in Elizabeth's time.",
+    "dimensions": [
+      820,
+      1200
+    ],
+    "sha256": "b65ef5df1e4ec1e69dcd7d4e535baa895f59251b4dd7d2217290bbd78c507628"
+  },
+  {
+    "entity": "Генрих VIII",
+    "file": "media/henry.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+    "license": "Public domain; Workshop of Hans Holbein the Younger; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Workshop of Hans Holbein the Younger",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Cropped version of the full portrait, showing the \"jags\" (i.e., cuts) in the body and sleeves of the doublet, through which \"puffs\" of the shirt have been pulled.",
+    "dimensions": [
+      682,
+      1200
+    ],
+    "sha256": "cda20a8a31b3dec14c23f94b06656604fe32c808c9ce2a3cddc3c9941853bb44"
+  },
+  {
+    "entity": "Карл V",
+    "file": "media/charles.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg",
+    "license": "Public domain; Attributed to Titian; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500–1558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Portrait_of_Charles_V%2C_Holy_Roman_Emperor%2C_seated_%281500%E2%80%931558%29%2C_formerly_attributed_to_Titian_%28Alte_Pinakothek%2C_Munich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Attributed to Titian",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "",
+    "dimensions": [
+      713,
+      1200
+    ],
+    "sha256": "01bb228e70d3c127184a2027f77dcdc73a7f30951d7cb4f3162b6cbe069197e6"
+  },
+  {
+    "entity": "Иван IV Грозный",
+    "file": "media/ivan.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Ivan_grozny_frame.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ivan_grozny_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Ivan IV. Portrety, gerby i pechati Bolshoi gosudarstvennoi knigi 1672 g. [Portraits, Coats of Arms and Official Seals in the Great State Book of 1672] (from ru:Царский титулярник ) St. Petersburg: Izd-vo Peterburgskgoi arkheologicheskago instituta, 1903 NYPL, Slavic and Baltic Division",
+    "dimensions": [
+      562,
+      719
+    ],
+    "sha256": "6d0639deec2cae1951edbcd4acc650c957505844b8ee408d3a27ed303db933fc"
+  },
+  {
+    "entity": "Николай Коперник",
+    "file": "media/copernicus.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+    "license": "Public domain; Unknown author Unknown author; ",
+    "role": "image",
+    "primary": true,
+    "recognition": false,
+    "originalFile": "Nikolaus_Kopernikus_MOT.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Nikolaus_Kopernikus_MOT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Unknown author Unknown author",
+    "licenseName": "Public domain",
+    "licenseUrl": "",
+    "description": "Nicolaus Copernicus portrait from Town Hall in Toruń - 1580)",
+    "dimensions": [
+      961,
+      1200
+    ],
+    "sha256": "6f06ca8fa5c339abaa0cef07e3a5bdde3e98c514901aad53c7d1b7cdfbec55dc"
+  }
+]
